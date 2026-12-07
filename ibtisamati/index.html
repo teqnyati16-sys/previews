@@ -231,7 +231,7 @@ chips.forEach(c=>c.onclick=()=>{const i=+c.dataset.i;chips.forEach(x=>x.setAttri
 const C=2*Math.PI*52,arc=document.getElementById('arc');arc.style.strokeDasharray=`${C*8/24} ${C}`;arc.style.strokeDashoffset=-C*14/24;
 const names=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 function tick(){const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Riyadh'})),h=n.getHours(),m=n.getMinutes(),d=n.getDay();
- hand.style.transformOrigin='60px 60px';hand.style.transform=`rotate(${(h+m/60)/24*360}deg)`;
+ hand.style.transformOrigin='60px 60px';hand.style.transform=`rotate(${(h+m/60)/24*360+90}deg)`;
  tm.textContent=String(h).padStart(2,'0')+':'+String(m).padStart(2,'0');
  const open=d!==5&&h>=14&&h<22;st.textContent=open?'مفتوحين الحين':'مسكّرين الحين';
  pill.classList.toggle('on',open);pill.querySelector('span').textContent=open?'مفتوحين الحين':(d===5?'الجمعة مسكّر':'نفتح 2 الظهر');
