@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ورشة صيانة سيارات – الفيصلية، جدة | كهرباء، ميكانيكا، بطاريات، كشف كمبيوتر</title>
+<meta name="description" content="ورشة صيانة سيارات في حي الفيصلية بجدة: بطاريات، كهربائي، ميكانيكي، عفشة، تعبئة فريون للمكيف، وكشف كمبيوتر.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Changa:wght@300;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0D10;--panel:#14181E;--line:#232A33;--ink:#E9EDF2;--mute:#8A94A3;--or:#FF7A1A;--red:#FF3B3B;--grn:#2BD97C;--amb:#FFC233;--blu:#3BB8FF}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Changa',sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.7;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%}
+.preview{background:#000;color:#fff;text-align:center;font-size:13px;padding:7px 12px;position:sticky;top:0;z-index:60;border-bottom:1px solid #222}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-weight:800;font-size:20px}.logo span{color:var(--or)}
+.call{font-size:15px;text-decoration:none;border:1px solid var(--line);padding:8px 16px;border-radius:10px}
+
+/* dashboard hero */
+.hero{padding:20px 0 70px;background:radial-gradient(ellipse at 50% 30%,#1A2029 0,var(--bg) 70%)}
+.hero h1{text-align:center;font-size:clamp(34px,5vw,66px);font-weight:800;line-height:1.2}
+.hero h1 em{font-style:normal;color:var(--or)}
+.hero .lead{text-align:center;color:var(--mute);max-width:52ch;margin:14px auto 34px}
+.dash{position:relative;max-width:980px;margin:0 auto;background:linear-gradient(#171C23,#0F1318);border:1px solid var(--line);border-radius:200px 200px 40px 40px;padding:40px 40px 30px;box-shadow:inset 0 2px 0 #2A323D,0 40px 80px rgba(0,0,0,.6)}
+.gauges{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center}
+.gauge{aspect-ratio:1;max-width:300px;width:100%;justify-self:center;position:relative}
+.gauge svg{width:100%;height:100%}
+.needle{transform-origin:150px 150px;transition:transform 1.8s cubic-bezier(.2,1.4,.3,1)}
+.glabel{position:absolute;bottom:22%;left:0;right:0;text-align:center}
+.glabel b{font-size:38px;font-weight:800;line-height:1;display:block;direction:ltr}
+.glabel small{color:var(--mute);font-size:13px}
+.screen{width:210px;background:#05070A;border:1px solid var(--line);border-radius:18px;padding:16px;text-align:center;font-size:14px;color:var(--grn)}
+.screen b{display:block;font-size:22px;color:#fff;margin:4px 0}
+.screen .blink{animation:bl 1.2s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.lights{display:flex;justify-content:center;gap:14px;margin-top:26px;flex-wrap:wrap}
+.light{width:64px;height:64px;border-radius:16px;background:#0A0D11;border:1px solid var(--line);display:grid;place-items:center;cursor:pointer;transition:.3s;color:#39414C}
+.light svg{width:32px;height:32px;fill:currentColor}
+.light.on{color:var(--c);box-shadow:0 0 22px -4px var(--c);border-color:var(--c)}
+.light:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.hint{text-align:center;color:var(--mute);font-size:14px;margin-top:14px}
+.fix{max-width:980px;margin:26px auto 0;display:grid;grid-template-columns:260px 1fr;gap:0;background:var(--panel);border:1px solid var(--line);border-radius:24px;overflow:hidden;min-height:200px}
+.fix img{width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+.fix .t{padding:26px 30px;display:flex;flex-direction:column;justify-content:center;transition:opacity .3s}
+.fix small{color:var(--c,var(--or));font-weight:700}
+.fix h3{font-size:28px;line-height:1.3;margin:2px 0 6px}
+.fix p{color:var(--mute)}
+.fix.swap img,.fix.swap .t{opacity:0}
+.ctas{display:flex;justify-content:center;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:15px 28px;border-radius:12px;font-weight:700;text-decoration:none;font-size:18px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.o{background:var(--or);color:#140800}.btn.g{border:1px solid var(--line)}
+.btn:focus-visible{outline:3px solid var(--amb);outline-offset:3px}
+
+/* scanner */
+.scan{padding:110px 0}
+.scan .g{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.scan h2,.sec h2{font-size:clamp(30px,4vw,52px);font-weight:800;line-height:1.2}
+.scan p.m{color:var(--mute);margin:14px 0}
+.term{background:#05070A;border:1px solid var(--line);border-radius:20px;padding:22px;font-size:15px;min-height:330px;direction:rtl}
+.term .bar{display:flex;gap:6px;margin-bottom:14px}.term .bar i{width:10px;height:10px;border-radius:50%;background:#333}
+.term .ln{opacity:0;transform:translateX(-10px);transition:.4s;padding:6px 0;border-bottom:1px dashed #1A1F26;display:flex;justify-content:space-between;gap:10px}
+.term .ln.in{opacity:1;transform:none}
+.term .ok{color:var(--grn)}.term .bad{color:var(--red)}.term .warn{color:var(--amb)}
+.term .done{margin-top:14px;color:#fff;font-weight:700;opacity:0;transition:.5s}.term .done.in{opacity:1}
+
+/* services strip */
+.sec{padding:100px 0;background:var(--panel)}
+.sec .m{color:var(--mute);margin:10px 0 40px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;border-radius:22px;overflow:hidden;height:300px;border:1px solid var(--line)}
+.card img{width:100%;height:100%;object-fit:cover;filter:grayscale(.6) brightness(.6);transition:filter .5s,transform .8s}
+.card:hover img{filter:none;transform:scale(1.05)}
+.card .t{position:absolute;inset:auto 0 0 0;padding:22px;background:linear-gradient(to top,rgba(0,0,0,.9),transparent)}
+.card h3{font-size:24px}.card p{color:#C5CCD6;font-size:15px}
+.card .tag{position:absolute;top:16px;right:16px;background:var(--or);color:#140800;font-size:13px;font-weight:700;padding:3px 12px;border-radius:99px}
+
+/* honest */
+.honest{padding:110px 0;text-align:center}
+.honest h2{font-size:clamp(30px,4.6vw,60px);font-weight:800;line-height:1.25;max-width:20ch;margin:0 auto}
+.honest h2 span{color:var(--or)}
+.honest p{color:var(--mute);max-width:50ch;margin:18px auto 0}
+.quotes{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.quotes span{border:1px solid var(--line);padding:10px 18px;border-radius:99px;background:var(--panel)}
+
+/* fuel hours */
+.hours{padding:100px 0;background:var(--panel)}
+.hours .g{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.fuel{background:#05070A;border:1px solid var(--line);border-radius:20px;padding:26px}
+.fuel .row{display:flex;justify-content:space-between;color:var(--mute);font-size:14px;margin-bottom:10px}
+.tank{height:22px;border-radius:12px;background:#151A21;overflow:hidden;position:relative}
+.tank i{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,var(--red),var(--amb),var(--grn));transition:width 1.6s ease}
+html[dir=rtl] .tank i{inset:0 0 0 auto;background:linear-gradient(-90deg,var(--red),var(--amb),var(--grn))}
+.fuel b{display:block;font-size:24px;margin-top:14px}
+.tbl{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px}
+.tbl td{padding:8px 0;border-bottom:1px solid var(--line)}.tbl td:last-child{text-align:left;color:var(--mute)}
+.map{height:380px;border-radius:24px;overflow:hidden;filter:invert(.9) hue-rotate(180deg) saturate(.6)}
+.map iframe{border:0;width:100%;height:100%}
+
+.final{text-align:center;padding:120px 0;background:var(--or);color:#140800}
+.final h2{font-size:clamp(36px,6vw,80px);font-weight:800;line-height:1.1;margin-bottom:24px}
+.final .btn{background:#140800;color:#fff}
+footer{text-align:center;padding:24px;font-size:13px;color:var(--mute)}
+.fab{position:fixed;bottom:22px;left:22px;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:50}
+.rv{opacity:0;transform:translateY(28px);transition:.9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media (max-width:900px){.dash{border-radius:40px;padding:24px 16px}.gauges{grid-template-columns:1fr 1fr}.screen{grid-column:span 2;order:3;width:100%}.fix{grid-template-columns:1fr}.fix img{height:180px}.scan .g,.hours .g{grid-template-columns:1fr}.cards{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.term .ln,.term .done{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="preview">معاينة موقع من مازن – <bdi dir="ltr">0508701801</bdi> · مو الموقع الرسمي</div>
+
+<header class="hero">
+ <div class="wrap">
+  <nav><div class="logo">ورشة صيانة سيارات · <span>الفيصلية</span></div><a class="call" href="tel:0550529432"><bdi dir="ltr">055 052 9432</bdi></a></nav>
+  <h1 class="rv">طلعت لك <em>لمبة</em> في الطبلون؟</h1>
+  <p class="lead rv">اضغط على اللمبة اللي طلعت لك، ونقولك وش ممكن تكون المشكلة وكيف نصلحها. بطاريات، كهرباء، ميكانيكا، عفشة، مكيف، وكشف كمبيوتر في حي الفيصلية بجدة.</p>
+  <div class="dash rv">
+   <div class="gauges">
+    <div class="gauge"><svg viewBox="0 0 300 300" aria-hidden="true"><path d="M40 210 A120 120 0 1 1 260 210" fill="none" stroke="#232A33" stroke-width="14" stroke-linecap="round"/><path d="M40 210 A120 120 0 1 1 260 210" fill="none" stroke="url(#gr)" stroke-width="14" stroke-linecap="round" stroke-dasharray="560" stroke-dashoffset="560" id="arc1" style="transition:stroke-dashoffset 1.8s ease"/><defs><linearGradient id="gr"><stop offset="0" stop-color="#2BD97C"/><stop offset=".6" stop-color="#FFC233"/><stop offset="1" stop-color="#FF3B3B"/></linearGradient></defs><g id="ticks1"></g><line class="needle" id="n1" x1="150" y1="150" x2="150" y2="48" stroke="#FF7A1A" stroke-width="5" stroke-linecap="round" style="transform:rotate(-125deg)"/><circle cx="150" cy="150" r="12" fill="#FF7A1A"/></svg><div class="glabel"><b>4.8</b><small>تقييم جوجل</small></div></div>
+    <div class="screen"><span class="blink">● READY</span><b id="clock">--:--</b><span id="openTxt">—</span></div>
+    <div class="gauge"><svg viewBox="0 0 300 300" aria-hidden="true"><path d="M40 210 A120 120 0 1 1 260 210" fill="none" stroke="#232A33" stroke-width="14" stroke-linecap="round"/><path d="M40 210 A120 120 0 1 1 260 210" fill="none" stroke="#3BB8FF" stroke-width="14" stroke-linecap="round" stroke-dasharray="560" stroke-dashoffset="560" id="arc2" style="transition:stroke-dashoffset 1.8s ease"/><line class="needle" id="n2" x1="150" y1="150" x2="150" y2="48" stroke="#3BB8FF" stroke-width="5" stroke-linecap="round" style="transform:rotate(-125deg)"/><circle cx="150" cy="150" r="12" fill="#3BB8FF"/></svg><div class="glabel"><b>60</b><small>تقييم من عملاء</small></div></div>
+   </div>
+   <div class="lights" role="tablist" id="lights">
+    <button class="light" style="--c:#FF3B3B" data-i="0" role="tab" aria-label="لمبة البطارية"><svg viewBox="0 0 24 24"><path d="M3 7h18v12H3zM6 4h3v3H6zm9 0h3v3h-3zM6 12h4v1.5H6zm9-1.5h1.5V12H18v1.5h-1.5V15H15v-1.5h-1.5V12H15z"/></svg></button>
+    <button class="light" style="--c:#FFC233" data-i="1" role="tab" aria-label="لمبة المكينة"><svg viewBox="0 0 24 24"><path d="M4 9h2V7h4V5H8V3h8v2h-2v2h3l2 3h2v-2h2v8h-2v-2h-2l-2 3H8l-2-3H4v2H2V9h2zm4 0v6.5l1.2 1.5h6.6l1.4-2.1V11l-1.3-2z"/></svg></button>
+    <button class="light" style="--c:#3BB8FF" data-i="2" role="tab" aria-label="المكيف"><svg viewBox="0 0 24 24"><path d="M11 2h2v4.2l2.5-2.5 1.4 1.4L13 9v2h2l3.9-3.9 1.4 1.4L17.8 11H22v2h-4.2l2.5 2.5-1.4 1.4L15 13h-2v2l3.9 3.9-1.4 1.4-2.5-2.5V22h-2v-4.2l-2.5 2.5-1.4-1.4L11 15v-2H9l-3.9 3.9-1.4-1.4L6.2 13H2v-2h4.2L3.7 8.5l1.4-1.4L9 11h2V9L7.1 5.1l1.4-1.4L11 6.2z"/></svg></button>
+    <button class="light" style="--c:#FFC233" data-i="3" role="tab" aria-label="كهرباء السيارة"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></button>
+    <button class="light" style="--c:#FF7A1A" data-i="4" role="tab" aria-label="العفشة"><svg viewBox="0 0 24 24"><path d="M7 2h2v3h6V2h2v3a2 2 0 0 1-2 2h-1v2.2l2 1-1 1.8-2-1-2 1 2 1-1 1.8-2-1-2 1 2 1-1 1.8-2-1V20h3v2H7v-2h3v-2.4l-1-.6 1-1.8 2 1 2-1-2-1 1-1.8 2 1 2-1-2-1V7H9a2 2 0 0 1-2-2z"/></svg></button>
+    <button class="light" style="--c:#2BD97C" data-i="5" role="tab" aria-label="كشف كمبيوتر"><svg viewBox="0 0 24 24"><path d="M3 4h18v12H3zm2 2v8h14V6zm3 12h8v2H8zM6 11h2l1.5-3 2 5 1.5-2H18v1.5h-4.2L12 15l-2-5-.8 1.5H6z"/></svg></button>
+   </div>
+   <p class="hint">☝ اضغط على أي لمبة</p>
+  </div>
+  <div class="fix" id="fix">
+   <img id="fimg" src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=700&q=70" alt="">
+   <div class="t"><small id="fs">بطاريات</small><h3 id="fh">لمبة البطارية حمراء؟</h3><p id="fp">ممكن البطارية ضعفت أو الدينمو ما يشحن. نفحصها ونقولك وش المشكلة بالضبط، ونركب بطارية جديدة إذا احتجت.</p></div>
+  </div>
+  <div class="ctas"><a class="btn o" href="https://wa.me/966550529432?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%AA%D9%8A%20%D9%81%D9%8A%D9%87%D8%A7%20%D9%85%D8%B4%D9%83%D9%84%D8%A9">ارسل مشكلة سيارتك واتساب</a><a class="btn g" href="#map">موقع الورشة</a></div>
+ </div>
+</header>
+
+<section class="scan">
+ <div class="wrap g">
+  <div>
+   <h2 class="rv">كشف كمبيوتر،<br>بدون تخمين</h2>
+   <p class="m rv">نوصّل جهاز الفحص بسيارتك ونقرأ الأعطال المسجلة، وبعدها نشرح لك وش الخربان ووش له أولوية، قبل ما نلمس شي.</p>
+   <p class="m rv">هذا مثال لشكل التقرير:</p>
+  </div>
+  <div class="term" id="term">
+   <div class="bar"><i></i><i></i><i></i></div>
+   <div class="ln"><span>البطارية والشحن</span><span class="ok">سليم ✓</span></div>
+   <div class="ln"><span>حساسات المكينة</span><span class="warn">يحتاج متابعة</span></div>
+   <div class="ln"><span>ضغط فريون المكيف</span><span class="bad">ناقص ✗</span></div>
+   <div class="ln"><span>كهرباء الإضاءة</span><span class="ok">سليم ✓</span></div>
+   <div class="ln"><span>العفشة والمساعدات</span><span class="ok">سليم ✓</span></div>
+   <div class="done">← النتيجة: تعبئة فريون + متابعة الحساس</div>
+  </div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <h2 class="rv">كل شغل سيارتك عندنا</h2>
+  <p class="m rv">مرّر على الصور وشوفها بالألوان</p>
+  <div class="cards">
+   <div class="card rv"><img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=700&q=70" alt="فني يصلح مكينة سيارة" loading="lazy"><span class="tag">ميكانيكا</span><div class="t"><h3>ميكانيكي</h3><p>أعطال المكينة والشغل الميكانيكي.</p></div></div>
+   <div class="card rv"><img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=700&q=70" alt="مكينة سيارة مفتوحة" loading="lazy"><span class="tag">كهرباء</span><div class="t"><h3>كهربائي وتمديدات</h3><p>أعطال الكهرباء والإضاءة، والتربيط والتركيب.</p></div></div>
+   <div class="card rv"><img src="https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=700&q=70" alt="فني يفحص كفر سيارة" loading="lazy"><span class="tag">عفشة</span><div class="t"><h3>عفشة</h3><p>صوت تحت السيارة أو هزة في الطريق؟ نفحصها.</p></div></div>
+   <div class="card rv"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=700&q=70" alt="مفتاح ربط داخل محرك" loading="lazy"><span class="tag">بطاريات</span><div class="t"><h3>بطاريات</h3><p>فحص وتبديل البطارية.</p></div></div>
+   <div class="card rv"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=70" alt="سيور محرك" loading="lazy"><span class="tag">مكيف</span><div class="t"><h3>مكيف وفريون</h3><p>تعبئة فريون وصيانة مكيف السيارة.</p></div></div>
+   <div class="card rv"><img src="https://images.unsplash.com/photo-1498887960847-2a5e46312788?auto=format&fit=crop&w=700&q=70" alt="عداد سيارة" loading="lazy"><span class="tag">كمبيوتر</span><div class="t"><h3>كشف كمبيوتر</h3><p>قراءة الأعطال المسجلة في السيارة.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="honest">
+ <div class="wrap">
+  <h2 class="rv">نقولك المشكلة <span>بوضوح</span>،<br>ونصلحها بأمانة</h2>
+  <p class="rv">هذا أكثر شي يتكرر في تقييمات عملائنا على خرائط جوجل:</p>
+  <div class="quotes rv"><span>شرح واضح للمشكلة</span><span>بدون مبالغة</span><span>شغل نظيف ومرتب</span><span>تسليم في الوقت</span><span>تعامل محترم</span></div>
+ </div>
+</section>
+
+<section class="hours" id="map">
+ <div class="wrap g">
+  <div>
+   <h2 class="rv" style="font-size:clamp(30px,4vw,50px);font-weight:800">باقي كم على السكّر؟</h2>
+   <div class="fuel rv">
+    <div class="row"><span>فاضي</span><span>مليان</span></div>
+    <div class="tank"><i id="tank"></i></div>
+    <b id="fuelTxt">—</b>
+    <table class="tbl" id="tbl"></table>
+   </div>
+  </div>
+  <div class="map rv"><iframe title="موقع الورشة في الفيصلية" loading="lazy" src="https://maps.google.com/maps?q=21.5796063,39.1663377&z=16&output=embed"></iframe></div>
+ </div>
+</section>
+
+<section class="final">
+ <h2 class="rv">صوّر اللمبة<br>وارسلها لنا</h2>
+ <a class="btn rv" href="https://wa.me/966550529432">واتساب <bdi dir="ltr">055 052 9432</bdi></a>
+</section>
+<footer>ورشة صيانة سيارات · الفيصلية، جدة · الصور والتقرير توضيحية</footer>
+<a class="fab" href="https://wa.me/966550529432" aria-label="راسلنا واتساب"><svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<script>
+// gauges sweep
+setTimeout(()=>{n1.style.transform='rotate(95deg)';n2.style.transform='rotate(40deg)';arc1.style.strokeDashoffset=560*(1-0.96);arc2.style.strokeDashoffset=560*(1-0.66);
+ const ls=[...document.querySelectorAll('.light')];ls.forEach((l,i)=>setTimeout(()=>l.classList.add('on'),200+i*120));setTimeout(()=>ls.forEach((l,i)=>i&&l.classList.remove('on')),1400)},500);
+
+const F=[["بطاريات","لمبة البطارية حمراء؟","ممكن البطارية ضعفت أو الدينمو ما يشحن. نفحصها ونقولك وش المشكلة بالضبط، ونركب بطارية جديدة إذا احتجت.","1619642751034-765dfdf7c58e","#FF3B3B"],
+["ميكانيكا","لمبة المكينة طالعة؟","لا تتجاهلها. نسوي كشف كمبيوتر ونعرف العطل، ونصلحه قبل ما يكبر.","1615906655593-ad0386982a0f","#FFC233"],
+["مكيف السيارة","المكيف ما يبرد؟","غالبًا الفريون ناقص أو فيه عطل في المكيف. نفحصه ونعبي الفريون.","1486262715619-67b85e0b08d3","#3BB8FF"],
+["كهرباء","شي كهربائي ما يشتغل؟","إضاءة، أفياش، أو تمديدات. كهربائي السيارات عندنا يتتبع العطل ويصلحه.","1625047509248-ec889cbff17f","#FFC233"],
+["عفشة","صوت أو هزة وأنت تسوق؟","نفحص العفشة والمساعدات ونقولك وش يحتاج تبديل.","1645445522156-9ac06bc7a767","#FF7A1A"],
+["كشف كمبيوتر","ما تدري وش المشكلة؟","نوصل جهاز الفحص ونقرأ كل الأعطال المسجلة في سيارتك.","1498887960847-2a5e46312788","#2BD97C"]];
+const lights=[...document.querySelectorAll('.light')],fix=document.getElementById('fix');
+lights.forEach(l=>l.onclick=()=>{const i=+l.dataset.i;lights.forEach(x=>{x.classList.toggle('on',x===l);x.setAttribute('aria-selected',x===l)});
+ fix.classList.add('swap');setTimeout(()=>{const f=F[i];fs.textContent=f[0];fh.textContent=f[1];fp.textContent=f[2];fimg.src=`https://images.unsplash.com/photo-${f[3]}?auto=format&fit=crop&w=700&q=70`;fix.style.setProperty('--c',f[4]);fix.classList.remove('swap')},300)});
+
+// hours: Sat-Thu 9:00-23:30, Fri 15:00-23:00 (Wed per Maps 9-11:30 too)
+const H={0:[9,23.5],1:[9,23.5],2:[9,23.5],3:[9,23.5],4:[9,23.5],5:[15,23],6:[9,23.5]};
+const names=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const f=x=>{const h=Math.floor(x),m=x%1?':30':'';const hh=h>12?h-12:h;return hh+m+(h<12?' ص':' م')};
+tbl.innerHTML=[6,0,1,2,3,4,5].map(i=>`<tr><td>${names[i]}</td><td>${f(H[i][0])} – ${f(H[i][1])}</td></tr>`).join('');
+function tick(){const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Riyadh'})),d=n.getDay(),t=n.getHours()+n.getMinutes()/60;
+ clock.textContent=String(n.getHours()).padStart(2,'0')+':'+String(n.getMinutes()).padStart(2,'0');
+ const [a,b]=H[d],open=t>=a&&t<b;openTxt.textContent=open?'الورشة مفتوحة':'الورشة مسكّرة';
+ const left=open?(b-t):0,p=open?left/(b-a):0;
+ fuelTxt.textContent=open?`باقي ${Math.floor(left)} ساعة و${Math.round((left%1)*60)} دقيقة`:`مسكّرين الحين · نفتح ${f(H[(t<a?d:(d+1)%7)][0])}`;
+ return p}
+let P=tick();setInterval(()=>{P=tick()},30000);
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');
+ if(el.id==='term'){[...el.querySelectorAll('.ln')].forEach((l,i)=>setTimeout(()=>l.classList.add('in'),300+i*450));setTimeout(()=>el.querySelector('.done').classList.add('in'),300+5*450+300)}
+ if(el.querySelector&&el.querySelector('#tank'))setTimeout(()=>tank.style.width=(P*100)+'%',200);
+ io.unobserve(el)}),{threshold:.25});
+document.querySelectorAll('.rv,#term').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
