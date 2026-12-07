@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>مؤسسة الكناني – كهربائي وسباك منازل في الياقوت، جدة</title>
+<meta name="description" content="فني كهرباء وسباكة للمنازل في جدة، حي الياقوت. كل يوم من 7 الصبح لين 11 بالليل.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0C1B33;--navy2:#13284A;--y:#FFC21A;--b:#2FA8FF;--ink:#0C1B33;--paper:#F3F5F8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.7;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%}
+.preview{background:#000;color:#fff;text-align:center;font-size:13px;padding:7px 12px;position:sticky;top:0;z-index:60}
+.wrap{width:min(1200px,90vw);margin-inline:auto}
+
+/* HERO: dark until switched on */
+.hero{background:#05080F;color:#fff;min-height:calc(100vh - 34px);position:relative;overflow:hidden;transition:background 1s}
+body.lit .hero{background:var(--navy)}
+.hero nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;position:relative;z-index:3}
+.logo{font-weight:900;font-size:22px}.logo span{color:var(--y)}
+.live{font-size:14px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.07);padding:6px 14px;border-radius:99px}
+.live i{width:9px;height:9px;border-radius:50%;background:#777}.live.on i{background:#4BE38B;box-shadow:0 0 10px #4BE38B;animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.3}}
+.hero .wrap.main{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;min-height:76vh;position:relative;z-index:2}
+.hero h1{font-size:clamp(42px,6.4vw,92px);font-weight:900;line-height:1.1;color:#3A4459;transition:color 1s,text-shadow 1s}
+body.lit .hero h1{color:#fff}
+body.lit .hero h1 .y{color:var(--y);text-shadow:0 0 40px rgba(255,194,26,.45)}
+.hero h1 .w{color:#3A4459}
+body.lit .hero h1 .w{color:var(--b)}
+.hero p{font-size:19px;max-width:40ch;margin:20px 0 30px;color:#5A6376;transition:color 1s}
+body.lit .hero p{color:#B9C4D8}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;opacity:.25;pointer-events:none;transition:opacity 1s}
+body.lit .ctas{opacity:1;pointer-events:auto}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:16px 28px;border-radius:12px;font-weight:800;text-decoration:none;font-size:17px;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.y{background:var(--y);color:var(--navy)}
+.btn.o{border:2px solid rgba(255,255,255,.4);color:#fff}
+.btn:focus-visible,.switch:focus-visible{outline:3px solid var(--b);outline-offset:4px}
+
+/* switch + bulb */
+.lamp{display:flex;flex-direction:column;align-items:center;gap:26px}
+.bulb{width:180px;height:240px;position:relative}
+.bulb svg{width:100%;height:100%;overflow:visible}
+.glass{fill:#1A2233;transition:fill .6s}
+body.lit .glass{fill:#FFE28A}
+.halo{opacity:0;transition:opacity .8s}
+body.lit .halo{opacity:1;animation:hum 3s ease-in-out infinite}
+@keyframes hum{50%{opacity:.75}}
+.fil{stroke:#55607A;transition:stroke .4s}
+body.lit .fil{stroke:#FF8A00}
+.switch{width:120px;height:180px;border-radius:22px;background:#E9ECF2;border:none;cursor:pointer;position:relative;box-shadow:inset 0 -6px 0 #C5CBD6,0 20px 40px rgba(0,0,0,.4)}
+.switch .knob{position:absolute;left:24px;right:24px;height:72px;border-radius:12px;background:#fff;box-shadow:0 6px 0 #C5CBD6;top:22px;transition:top .25s cubic-bezier(.3,1.5,.5,1)}
+body.lit .switch .knob{top:84px;box-shadow:0 -6px 0 #C5CBD6}
+.hint{font-size:15px;color:var(--y);font-weight:700;animation:nudge 1.6s ease-in-out infinite}
+body.lit .hint{animation:none;color:#B9C4D8}
+@keyframes nudge{50%{transform:translateY(-6px)}}
+
+/* wires drawing */
+.wires{position:absolute;inset:0;z-index:1;pointer-events:none}
+.wires path{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;opacity:.0;transition:stroke-dashoffset 2.6s ease,opacity .3s}
+body.lit .wires path{stroke-dashoffset:0;opacity:.55}
+.wires .p1{stroke:var(--y)}.wires .p2{stroke:var(--b)}.wires .p3{stroke:#fff;opacity:0}
+body.lit .wires .p3{opacity:.15}
+
+/* split */
+.split{display:flex;height:82vh;min-height:520px}
+.side{flex:1;position:relative;overflow:hidden;color:#fff;display:flex;align-items:flex-end;padding:50px;transition:flex 0.7s cubic-bezier(.2,.8,.2,1);text-decoration:none}
+.side:hover,.side:focus-visible{flex:1.7}
+.side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.side:hover img{transform:scale(1.06)}
+.side::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(12,27,51,.95),rgba(12,27,51,.1) 60%)}
+.side.e::after{background:linear-gradient(to top,rgba(40,26,0,.95),rgba(0,0,0,.05) 60%)}
+.side .in{position:relative;z-index:2}
+.side h2{font-size:clamp(40px,5vw,72px);font-weight:900;line-height:1}
+.side.e h2{color:var(--y)}.side.w h2{color:var(--b)}
+.side ul{list-style:none;margin-top:16px;font-size:18px}
+.side li::before{content:"— "}
+
+/* sub services cards */
+.cards{padding:110px 0}
+.cards h2,.when h2,.info h2{font-size:clamp(32px,4.2vw,54px);font-weight:900;line-height:1.2;margin-bottom:12px}
+.lead{color:#5A6376;max-width:50ch;margin-bottom:50px}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 1px 0 #DDE2EA;transition:transform .35s,box-shadow .35s;opacity:0;transform:translateY(40px)}
+.card.in{opacity:1;transform:none}
+.card:hover{transform:translateY(-8px);box-shadow:0 24px 40px rgba(12,27,51,.12)}
+.card img{height:190px;width:100%;object-fit:cover}
+.card div{padding:20px}
+.card small{font-weight:800;font-size:13px}
+.card.e small{color:#B88400}.card.w small{color:#1478C2}
+.card h3{font-size:20px;font-weight:800;margin:2px 0 6px}
+.card p{color:#5A6376;font-size:15px}
+
+/* when to call - flicker list */
+.when{background:var(--navy);color:#fff;padding:110px 0;position:relative;overflow:hidden}
+.when .lead{color:#B9C4D8}
+.sym{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sym div{display:flex;gap:18px;align-items:center;padding:22px 24px;border-radius:16px;background:var(--navy2);border:1px solid rgba(255,255,255,.06);font-size:19px;font-weight:600}
+.sym i{flex:0 0 46px;height:46px;border-radius:12px;display:grid;place-items:center;font-style:normal;font-size:22px}
+.sym .e i{background:rgba(255,194,26,.15);animation:flick 4s infinite}
+.sym .w i{background:rgba(47,168,255,.15)}
+@keyframes flick{0%,92%,100%{opacity:1}93%{opacity:.2}95%{opacity:1}97%{opacity:.3}}
+.drip{position:absolute;top:0;left:8%;width:4px;height:100%}
+.drip span{position:absolute;left:0;width:12px;height:16px;margin-left:-4px;background:var(--b);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;animation:fall 2.8s cubic-bezier(.5,0,1,1) infinite;opacity:.7}
+.drip span:nth-child(2){animation-delay:1.4s}
+@keyframes fall{0%{top:-20px;opacity:0}10%{opacity:.8}100%{top:100%;opacity:0}}
+
+/* info */
+.info{padding:110px 0}
+.ig{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:24px}
+.box{background:#fff;border-radius:20px;padding:30px}
+.box b{display:block;font-size:54px;font-weight:900;line-height:1;color:var(--navy)}
+.box b em{font-style:normal;color:var(--y);font-size:34px}
+.box p{color:#5A6376}
+.clock{font-size:54px;font-weight:900;line-height:1;direction:ltr;text-align:right}
+.map{height:380px;border-radius:20px;overflow:hidden}
+.map iframe{border:0;width:100%;height:100%}
+
+.final{background:var(--y);text-align:center;padding:120px 0}
+.final h2{font-size:clamp(38px,6vw,82px);font-weight:900;line-height:1.1;margin-bottom:26px}
+.final .btn{background:var(--navy);color:#fff}
+footer{text-align:center;padding:26px;font-size:14px;color:#5A6376}
+.fab{position:fixed;bottom:22px;left:22px;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3);z-index:50}
+.rv{opacity:0;transform:translateY(30px);transition:.9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+ .hero .wrap.main{grid-template-columns:1fr;padding:20px 0 60px}.lamp{order:-1;flex-direction:row;justify-content:center}.bulb{width:110px;height:150px}.switch{width:90px;height:136px}.switch .knob{height:52px;left:18px;right:18px;top:16px}body.lit .switch .knob{top:66px}
+ .split{flex-direction:column;height:auto}.side{min-height:340px;padding:30px}
+ .cg{grid-template-columns:1fr 1fr}.sym,.ig{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.card{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="preview">معاينة موقع من مازن – <bdi dir="ltr">0508701801</bdi> · مو الموقع الرسمي</div>
+
+<header class="hero">
+ <svg class="wires" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true">
+  <path class="p1" d="M-20 640 C 300 640, 380 380, 700 420 S 1100 300, 1460 200"/>
+  <path class="p2" d="M-20 720 C 260 700, 520 560, 760 600 S 1180 520, 1460 460"/>
+  <path class="p3" d="M-20 300 C 300 260, 600 160, 900 200 S 1300 120, 1460 80"/>
+ </svg>
+ <div class="wrap"><nav><div class="logo">مؤسسة <span>الكناني</span></div><div class="live" id="live"><i></i><span>—</span></div></nav></div>
+ <div class="wrap main">
+  <div>
+   <h1>عطل <span class="y">كهرباء</span><br>أو تسريب <span class="w">موية</span><br>في البيت؟</h1>
+   <p>فني كهرباء وسباكة للمنازل في حي الياقوت بجدة. كل يوم من 7 الصبح لين 11 بالليل.</p>
+   <div class="ctas">
+    <a class="btn y" href="https://wa.me/966577016056?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B9%D8%B7%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A8%D9%8A%D8%AA">راسلنا واتساب</a>
+    <a class="btn o" href="tel:0577016056">اتصل <bdi dir="ltr">057 701 6056</bdi></a>
+   </div>
+  </div>
+  <div class="lamp">
+   <div class="bulb" aria-hidden="true"><svg viewBox="0 0 180 240">
+    <circle class="halo" cx="90" cy="90" r="120" fill="url(#g)"/>
+    <defs><radialGradient id="g"><stop offset="0" stop-color="#FFC21A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC21A" stop-opacity="0"/></radialGradient></defs>
+    <path class="glass" d="M90 10a70 70 0 0 0-40 127c10 8 14 18 14 30v8h52v-8c0-12 4-22 14-30A70 70 0 0 0 90 10z"/>
+    <path class="fil" d="M72 175 V120 l8-14 10 14 10-14 8 14 V175" fill="none" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="62" y="182" width="56" height="12" rx="4" fill="#8A93A6"/><rect x="66" y="198" width="48" height="10" rx="4" fill="#8A93A6"/><rect x="74" y="212" width="32" height="12" rx="6" fill="#5A6376"/>
+   </svg></div>
+   <button class="switch" id="sw" aria-pressed="false" aria-label="شغّل النور"><span class="knob"></span></button>
+   <span class="hint" id="hint">اضغط وشغّل النور ☝</span>
+  </div>
+ </div>
+</header>
+
+<div class="split">
+ <a class="side e" href="#cards"><img src="https://images.unsplash.com/photo-1635335874521-7987db781153?auto=format&fit=crop&w=1200&q=75" alt="أسلاك وقواطع كهرباء"><div class="in"><h2>كهرباء</h2><ul><li>أعطال وتمديدات</li><li>لوحات وقواطع</li><li>أفياش وإنارة</li></ul></div></a>
+ <a class="side w" href="#cards"><img src="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&fit=crop&w=1200&q=75" alt="فني يصلح مواسير تحت المغسلة"><div class="in"><h2>سباكة</h2><ul><li>تسريبات ومواسير</li><li>خلاطات</li><li>سخانات</li></ul></div></a>
+</div>
+
+<section class="cards" id="cards">
+ <div class="wrap">
+  <h2 class="rv">نجيك البيت ونصلحها</h2>
+  <p class="lead rv">من عطل صغير لين تمديد كامل، كهرباء أو سباكة.</p>
+  <div class="cg" id="cg">
+   <article class="card e"><img src="https://images.unsplash.com/photo-1758101755915-462eddc23f57?auto=format&fit=crop&w=600&q=70" alt="فحص لوحة كهرباء" loading="lazy"><div><small>كهرباء</small><h3>أعطال وتمديدات</h3><p>فحص العطل، الأفياش، الإنارة، والتمديدات الجديدة.</p></div></article>
+   <article class="card e"><img src="https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=600&q=70" alt="قواطع كهرباء" loading="lazy"><div><small>كهرباء</small><h3>لوحات وقواطع</h3><p>تركيب وصيانة اللوحة والقواطع.</p></div></article>
+   <article class="card w"><img src="https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=600&q=70" alt="خلاط موية" loading="lazy"><div><small>سباكة</small><h3>تسريبات وخلاطات</h3><p>كشف التسريب وإصلاحه، وتبديل الخلاطات.</p></div></article>
+   <article class="card w"><img src="https://images.unsplash.com/photo-1620653713380-7a34b773fef8?auto=format&fit=crop&w=600&q=70" alt="سخان موية" loading="lazy"><div><small>سباكة</small><h3>سخانات</h3><p>تركيب وتبديل السخانات وتوصيلها.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="when">
+ <div class="drip" aria-hidden="true"><span></span><span></span></div>
+ <div class="wrap">
+  <h2 class="rv">متى تكلمنا؟</h2>
+  <p class="lead rv">إذا شفت واحد من هذي، لا تأجله:</p>
+  <div class="sym">
+   <div class="e rv"><i>💡</i>النور يرمش أو ينطفي لحاله</div>
+   <div class="w rv"><i>💧</i>تسريب تحت المغسلة أو بقعة في الجدار</div>
+   <div class="e rv"><i>🔌</i>فيش يسخن أو يطلع منه صوت</div>
+   <div class="w rv"><i>🚿</i>السخان ما يسخن زين</div>
+   <div class="e rv"><i>⚡</i>القاطع يفصل كل شوي</div>
+   <div class="w rv"><i>🔧</i>خلاط يقطّر وما يسكر</div>
+  </div>
+ </div>
+</section>
+
+<section class="info">
+ <div class="wrap">
+  <h2 class="rv">نشتغل 16 ساعة كل يوم</h2>
+  <p class="lead rv">من 7 الصبح لين 11 بالليل، طول الأسبوع.</p>
+  <div class="ig">
+   <div class="box rv"><b>4.9<em>★</em></b><p>تقييمنا على خرائط جوجل من 94 تقييم</p></div>
+   <div class="box rv"><div class="clock" id="clock">--:--</div><p id="clockTxt">الوقت الحين في جدة</p></div>
+   <div class="box rv"><b style="font-size:30px;line-height:1.3">الياقوت</b><p>طريق الملك فيصل بن عبدالعزيز، جدة</p></div>
+  </div>
+  <div class="map rv"><iframe title="موقع مؤسسة الكناني" loading="lazy" src="https://maps.google.com/maps?q=%D9%85%D8%A4%D8%B3%D8%B3%D8%A9%20%D8%A7%D9%84%D9%83%D9%86%D8%A7%D9%86%D9%8A%20%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%20%D9%85%D9%86%D8%A7%D8%B2%D9%84%20%D8%AC%D8%AF%D8%A9&z=15&output=embed"></iframe></div>
+ </div>
+</section>
+
+<section class="final">
+ <h2 class="rv">صوّر العطل<br>وارسله لنا</h2>
+ <a class="btn rv" href="https://wa.me/966577016056">راسلنا واتساب <bdi dir="ltr">057 701 6056</bdi></a>
+</section>
+<footer>مؤسسة الكناني · كهربائي وسباك منازل · الياقوت، جدة<br><small>الصور توضيحية</small></footer>
+<a class="fab" href="https://wa.me/966577016056" aria-label="راسلنا واتساب"><svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<script>
+const sw=document.getElementById('sw'),hint=document.getElementById('hint');
+function setLit(v){document.body.classList.toggle('lit',v);sw.setAttribute('aria-pressed',v);sw.setAttribute('aria-label',v?'طفّ النور':'شغّل النور');hint.textContent=v?'تمام، النور شغّال ✓':'اضغط وشغّل النور ☝'}
+sw.onclick=()=>setLit(!document.body.classList.contains('lit'));
+// auto-on after a few seconds if visitor doesn't click, so content is never hidden
+setTimeout(()=>{if(!document.body.classList.contains('lit'))setLit(true)},4500);
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)setLit(true);
+
+const riy=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Riyadh'}));
+function tick(){const n=riy(),h=n.getHours(),m=n.getMinutes();
+ document.getElementById('clock').textContent=String(h).padStart(2,'0')+':'+String(m).padStart(2,'0');
+ const open=h>=7&&h<23,live=document.getElementById('live');live.classList.toggle('on',open);
+ live.querySelector('span').textContent=open?'شغّالين الحين':'نرجع 7 الصبح';
+ let left=open?(23*60)-(h*60+m):null;
+ document.getElementById('clockTxt').textContent=open?`الوقت في جدة · باقي ${Math.floor(left/60)} ساعة و${left%60} دقيقة على السكّر`:'الوقت في جدة · مسكّرين الحين'}
+tick();setInterval(tick,30000);
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+ if(e.target.id==='cg')[...e.target.children].forEach((c,i)=>setTimeout(()=>c.classList.add('in'),i*140));io.unobserve(e.target)}),{threshold:.2});
+document.querySelectorAll('.rv,#cg').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
