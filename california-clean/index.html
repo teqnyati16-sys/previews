@@ -119,7 +119,7 @@ footer{background:var(--blue);color:#CFE0FF;text-align:center;padding:20px;font-
 <header class="hero">
  <div class="bubbles" aria-hidden="true" id="bub"></div>
  <div class="wrap">
-  <nav><div class="logo">كاليفورنيا كلين كير<small>مغاسل · النعيم، جدة</small></div><div class="open" id="open"><i></i><span>—</span></div></nav>
+  <nav><div class="logo">كاليفورنيا كلين كير<small>مغاسل · النعيم، جدة</small></div><div class="open" id="openPill"><i></i><span>—</span></div></nav>
   <div class="g">
    <div>
     <h1 class="rv">ملابسك ترجع<br><span>كأنها جديدة</span></h1>
@@ -206,7 +206,7 @@ const names=['الأحد','الاثنين','الثلاثاء','الأربعاء'
 const f=x=>{const h=Math.floor(x),m=x%1?':30':'';const hh=h>12?h-12:h;return hh+m+(h<12?' ص':' م')};
 function tick(){const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Riyadh'})),d=n.getDay(),t=n.getHours()+n.getMinutes()/60;
  lcd.textContent=String(n.getHours()).padStart(2,'0')+':'+String(n.getMinutes()).padStart(2,'0');
- const o=t>=H[d][0]&&t<H[d][1];open.classList.toggle('on',o);open.querySelector('span').textContent=o?'مفتوحين الحين':'مسكّرين الحين';
+ const o=t>=H[d][0]&&t<H[d][1];openPill.classList.toggle('on',o);openPill.querySelector('span').textContent=o?'مفتوحين الحين':'مسكّرين الحين';
  hrs.innerHTML=[6,0,1,2,3,4,5].map(i=>`<tr class="${i===d?'today':''}"><td>${names[i]}</td><td>${f(H[i][0])} – ${f(H[i][1])}</td></tr>`).join('')}
 tick();setInterval(tick,30000);
 
