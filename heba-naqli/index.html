@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>مكتب المحامية هبة الله نقلي للمحاماة والاستشارات القانونية – الروضة، جدة</title>
+<meta name="description" content="استشارات قانونية ومتابعة القضايا. مكتب المحامية هبة الله نقلي في حي الروضة بجدة.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F4F5F7;--white:#fff;--ink:#14213D;--ink2:#22325A;--seal:#8C1C2E;--mute:#5E6780;--rule:#D9DCE4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans Arabic',sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.9;overflow-x:hidden}
+h1,h2,h3{font-family:'Markazi Text',serif;font-weight:700;line-height:1.15}
+a{color:inherit}img{display:block;max-width:100%}
+.preview{background:#000;color:#fff;text-align:center;font-size:13px;padding:7px 12px;position:sticky;top:0;z-index:60}
+.wrap{width:min(1120px,88vw);margin-inline:auto}
+/* ink progress line */
+.ink{position:fixed;top:0;right:0;width:4px;height:100vh;z-index:55;background:transparent}
+.ink i{display:block;width:100%;height:0;background:var(--seal)}
+
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--rule)}
+.mark{display:flex;align-items:center;gap:12px;font-family:'Markazi Text';font-size:22px;font-weight:700}
+.mark .m{width:42px;height:42px;border:2px solid var(--ink);display:grid;place-items:center;font-size:24px;border-radius:50%}
+nav a{font-size:15px;text-decoration:none}
+
+/* hero */
+.hero{padding:80px 0 100px;position:relative}
+.hero .g{display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:end}
+.hero small{color:var(--seal);font-weight:600}
+.hero h1{font-size:clamp(52px,8vw,118px);margin:10px 0 20px}
+.hero h1 .tw{color:var(--seal);border-left:3px solid var(--seal);padding-left:4px;animation:caret .8s steps(1) infinite}
+@keyframes caret{50%{border-color:transparent}}
+.hero p{max-width:46ch;color:var(--mute);font-size:18px}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:15px 28px;font-weight:600;text-decoration:none;transition:.25s;border-radius:4px}
+.btn.d{background:var(--ink);color:#fff}.btn.d:hover{background:var(--seal)}
+.btn.o{border:1.5px solid var(--ink);margin-inline-start:10px}
+.btn:focus-visible,summary:focus-visible{outline:3px solid var(--seal);outline-offset:3px}
+.ctas{margin-top:34px}
+.paper{background:var(--white);border:1px solid var(--rule);padding:30px;position:relative;box-shadow:12px 12px 0 var(--rule);transform:rotate(-2deg);transition:transform .6s}
+.paper:hover{transform:rotate(0)}
+.paper::before{content:"";position:absolute;inset:10px;border:1px dashed var(--rule);pointer-events:none}
+.paper h3{font-size:26px;margin-bottom:8px}
+.paper ul{list-style:none;font-size:15px;color:var(--mute)}
+.paper li{padding:6px 0;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between}
+.paper li b{color:var(--ink)}
+
+/* image band */
+.band{height:70vh;min-height:420px;position:relative;overflow:hidden}
+.band img{position:absolute;inset:-10% 0;width:100%;height:120%;object-fit:cover;filter:grayscale(1) contrast(1.05);will-change:transform}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,33,61,.85),rgba(20,33,61,.2))}
+.band blockquote{position:absolute;right:6vw;bottom:12%;z-index:2;color:#fff;font-family:'Markazi Text';font-size:clamp(34px,5vw,66px);max-width:16ch;line-height:1.15}
+
+/* articles */
+.arts{padding:110px 0}
+.arts h2,.how h2,.faq h2{font-size:clamp(38px,5vw,64px)}
+.arts .m,.how .m{color:var(--mute);margin:6px 0 40px}
+.art{display:grid;grid-template-columns:140px 1fr 1fr;gap:30px;padding:36px 0;border-top:1px solid var(--rule);align-items:start;position:relative}
+.art:last-child{border-bottom:1px solid var(--rule)}
+.art .no{font-family:'Markazi Text';font-size:22px;color:var(--seal)}
+.art h3{font-size:38px}
+.art p{color:var(--mute)}
+.art::after{content:"";position:absolute;top:-1px;right:0;height:1px;width:0;background:var(--ink);transition:width 1.2s cubic-bezier(.7,0,.2,1)}
+.art.in::after{width:100%}
+
+/* how - steps folder tabs */
+.how{padding:110px 0;background:var(--ink);color:#fff}
+.how .m{color:#A8B2CC}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.tabs div{padding:34px 26px;border-top:3px solid rgba(255,255,255,.15);position:relative;transition:border-color .5s}
+.tabs div.in{border-color:#fff}
+.tabs div::before{counter-increment:s;content:"٠" counter(s,arabic-indic);font-family:'Markazi Text';font-size:56px;color:var(--seal);display:block;line-height:1;margin-bottom:14px;filter:brightness(1.6)}
+.tabs h3{font-size:28px;margin-bottom:8px}
+.tabs p{color:#C6CDDF;font-size:15px}
+
+/* reviews themes */
+.rev{padding:110px 0}
+.rev .g{display:grid;grid-template-columns:auto 1fr;gap:70px;align-items:center}
+.score{font-family:'Markazi Text';font-size:clamp(120px,16vw,220px);line-height:.85;color:var(--ink)}
+.score small{display:block;font-family:'IBM Plex Sans Arabic';font-size:15px;color:var(--mute);margin-top:14px}
+.themes{display:flex;flex-direction:column;gap:14px}
+.theme{display:flex;gap:16px;align-items:center;font-size:clamp(22px,2.4vw,30px);font-family:'Markazi Text';font-weight:700;opacity:.2;transition:opacity .6s}
+.theme.in{opacity:1}
+.theme i{width:46px;height:2px;background:var(--seal);flex:0 0 46px}
+.rev .note{font-size:14px;color:var(--mute);margin-top:20px}
+
+/* faq */
+.faq{padding:100px 0;background:var(--white)}
+details{border-bottom:1px solid var(--rule);padding:22px 0}
+summary{font-family:'Markazi Text';font-size:28px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::after{content:"+";font-size:34px;color:var(--seal);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);margin-top:10px;max-width:60ch}
+
+/* visit + stamp */
+.visit{padding:110px 0}
+.visit .g{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:center}
+.visit h2{font-size:clamp(38px,5vw,60px)}
+.visit p{color:var(--mute)}
+.map{height:380px;border:1px solid var(--rule);filter:grayscale(1)}
+.map iframe{border:0;width:100%;height:100%}
+.final{text-align:center;padding:130px 0;position:relative;overflow:hidden;background:var(--white);border-top:1px solid var(--rule)}
+.final h2{font-size:clamp(44px,7vw,96px);margin-bottom:26px}
+.stamp{position:absolute;top:18%;left:12%;width:170px;height:170px;border:5px double var(--seal);border-radius:50%;color:var(--seal);display:grid;place-items:center;text-align:center;font-family:'Markazi Text';font-size:24px;font-weight:700;transform:scale(2.6) rotate(-30deg);opacity:0;transition:transform .45s cubic-bezier(.5,1.8,.5,1),opacity .2s;mix-blend-mode:multiply}
+.stamp.in{transform:scale(1) rotate(-14deg);opacity:.85}
+footer{text-align:center;padding:24px;font-size:13px;color:var(--mute)}
+.fab{position:fixed;bottom:22px;left:22px;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:50}
+.rv{opacity:0;transform:translateY(26px);transition:.9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media (max-width:900px){.hero .g,.rev .g,.visit .g{grid-template-columns:1fr}.art{grid-template-columns:1fr;gap:6px}.tabs{grid-template-columns:1fr 1fr}.btn.o{margin:10px 0 0}.stamp{left:4%;top:6%;width:120px;height:120px;font-size:18px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.theme{opacity:1}.stamp{opacity:.85;transform:rotate(-14deg)}}
+</style>
+</head>
+<body>
+<div class="preview">معاينة موقع من مازن – <bdi dir="ltr">0508701801</bdi> · مو الموقع الرسمي</div>
+<div class="ink" aria-hidden="true"><i id="ink"></i></div>
+
+<div class="wrap"><nav><div class="mark"><span class="m">ه</span>المحامية هبة الله نقلي</div><a href="tel:0507929362"><bdi dir="ltr">050 792 9362</bdi></a></nav></div>
+
+<header class="hero">
+ <div class="wrap g">
+  <div>
+   <small class="rv">مكتب محاماة واستشارات قانونية · الروضة، جدة</small>
+   <h1 class="rv">نوقف معك في<br><span class="tw" id="tw">قضيتك</span></h1>
+   <p class="rv">استشارات قانونية ومتابعة القضايا بأنواعها، مع رد سريع وشرح واضح لموقفك القانوني من أول تواصل.</p>
+   <div class="ctas rv"><a class="btn d" href="https://wa.me/966507929362?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9">اطلب استشارة واتساب</a><a class="btn o" href="tel:0507929362">اتصال مباشر</a></div>
+  </div>
+  <aside class="paper rv">
+   <h3>ملف تعريفي</h3>
+   <ul>
+    <li><span>المكتب</span><b>هبة الله نقلي</b></li>
+    <li><span>الحي</span><b>الروضة، جدة</b></li>
+    <li><span>تقييم جوجل</span><b>4.8 ★</b></li>
+    <li><span>عدد التقييمات</span><b>29</b></li>
+    <li><span>التواصل</span><b><bdi dir="ltr">050 792 9362</bdi></b></li>
+   </ul>
+  </aside>
+ </div>
+</header>
+
+<section class="band">
+ <img id="bandImg" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1800&q=70" alt="توقيع أوراق رسمية">
+ <blockquote class="rv">حقك يستاهل أحد يفهمه ويوقف معه.</blockquote>
+</section>
+
+<section class="arts">
+ <div class="wrap">
+  <h2 class="rv">وش نقدم</h2>
+  <p class="m rv">خدمات المكتب</p>
+  <div class="art rv"><span class="no">أولًا</span><h3>الاستشارات القانونية</h3><p>تشرح لنا موضوعك، ونوضح لك موقفك القانوني والخيارات اللي قدامك بلغة مفهومة.</p></div>
+  <div class="art rv"><span class="no">ثانيًا</span><h3>الترافع ومتابعة القضايا</h3><p>نتولى قضيتك ونتابعها خطوة بخطوة، ونبلغك بكل جديد فيها.</p></div>
+  <div class="art rv"><span class="no">ثالثًا</span><h3>رد سريع</h3><p>نرد على استفسارك بسرعة، لأن بعض المواضيع القانونية ما تحتمل التأخير.</p></div>
+ </div>
+</section>
+
+<section class="how">
+ <div class="wrap">
+  <h2 class="rv">كيف نبدأ؟</h2>
+  <p class="m rv">أربع خطوات من أول رسالة لين نهاية الموضوع</p>
+  <div class="tabs" id="tabs">
+   <div><h3>تواصل</h3><p>راسلنا واتساب أو اتصل، واكتب لنا نبذة عن موضوعك.</p></div>
+   <div><h3>نسمع منك</h3><p>نفهم التفاصيل ونطلع على الأوراق اللي عندك.</p></div>
+   <div><h3>نوضح لك</h3><p>نشرح موقفك القانوني والخيارات المتاحة لك.</p></div>
+   <div><h3>نتابع معك</h3><p>إذا قررت تكمل، نتولى الموضوع ونتابعه لين النهاية.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="rev">
+ <div class="wrap g">
+  <div class="score rv">4.8<small>على خرائط جوجل · 29 تقييم</small></div>
+  <div>
+   <div class="themes" id="themes">
+    <div class="theme"><i></i>احترافية وخبرة في القضايا</div>
+    <div class="theme"><i></i>سرعة في الرد والتواصل</div>
+    <div class="theme"><i></i>أسعار مناسبة</div>
+    <div class="theme"><i></i>أمانة ونزاهة</div>
+   </div>
+   <p class="note rv">ملخص لأكثر شي يتكرر في تقييمات العملاء على جوجل.</p>
+  </div>
+ </div>
+</section>
+
+<section class="faq">
+ <div class="wrap">
+  <h2 class="rv" style="margin-bottom:20px">أسئلة قبل التواصل</h2>
+  <details class="rv"><summary>وش أجهز قبل ما أتواصل؟</summary><p>اكتب نبذة قصيرة عن موضوعك، وجهّز أي أوراق أو عقود أو مراسلات لها علاقة.</p></details>
+  <details class="rv"><summary>كيف أطلب استشارة؟</summary><p>راسلنا واتساب على <bdi dir="ltr">050 792 9362</bdi> ونرتب معك الموعد والطريقة.</p></details>
+ </div>
+</section>
+
+<section class="visit">
+ <div class="wrap g">
+  <div><h2 class="rv">المكتب</h2><p class="rv">طريق صاري الفرعي، حي الروضة، جدة</p><p class="rv" style="margin-top:10px">للمواعيد: <bdi dir="ltr">050 792 9362</bdi></p></div>
+  <div class="map rv"><iframe title="موقع مكتب المحامية هبة الله نقلي" loading="lazy" src="https://maps.google.com/maps?q=21.5779021,39.1553071&z=16&output=embed"></iframe></div>
+ </div>
+</section>
+
+<section class="final" id="final">
+ <div class="stamp" id="stamp">مكتب<br>هبة الله نقلي</div>
+ <h2 class="rv">ابدأ بخطوة<br>ورسالة وحدة</h2>
+ <a class="btn d rv" href="https://wa.me/966507929362">راسلنا واتساب</a>
+</section>
+<footer>مكتب المحامية هبة الله نقلي للمحاماة والاستشارات القانونية · الروضة، جدة · الصور توضيحية</footer>
+<a class="fab" href="https://wa.me/966507929362" aria-label="راسلنا واتساب"><svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<script>
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// typewriter
+const W=['قضيتك','استشارتك','حقك'];let wi=0,ci=W[0].length,del=true;
+function type(){if(reduce)return;const w=W[wi];tw.textContent=w.slice(0,ci);
+ if(del){ci--;if(ci<0){del=false;wi=(wi+1)%W.length;ci=0}}else{ci++;if(ci>W[wi].length){del=true;ci=W[wi].length;setTimeout(type,1800);return}}
+ setTimeout(type,del?70:120)}
+setTimeout(type,2200);
+// ink progress + parallax
+function sc(){const h=document.documentElement.scrollHeight-innerHeight;ink.style.height=(scrollY/h*100)+'%';
+ if(!reduce){const r=bandImg.parentElement.getBoundingClientRect();bandImg.style.transform=`translateY(${r.top*-0.15}px)`}}
+addEventListener('scroll',sc,{passive:true});sc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');
+ if(el.id==='tabs')[...el.children].forEach((d,i)=>setTimeout(()=>d.classList.add('in'),i*300));
+ if(el.id==='themes')[...el.children].forEach((d,i)=>setTimeout(()=>d.classList.add('in'),i*350));
+ if(el.id==='final')setTimeout(()=>stamp.classList.add('in'),500);
+ io.unobserve(el)}),{threshold:.3});
+document.querySelectorAll('.rv,.art,#tabs,#themes,#final').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
