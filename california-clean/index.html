@@ -129,7 +129,7 @@ footer{background:var(--blue);color:#CFE0FF;text-align:center;padding:20px;font-
    <div class="machine rv" aria-hidden="true">
     <div class="panel"><span class="knob"></span><span class="lcd" id="lcd">00:00</span><span class="knob" style="animation-direction:reverse"></span></div>
     <div class="door"><div class="glass"><div class="drum">
-     <img src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=300&h=300&q=60" alt="">
+     <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=300&h=300&q=60" alt="">
      <img src="https://images.unsplash.com/photo-1635274605638-d44babc08a4f?auto=format&fit=crop&w=300&h=300&q=60" alt="">
      <img src="https://images.unsplash.com/photo-1782908199925-15d46fd1d9d4?auto=format&fit=crop&w=300&h=300&q=60" alt="">
     </div><div class="water"></div></div></div>
@@ -145,7 +145,7 @@ footer{background:var(--blue);color:#CFE0FF;text-align:center;padding:20px;font-
    <div class="c" id="cimgs">
     <img class="on" src="https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?auto=format&fit=crop&w=700&q=70" alt="ملابس داخل الغسالة">
     <img src="https://images.unsplash.com/photo-1604335398980-ededcadcc37d?auto=format&fit=crop&w=700&q=70" alt="غسالات في مغسلة">
-    <img src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=700&q=70" alt="ملابس نظيفة مطوية">
+    <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=700&q=70" alt="سلة غسيل">
     <img src="https://images.unsplash.com/photo-1635274605638-d44babc08a4f?auto=format&fit=crop&w=700&q=70" alt="ملابس مرتبة">
    </div>
   </div>
@@ -197,7 +197,7 @@ const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const bub=document.getElementById('bub');for(let i=0;i<16;i++){const s=document.createElement('span');const z=10+Math.random()*36;s.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*100}%;bottom:-60px;animation-duration:${10+Math.random()*14}s;animation-delay:${-Math.random()*20}s`;bub.appendChild(s)}
 
 // clothesline
-const imgs=['1782908199925-15d46fd1d9d4','1517677208171-0bc6725a3e60','1635274605638-d44babc08a4f','1604335398980-ededcadcc37d','1610557892470-55d9e80c0bce','1778731660248-044f78e8c1fb'];
+const imgs=['1782908199925-15d46fd1d9d4','1582735689369-4fe89db7114c','1635274605638-d44babc08a4f','1604335398980-ededcadcc37d','1610557892470-55d9e80c0bce','1778731660248-044f78e8c1fb'];
 rope.innerHTML=imgs.map((id,i)=>`<div class="hang" style="right:${2+i*17}%;animation-delay:${-i*.7}s"><img src="https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=400&h=460&q=65" alt="" loading="lazy"></div>`).join('');
 
 // hours
