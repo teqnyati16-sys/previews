@@ -5,180 +5,167 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>النقاء لتلميع السيارات – المروة، جدة</title>
-<meta name="description" content="تلميع سيارات في حي المروة بجدة، امتداد شارع حراء. كل يوم من 9 الصبح لين 12 بالليل.">
+<meta name="description" content="تلميع وتنظيف داخلي للسيارات في حي المروة بجدة، امتداد شارع حراء. كل يوم من 9 الصبح لين 12 بالليل.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Noto+Sans+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0E0B18;--bg2:#181326;--ink:#F1EEF8;--mute:#9A93B3;--mag:#E040FB;--sil:#D9DDE6;--line:rgba(255,255,255,.08)}
+:root{--bg:#141518;--bg2:#1C1E22;--sil:#C9CDD4;--acc:#4FA3E3;--ink:#ECEEF1;--mute:#9298A3;--line:rgba(255,255,255,.1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Alexandria',sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.75;overflow-x:hidden}
+body{font-family:'Noto Sans Arabic',sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.85}
+h1,h2,h3{font-family:'Lalezar',cursive;font-weight:400;line-height:1.15}
 a{color:inherit}img{display:block;max-width:100%}
 .preview{background:#000;color:#fff;text-align:center;font-size:13px;padding:7px 12px;position:sticky;top:0;z-index:60;border-bottom:1px solid #222}
-.wrap{width:min(1200px,92vw);margin-inline:auto}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;position:relative;z-index:3}
-.logo{font-weight:900;font-size:22px;background:linear-gradient(90deg,#fff,#9CA3AF,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200%;animation:chrome 4s linear infinite}
-@keyframes chrome{to{background-position:-200% 0}}
-nav a{font-size:14px;text-decoration:none;border:1px solid var(--line);padding:8px 16px;border-radius:99px}
+.wrap{width:min(1160px,90vw);margin-inline:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.logo{font-family:'Lalezar';font-size:28px}.logo span{color:var(--acc)}
+nav a{text-decoration:none;font-size:15px}
 
-/* spotlight hero */
-.hero{position:relative;height:calc(100vh - 34px);min-height:560px;overflow:hidden;--x:50%;--y:40%}
-.hero .car{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1485291571150-772bcfc10da5?auto=format&fit=crop&w=2000&q=75") center 60%/cover}
-.hero .dark{position:absolute;inset:0;background:radial-gradient(circle 260px at var(--x) var(--y),rgba(14,11,24,0) 0,rgba(14,11,24,.55) 55%,rgba(14,11,24,.94) 100%)}
-.hero .glint{position:absolute;inset:0;background:radial-gradient(circle 120px at var(--x) var(--y),rgba(224,64,251,.22),transparent 70%);mix-blend-mode:screen}
-.hero .txt{position:absolute;inset:auto 0 9% 0;z-index:2}
-.hero h1{font-size:clamp(46px,8vw,120px);font-weight:900;line-height:1;letter-spacing:-1px}
-.hero h1 span{background:linear-gradient(100deg,#fff 30%,var(--mag) 50%,#fff 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 3.5s ease-in-out infinite}
-@keyframes shine{0%{background-position:100% 0}60%,100%{background-position:-100% 0}}
-.hero p{color:var(--mute);max-width:40ch;margin:16px 0 26px;font-size:18px}
-.hint{position:absolute;top:90px;left:50%;translate:-50% 0;z-index:2;font-size:13px;color:var(--mute);background:rgba(0,0,0,.4);padding:6px 14px;border-radius:99px}
-.btn{display:inline-flex;gap:10px;align-items:center;padding:15px 28px;border-radius:12px;font-weight:800;text-decoration:none;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn.m{background:var(--mag);color:#1A0420}.btn.s{border:1px solid var(--line);margin-inline-start:10px;background:rgba(255,255,255,.04)}
-.btn:focus-visible,#range:focus-visible{outline:3px solid var(--sil);outline-offset:3px}
+.hero{padding:60px 0 100px}
+.hero .g{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.hero small{color:var(--acc)}
+.hero h1{font-size:clamp(52px,7.6vw,108px);margin:8px 0 18px}
+.hero h1 span{background:linear-gradient(100deg,#fff 35%,var(--acc) 50%,#fff 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%{background-position:100% 0}50%,100%{background-position:-100% 0}}
+.hero p{color:var(--mute);max-width:38ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:14px 28px;font-weight:600;text-decoration:none;border-radius:4px}
+.btn.a{background:var(--acc);color:#061524}.btn.l{border:1px solid var(--line)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.frames{position:relative;height:520px}
+.frames figure{position:absolute;overflow:hidden;border:1px solid var(--line);background:var(--bg2);padding:8px}
+.frames img{width:100%;height:100%;object-fit:cover}
+.f1{inset:0 0 110px 70px}.f2{width:46%;height:42%;left:0;bottom:0}
+.frames .tag{position:absolute;top:20px;left:24px;z-index:2;background:var(--bg);border:1px solid var(--line);padding:10px 14px}
+.frames .tag b{font-family:'Lalezar';font-size:30px;color:var(--acc);line-height:1;display:block}
+.frames .tag span{font-size:13px;color:var(--mute)}
 
-/* before/after */
-.ba{padding:110px 0}
-.ba h2,.steps h2,.visit h2{font-size:clamp(32px,4.6vw,60px);font-weight:900;line-height:1.15}
-.ba .m,.steps .m{color:var(--mute);margin:8px 0 34px}
-.compare{position:relative;height:min(70vh,560px);border-radius:28px;overflow:hidden;border:1px solid var(--line);user-select:none;touch-action:none}
-.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
-.compare .after{filter:saturate(1.35) contrast(1.15) brightness(1.08)}
-.compare .before{filter:saturate(.35) contrast(.8) brightness(.78) sepia(.25) blur(.4px);clip-path:inset(0 0 0 var(--p,50%))}
-.compare .dust{position:absolute;inset:0;background:radial-gradient(rgba(180,160,120,.18) 1px,transparent 1.5px) 0 0/7px 7px;clip-path:inset(0 0 0 var(--p,50%));pointer-events:none}
-.handle{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;background:#fff;translate:-50% 0;pointer-events:none}
-.handle::after{content:"⇆";position:absolute;top:50%;left:50%;translate:-50% -50%;width:56px;height:56px;border-radius:50%;background:#fff;color:var(--bg);display:grid;place-items:center;font-size:24px;font-weight:800;box-shadow:0 0 30px rgba(224,64,251,.6)}
-.tag{position:absolute;top:18px;padding:4px 14px;border-radius:99px;font-size:14px;background:rgba(0,0,0,.55)}
-.tag.a{left:18px}.tag.b{right:18px}
-#range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
-.bnote{color:var(--mute);font-size:13px;margin-top:10px}
+.svc{padding:100px 0;background:var(--bg2)}
+.svc h2,.work h2,.visit h2{font-size:clamp(36px,4.8vw,62px)}
+.lead{color:var(--mute);margin:8px 0 36px;max-width:52ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border:1px solid var(--line);background:var(--bg)}
+.card img{height:300px;width:100%;object-fit:cover}
+.card .t{padding:24px}
+.card h3{font-size:32px}
+.card p{color:var(--mute)}
 
-/* process steps with water beads */
-.steps{padding:110px 0;background:var(--bg2);position:relative;overflow:hidden}
-.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.st{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:24px;overflow:hidden;opacity:0;transform:translateY(40px);transition:.8s cubic-bezier(.2,.8,.2,1)}
-.st.in{opacity:1;transform:none}
-.st img{height:200px;width:100%;object-fit:cover}
-.st .t{padding:20px}
-.st small{color:var(--mag);font-weight:800}
-.st h3{font-size:22px;font-weight:800}
-.st p{color:var(--mute);font-size:15px}
-.beads span{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.9),rgba(255,255,255,.15) 40%,rgba(255,255,255,0) 70%);border:1px solid rgba(255,255,255,.2);animation:slide linear infinite;pointer-events:none}
-@keyframes slide{from{transform:translateY(-40px)}to{transform:translateY(110vh)}}
+.ba{padding:100px 0}
+.ba .g{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.ba img{width:100%;max-height:520px;object-fit:cover;border:1px solid var(--line)}
+.ba h2{font-size:clamp(34px,4.4vw,56px)}
 
-/* big stat */
-.stat{padding:110px 0;text-align:center}
-.stat b{display:block;font-size:clamp(100px,18vw,240px);font-weight:900;line-height:.9;background:linear-gradient(180deg,#fff,#6B6585);-webkit-background-clip:text;background-clip:text;color:transparent}
-.stat span{color:var(--mute);font-size:19px}
-.chips{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-.chips span{border:1px solid var(--line);padding:10px 18px;border-radius:99px;background:var(--bg2)}
+.work{padding:100px 0;background:var(--bg2)}
+.wg{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:10px}
+.wg figure{overflow:hidden}
+.wg figure:nth-child(1){grid-column:span 2;grid-row:span 2}
+.wg img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.wg figure:hover img{transform:scale(1.05)}
 
-/* visit */
+.rev{padding:100px 0;text-align:center}
+.rev b{font-family:'Lalezar';font-size:clamp(90px,13vw,160px);color:var(--acc);line-height:1;display:block}
+.rev .m{color:var(--mute)}
+
 .visit{padding:100px 0;background:var(--bg2)}
-.visit .g{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center}
-.open{display:inline-flex;gap:10px;align-items:center;margin:16px 0;padding:8px 18px;border-radius:99px;border:1px solid var(--line)}
-.open i{width:10px;height:10px;border-radius:50%;background:#555}.open.on i{background:#3BE38B;box-shadow:0 0 12px #3BE38B}
-.map{height:400px;border-radius:28px;overflow:hidden;filter:invert(.92) hue-rotate(200deg) saturate(.7)}
+.visit .g{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:center}
+.open{display:inline-flex;gap:10px;align-items:center;margin:14px 0;padding:6px 14px;border:1px solid var(--line)}
+.open i{width:9px;height:9px;border-radius:50%;background:#666}.open.on i{background:#3BE38B}
+.map{height:380px;border:1px solid var(--line);padding:8px;filter:grayscale(.4)}
 .map iframe{border:0;width:100%;height:100%}
-.final{text-align:center;padding:130px 0;background:radial-gradient(ellipse at center,#2A1240,var(--bg) 70%)}
-.final h2{font-size:clamp(40px,7vw,100px);font-weight:900;line-height:1.05;margin-bottom:26px}
-footer{text-align:center;padding:22px;font-size:13px;color:var(--mute)}
-.fab{position:fixed;bottom:22px;left:22px;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:50}
-.rv{opacity:0;transform:translateY(26px);transition:.9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
-@media (max-width:900px){.sg{grid-template-columns:1fr 1fr}.visit .g{grid-template-columns:1fr}.btn.s{margin:12px 0 0}.hint{display:none}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.st{opacity:1;transform:none}}
+.final{text-align:center;padding:110px 0}
+.final h2{font-size:clamp(40px,6vw,80px);margin-bottom:24px}
+footer{text-align:center;padding:22px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+.fab{position:fixed;bottom:22px;left:22px;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:50}
+.rv{opacity:0;transform:translateY(22px);transition:.8s ease}.rv.in{opacity:1;transform:none}
+@media (max-width:900px){.hero .g,.two,.ba .g,.visit .g{grid-template-columns:1fr}.frames{height:380px}.wg{grid-template-columns:1fr 1fr;grid-auto-rows:170px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero h1 span{animation:none}}
 </style>
 </head>
 <body>
 <div class="preview">معاينة موقع من مازن – <bdi dir="ltr">0508701801</bdi> · مو الموقع الرسمي</div>
-<header class="hero" id="hero">
- <div class="car" role="img" aria-label="سيارة لامعة في الظلام"></div>
- <div class="dark"></div><div class="glint"></div>
- <div class="wrap" style="position:relative;z-index:3"><nav><div class="logo">النقاء لتلميع السيارات</div><a href="tel:0555671730"><bdi dir="ltr">055 567 1730</bdi></a></nav></div>
- <span class="hint">حرّك الماوس على السيارة</span>
- <div class="txt"><div class="wrap">
-  <h1 class="rv">سيارتك تستاهل<br><span>تلمع من جديد</span></h1>
-  <p class="rv">تلميع سيارات في حي المروة بجدة، امتداد شارع حراء. نرجّع لمعة سيارتك، وكل يوم من 9 الصبح لين 12 بالليل.</p>
-  <div class="rv"><a class="btn m" href="https://wa.me/966555671730?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D9%84%D9%85%D9%91%D8%B9%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%AA%D9%8A">احجز تلميع واتساب</a><a class="btn s" href="#ba">قبل وبعد</a></div>
- </div></div>
+<div class="wrap"><nav><div class="logo">النقاء <span>لتلميع السيارات</span></div><a href="tel:0555671730"><bdi dir="ltr">055 567 1730</bdi></a></nav></div>
+
+<header class="hero">
+ <div class="wrap g">
+  <div>
+   <small class="rv">حي المروة · امتداد شارع حراء</small>
+   <h1 class="rv">سيارتك<br><span>ترجع تلمع</span></h1>
+   <p class="rv">تلميع خارجي وتنظيف داخلي للسيارات في المروة. كل يوم من 9 الصبح لين 12 بالليل.</p>
+   <div class="ctas rv"><a class="btn a" href="https://wa.me/966555671730?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D9%84%D9%85%D9%91%D8%B9%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%AA%D9%8A">احجز واتساب</a><a class="btn l" href="#work">شوف شغلنا</a></div>
+  </div>
+  <div class="frames rv">
+   <span class="tag"><b>4.8</b><span>من 547 تقييم</span></span>
+   <figure class="f1"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TSmSMNIyBcbdmGpmkFUvAOkhN64lIvrxxBj89WTUR-VWmqOfS9i8FhhSPEu-JpSyyi6nGavaG4VDYcaPPezj-8DBOPOLJ3SsDqIycfzbRlra9I8NESKxFedHa14MbJ5HlIbuAafw=w1200-h900-k-no" alt="كبوت سيارة زرقاء بعد التلميع"></figure>
+   <figure class="f2"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SWVAYgooFKjZkRfeluJQoUKNKfn5-LMWNpz0jH2zBXzq-Jv73eNMRnUVdCcUPzK4kJIC7M4Ov7NeuiX1NJeqTq4sfcfPXU6HaS8aOqb4RJVWVidYNPxClXZWHbeagXX1CXVSH4hQ=w700-h500-k-no" alt="ماكينة التلميع على السيارة"></figure>
+  </div>
+ </div>
 </header>
 
-<section class="ba" id="ba">
+<section class="svc">
  <div class="wrap">
-  <h2 class="rv">اسحب وشوف الفرق</h2>
-  <p class="m rv">نفس السيارة، قبل التلميع وبعده</p>
-  <div class="compare rv" id="cmp">
-   <img class="after" src="https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=1800&q=75" alt="سيارة حمراء لامعة">
-   <img class="before" src="https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=1800&q=75" alt="نفس السيارة باهتة">
-   <div class="dust"></div>
-   <span class="tag a">بعد ✨</span><span class="tag b">قبل</span>
-   <div class="handle"></div>
-   <input type="range" id="range" min="0" max="100" value="50" aria-label="قارن قبل وبعد التلميع">
-  </div>
-  <p class="bnote">صورة توضيحية للفرق، مو صورة من شغلنا.</p>
- </div>
-</section>
-
-<section class="steps">
- <div class="beads" id="beads" aria-hidden="true"></div>
- <div class="wrap" style="position:relative">
-  <h2 class="rv">كيف نلمّعها</h2>
-  <p class="m rv">من أول ما توصل لين تطلع تلمع</p>
-  <div class="sg" id="sg">
-   <div class="st"><img src="https://images.unsplash.com/photo-1694678505383-676d78ea3b96?auto=format&fit=crop&w=600&q=70" alt="تنظيف سيارة بالإسفنج" loading="lazy"><div class="t"><small>١</small><h3>نشوف سيارتك</h3><p>نشوف وضع الصبغ ونقولك وش تحتاج.</p></div></div>
-   <div class="st"><img src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=600&q=70" alt="ماكينة تلميع على سيارة" loading="lazy"><div class="t"><small>٢</small><h3>التلميع</h3><p>نلمّعها قطعة قطعة عشان ترجع اللمعة.</p></div></div>
-   <div class="st"><img src="https://images.unsplash.com/photo-1708805282683-50a060eba80f?auto=format&fit=crop&w=600&q=70" alt="تنظيف جنط السيارة" loading="lazy"><div class="t"><small>٣</small><h3>التفاصيل</h3><p>ننتبه للتفاصيل الصغيرة اللي تفرق في الشكل.</p></div></div>
-   <div class="st"><img src="https://images.unsplash.com/photo-1567808291548-fc3ee04dbcf0?auto=format&fit=crop&w=600&q=70" alt="سيارة لامعة تحت الإضاءة" loading="lazy"><div class="t"><small>٤</small><h3>تستلمها</h3><p>سيارتك جاهزة وتلمع.</p></div></div>
+  <h2 class="rv">وش نسوي</h2>
+  <p class="lead rv">خدمتين أساسية، والصور من شغلنا</p>
+  <div class="two">
+   <div class="card rv"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfi0hURFCpyq4zN-J6nHKVBk51pleWpZbJ6NE9ZM79zW7u_LrBU4XzrW3M2NfUyvUY7WGu8t4xOpd20mW0nDMXmYJADHsPFsls_g38qm6_ODQKJt8ZgVuCUX5HQfAZqVc-9vIYbdR8d5mU=w900-h700-k-no" alt="سيارة بيضاء بعد التلميع" loading="lazy"><div class="t"><h3>تلميع خارجي</h3><p>نرجّع لمعة الصبغ اللي راحت مع الشمس والغبار.</p></div></div>
+   <div class="card rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qkn3RIeMN5M1UYCChMlF4FIJLwNr874-aokohAj7C-H_pCCeBZRCUrG30ywVgM8evStRcPxBbRNTyVcDPW2ny1RUwxTf6XA_Xfdo5NsiiIIZ_cRCUpfsiHBGFUu6PO4BtaTLylEHbx3nic=w900-h700-k-no" alt="تنظيف المقاعد" loading="lazy"><div class="t"><h3>تنظيف داخلي</h3><p>المقاعد والأرضيات والأبواب، لين ترجع المقصورة نظيفة.</p></div></div>
   </div>
  </div>
 </section>
 
-<section class="stat">
+<section class="ba">
+ <div class="wrap g">
+  <img class="rv" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QEfZkITfmd9xBKDVbyvAz_PrhXuBSB-VfL26myQS8Oxb-v8GzZfyBQsYW-ON4v3z3XRAzwXSR88Y5y1fTnHI7YaL41FmT90KFCgJY3mGZlr7u0SaMY37qcM2QLQ5xg_And79wu=w1000-h800-k-no" alt="باب سيارة قبل التنظيف وبعده" loading="lazy">
+  <div>
+   <h2 class="rv">قبل وبعد</h2>
+   <p class="lead rv">نفس الباب، نص قبل التنظيف ونص بعده. هذي صورة من شغلنا على خرائط جوجل.</p>
+   <a class="btn a rv" href="https://wa.me/966555671730">ارسل صورة سيارتك</a>
+  </div>
+ </div>
+</section>
+
+<section class="work" id="work">
+ <div class="wrap">
+  <h2 class="rv">من شغلنا</h2>
+  <p class="lead rv">صور من صفحتنا على خرائط جوجل</p>
+  <div class="wg rv">
+   <figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RL92asKKLXhbOnYJn1m_Y43eQvqAk5hvxYByh5-eJ48Fct-HmSuLqXvTD6bhJ0Ng_smdH74VrJGw89R5cNPMXGvMkcs6jTrO7REJKks_Cb-OVkoiaXWiZg2HOvWSbhvK3kAUZKyixIsPw=w1000-h900-k-no" alt="" loading="lazy"></figure>
+   <figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SscheHw0AiM7D9NcP49UscaK9Th5zrh0fmzHjV7TjSLls67yVrDb-H7lATX6b2EtM4RRQm1YjeJd1tNEVgQOMVLehW-Q_UvT4dOci-uNSmbECT4r8FJcxnQnHGRvEwse4GLjPj=w600-h500-k-no" alt="" loading="lazy"></figure>
+   <figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SG_QHA1QYf-in5suvSS2cpj8zmjmUUTu6whfcYkE8MDB5Ii33pkKFxhLF752jzp8RCQ6aTqANJf-7KKUXCjPywLOq-78kloSERfAKmzkfXDrF5QXOcj7RBpR4SnDy25tjMDoDYZAwmwCMX=w600-h500-k-no" alt="" loading="lazy"></figure>
+   <figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RhIAa2nQE7vthVSHiqTdaHfusOR8Gk4xaa89CEaWMos8WaQH24VT3mtuaFzBtPUMWxO7aemHZ7kY6lRepfj8Wtntw01r7Hhp-ticiSgJiwnQCf67BD1Q8Rx85LK1M5z6jXl2reOHIHjEEO=w600-h500-k-no" alt="" loading="lazy"></figure>
+   <figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SuTrVN5T5wm9qui_1zVKjKSLKpUeytpp-L5Pr16kRbTnNXvbL_V7WPr-5gijzpwUTakkWXrye40l3bKBTkPi75G1GkrS2bl5rQGKmCtRE7cMA9zNBnQqxWIdzZVKNdr5nGrTS68OLBY3ik=w600-h500-k-no" alt="" loading="lazy"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="rev">
  <div class="wrap">
   <b class="rv">4.8</b>
-  <span class="rv">تقييمنا على خرائط جوجل من 547 تقييم</span>
-  <div class="chips rv"><span>شغل نظيف</span><span>نتيجة ممتازة</span><span>تعامل طيب</span><span>العملاء ينصحون فيه</span></div>
-  <p class="rv" style="color:var(--mute);font-size:13px;margin-top:14px">ملخص من كلام العملاء في تقييمات جوجل</p>
+  <p class="m rv">تقييمنا على خرائط جوجل من 547 تقييم</p>
  </div>
 </section>
 
 <section class="visit">
  <div class="wrap g">
   <div>
-   <h2 class="rv">تعال المروة</h2>
-   <p class="rv" style="color:var(--mute)">امتداد شارع حراء، شارع صالح العمري، حي المروة، جدة</p>
-   <span class="open rv" id="open"><i></i><span>—</span></span>
+   <h2 class="rv">المحل</h2>
+   <p class="lead rv" style="margin-bottom:0">شارع صالح العمري، امتداد شارع حراء، حي المروة، جدة</p>
+   <span class="open rv" id="openPill"><i></i><span>—</span></span>
    <p class="rv" style="color:var(--mute)">كل يوم من 9 الصبح لين 12 بالليل</p>
   </div>
   <div class="map rv"><iframe title="موقع النقاء لتلميع السيارات" loading="lazy" src="https://maps.google.com/maps?q=21.6298168,39.2068872&z=16&output=embed"></iframe></div>
  </div>
 </section>
 <section class="final">
- <h2 class="rv">جاهز تلمع؟</h2>
- <a class="btn m rv" href="https://wa.me/966555671730">واتساب <bdi dir="ltr">055 567 1730</bdi></a>
+ <h2 class="rv">احجز موعد التلميع</h2>
+ <a class="btn a rv" href="https://wa.me/966555671730">واتساب <bdi dir="ltr">055 567 1730</bdi></a>
 </section>
-<footer>النقاء لتلميع السيارات · المروة، جدة · الصور توضيحية</footer>
+<footer>النقاء لتلميع السيارات · المروة، جدة · الصور من صفحة المحل على خرائط جوجل</footer>
 <a class="fab" href="https://wa.me/966555671730" aria-label="راسلنا واتساب"><svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
 <script>
-const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-// spotlight follows pointer; auto-sweeps when idle
-const hero=document.getElementById('hero');let idle=true,tt=0;
-hero.addEventListener('pointermove',e=>{idle=false;const r=hero.getBoundingClientRect();hero.style.setProperty('--x',(e.clientX-r.left)+'px');hero.style.setProperty('--y',(e.clientY-r.top)+'px')});
-hero.addEventListener('pointerleave',()=>idle=true);
-(function sweep(){if(idle&&!reduce){tt+=.008;hero.style.setProperty('--x',(50+30*Math.sin(tt))+'%');hero.style.setProperty('--y',(45+10*Math.sin(tt*1.7))+'%')}requestAnimationFrame(sweep)})();
-// before/after
-const cmp=document.getElementById('cmp'),range=document.getElementById('range');
-const setP=v=>cmp.style.setProperty('--p',v+'%');range.addEventListener('input',()=>setP(range.value));setP(50);
-// intro wiggle when visible
-const io2=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||reduce)return;let k=0;const a=setInterval(()=>{k++;const v=50+25*Math.sin(k/8);setP(v);range.value=v;if(k>50){clearInterval(a)}},30);io2.unobserve(e.target)}),{threshold:.5});io2.observe(cmp);
-// beads
-for(let i=0;i<14;i++){const s=document.createElement('span');const z=6+Math.random()*22;s.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*100}%;top:-40px;animation-duration:${8+Math.random()*10}s;animation-delay:${-Math.random()*15}s`;beads.appendChild(s)}
-// open now
-const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Riyadh'})),h=n.getHours();const o=document.getElementById('open'),on=h>=9;
-o.classList.toggle('on',on);o.querySelector('span').textContent=on?'مفتوحين الحين':'مسكّرين الحين · نفتح 9 الصبح';
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
- if(e.target.id==='sg')[...e.target.children].forEach((c,i)=>setTimeout(()=>c.classList.add('in'),i*150));io.unobserve(e.target)}),{threshold:.15});
-document.querySelectorAll('.rv,#sg').forEach(el=>io.observe(el));
+const h=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Riyadh'})).getHours(),p=document.getElementById('openPill'),on=h>=9;
+p.classList.toggle('on',on);p.querySelector('span').textContent=on?'مفتوحين الحين':'مسكّرين الحين · نفتح 9 الصبح';
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script>
 </body>
 </html>
