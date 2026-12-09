@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم الفخامة اليمنية | جدة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800;900&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fef7ee', 100: '#fdedd3', 200: '#fad7a5', 300: '#f6ba6d',
+                            400: '#f19333', 500: '#ee7a12', 600: '#df6008', 700: '#b94809',
+                            800: '#93390e', 900: '#77300f',
+                        },
+                        dark: { 900: '#050505', 800: '#0a0a0a', 700: '#111111', 600: '#1a1a1a', 500: '#222222' }
+                    },
+                    fontFamily: {
+                        kufi: ['Noto Kufi Arabic', 'sans-serif'],
+                        naskh: ['Noto Naskh Arabic', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { font-family: 'Noto Kufi Arabic', sans-serif; }
+        .font-naskh { font-family: 'Noto Naskh Arabic', serif; }
+        @keyframes fadeInUp { 0% { opacity: 0; transform: translateY(30px); } 100% { opacity: 1; transform: translateY(0); } }
+        @keyframes fadeIn { 0% { opacity: 0; } 100% { opacity: 1; } }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+        @keyframes pulse-glow { 0%, 100% { box-shadow: 0 0 20px rgba(238,122,18,0.3); } 50% { box-shadow: 0 0 40px rgba(238,122,18,0.6); } }
+        .animate-fade-up { animation: fadeInUp 0.8s ease-out forwards; }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+        .pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        .delay-500 { animation-delay: 0.5s; }
+        .delay-600 { animation-delay: 0.6s; }
+        .scroll-reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .scroll-reveal.revealed { opacity: 1; transform: translateY(0); }
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(5,5,5,0.92) 0%, rgba(10,10,10,0.85) 50%, rgba(5,5,5,0.95) 100%),
+                        url('https://picsum.photos/seed/yemeni-food-restaurant/1920/1080.jpg');
+            background-size: cover; background-position: center; background-attachment: fixed;
+        }
+        .grid-pattern {
+            background-size: 60px 60px;
+            background-image: linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px);
+            mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+        }
+        .review-card { transition: all 0.4s ease; }
+        .review-card:hover { transform: translateY(-4px); border-color: rgba(238,122,18,0.3); box-shadow: 0 12px 40px rgba(0,0,0,0.4); }
+        .tag-pill { transition: all 0.3s ease; }
+        .tag-pill:hover { background: rgba(238,122,18,0.15); border-color: rgba(238,122,18,0.4); transform: translateY(-2px); }
+        .service-card { transition: all 0.4s ease; }
+        .service-card:hover { border-color: rgba(238,122,18,0.3); background: rgba(238,122,18,0.05); }
+        .rating-bar { transition: width 1.5s ease-out; }
+        .contact-btn { position: relative; overflow: hidden; }
+        .contact-btn::before { content: ''; position: absolute; top: 50%; left: 50%; width: 0; height: 0; background: rgba(255,255,255,0.1); border-radius: 50%; transform: translate(-50%,-50%); transition: width 0.6s, height 0.6s; }
+        .contact-btn:hover::before { width: 300px; height: 300px; }
+        .feature-grid-item { transition: all 0.3s ease; }
+        .feature-grid-item:hover { background: rgba(255,255,255,0.04); }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+        .owner-reply { border-right: 3px solid #ee7a12; background: linear-gradient(to left, rgba(238,122,18,0.05), transparent); }
+        .congestion-bar { height: 30px; border-radius: 4px; background: rgba(255,255,255,0.05); overflow: hidden; position: relative; }
+        .congestion-fill { height: 100%; border-radius: 4px; transition: width 1.5s ease-out; }
+        .nav-blur { backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); }
+        .day-tab { transition: all 0.3s ease; cursor: pointer; }
+        .day-tab:hover { background: rgba(255,255,255,0.06); }
+        .day-tab.active { background: rgba(238,122,18,0.15); border-color: rgba(238,122,18,0.4); color: #ee7a12; }
+        .toast { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%) translateY(100px); background: #1a1a1a; border: 1px solid rgba(238,122,18,0.3); color: white; padding: 14px 28px; border-radius: 12px; z-index: 9999; transition: transform 0.4s ease; font-size: 14px; }
+        .toast.show { transform: translateX(-50%) translateY(0); }
+        .menu-img-container { position: relative; overflow: hidden; border-radius: 20px; border: 1px solid rgba(238,122,18,0.15); }
+        .menu-img-container img { transition: transform 0.6s ease; display: block; width: 100%; height: auto; }
+        .menu-img-container:hover img { transform: scale(1.02); }
+        .menu-zoom-overlay {
+            position: fixed; inset: 0; z-index: 9998; background: rgba(0,0,0,0.92);
+            display: none; align-items: center; justify-content: center; cursor: zoom-out;
+            backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+        }
+        .menu-zoom-overlay.active { display: flex; }
+        .menu-zoom-overlay img { max-width: 95vw; max-height: 95vh; border-radius: 12px; object-fit: contain; }
+    </style>
+</head>
+<body class="bg-dark-900 text-white antialiased">
+<div style="background:#000;color:#fff;text-align:center;font:13px/1.6 Tahoma,sans-serif;padding:7px 12px;position:relative;z-index:100">معاينة موقع من مازن – <bdi dir="ltr">0508701801</bdi> · مو الموقع الرسمي</div>
+
+    <div id="toast" class="toast"><span id="toastMsg"></span></div>
+
+    <!-- Menu Zoom Overlay -->
+    <div class="menu-zoom-overlay" id="menuZoom" onclick="closeZoom()">
+        <img src="https://z-cdn-media.chatglm.cn/files/07f24ac0-b9e6-4606-8626-e451139e90f2.png?auth_key=1884203004-864ac24b95de4015b0400f736e0de3b7-0-5deeeb981aca3e7cea2fac5eaaff13b4" alt="قائمة الطعام">
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-[34px] left-0 right-0 z-50 nav-blur bg-dark-900/80 border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 lg:h-20">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center">
+                        <iconify-icon icon="noto:pot-of-food" width="22"></iconify-icon>
+                    </div>
+                    <div>
+                        <h1 class="text-sm lg:text-base font-bold text-white leading-tight">الفخامة اليمنية</h1>
+                        <p class="text-[10px] text-neutral-500">جدة</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#overview" class="text-sm text-neutral-400 hover:text-white transition-colors">نظرة عامة</a>
+                    <a href="#menu" class="text-sm text-neutral-400 hover:text-white transition-colors">القائمة</a>
+                    <a href="#reviews" class="text-sm text-neutral-400 hover:text-white transition-colors">المراجعات</a>
+                    <a href="#features" class="text-sm text-neutral-400 hover:text-white transition-colors">الخدمات</a>
+                    <a href="#contact" class="text-sm text-neutral-400 hover:text-white transition-colors">تواصل</a>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="tel:0504426633" class="hidden sm:flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white text-xs font-medium px-4 py-2.5 rounded-xl transition-colors">
+                        <iconify-icon icon="lucide:phone" width="14"></iconify-icon>
+                        اتصل الآن
+                    </a>
+                    <button onclick="toggleMobileMenu()" class="md:hidden w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center hover:bg-white/10 transition-colors">
+                        <iconify-icon icon="lucide:menu" width="20" id="menuIcon"></iconify-icon>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden border-t border-white/5 bg-dark-900/95 nav-blur">
+            <div class="px-4 py-4 space-y-1">
+                <a href="#overview" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm text-neutral-300 hover:bg-white/5 hover:text-white transition-all">نظرة عامة</a>
+                <a href="#menu" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm text-neutral-300 hover:bg-white/5 hover:text-white transition-all">قائمة الطعام</a>
+                <a href="#reviews" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm text-neutral-300 hover:bg-white/5 hover:text-white transition-all">المراجعات</a>
+                <a href="#features" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm text-neutral-300 hover:bg-white/5 hover:text-white transition-all">الخدمات</a>
+                <a href="#contact" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm text-neutral-300 hover:bg-white/5 hover:text-white transition-all">تواصل معنا</a>
+                <div class="pt-2 flex gap-2">
+                    <a href="tel:0504426633" class="flex-1 flex items-center justify-center gap-2 bg-brand-600 text-white text-sm font-medium px-4 py-3 rounded-xl">
+                        <iconify-icon icon="lucide:phone" width="16"></iconify-icon> اتصال
+                    </a>
+                    <a href="https://wa.me/966504426633" target="_blank" class="flex-1 flex items-center justify-center gap-2 bg-green-600 text-white text-sm font-medium px-4 py-3 rounded-xl">
+                        <iconify-icon icon="logos:whatsapp-icon" width="18"></iconify-icon> واتساب
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-bg relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 grid-pattern"></div>
+        <div class="absolute top-20 right-10 w-72 h-72 bg-brand-500/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-brand-600/5 rounded-full blur-3xl"></div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center pt-20">
+            <div class="animate-fade-up inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-5 py-2 mb-8">
+                <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                <span class="text-xs text-neutral-300">مفتوح الآن · يغلق عند ٢:٣٠ ص</span>
+            </div>
+            <h1 class="animate-fade-up delay-100 text-4xl sm:text-5xl md:text-7xl font-black text-white leading-tight tracking-tight mb-4" style="opacity:0">
+                مطعم الفخامة
+                <span class="block text-brand-500">اليمنية</span>
+            </h1>
+            <div class="animate-fade-up delay-200 flex items-center justify-center gap-4 mb-6" style="opacity:0">
+                <div class="flex items-center gap-1">
+                    <iconify-icon icon="lucide:star" width="20" class="text-brand-400"></iconify-icon>
+                    <span class="text-2xl font-bold text-white">4.6</span>
+                </div>
+                <div class="w-px h-6 bg-white/10"></div>
+                <span class="text-sm text-neutral-400">(1,393) مراجعة</span>
+            </div>
+            <div class="animate-fade-up delay-300 flex items-center justify-center gap-1 mb-8" style="opacity:0">
+                <iconify-icon icon="lucide:star" width="16" class="text-brand-400"></iconify-icon>
+                <iconify-icon icon="lucide:star" width="16" class="text-brand-400"></iconify-icon>
+                <iconify-icon icon="lucide:star" width="16" class="text-brand-400"></iconify-icon>
+                <iconify-icon icon="lucide:star" width="16" class="text-brand-400"></iconify-icon>
+                <iconify-icon icon="lucide:star-half" width="16" class="text-brand-400"></iconify-icon>
+            </div>
+            <div class="animate-fade-up delay-400 flex flex-wrap items-center justify-center gap-2 mb-10" style="opacity:0">
+                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-neutral-300">مطعم</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-neutral-300">مطبخ يمني</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-neutral-300">شواية</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-neutral-300">مندي</span>
+                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-neutral-300">مظبي</span>
+            </div>
+            <div class="animate-fade-up delay-500 flex flex-col sm:flex-row items-center justify-center gap-4" style="opacity:0">
+                <a href="tel:0504426633" class="contact-btn w-full sm:w-auto flex items-center justify-center gap-3 bg-brand-600 hover:bg-brand-700 text-white font-semibold text-base px-8 py-4 rounded-2xl transition-colors pulse-glow">
+                    <iconify-icon icon="lucide:phone" width="20"></iconify-icon> اتصل الآن
+                </a>
+                <a href="https://wa.me/966504426633" target="_blank" class="contact-btn w-full sm:w-auto flex items-center justify-center gap-3 bg-green-600 hover:bg-green-700 text-white font-semibold text-base px-8 py-4 rounded-2xl transition-colors">
+                    <iconify-icon icon="logos:whatsapp-icon" width="22"></iconify-icon> واتساب
+                </a>
+                <a href="#menu" class="contact-btn w-full sm:w-auto flex items-center justify-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 text-white font-medium text-base px-8 py-4 rounded-2xl transition-all">
+                    <iconify-icon icon="lucide:book-open" width="20"></iconify-icon> القائمة
+                </a>
+            </div>
+            <div class="animate-fade-up delay-600 mt-16 animate-float" style="opacity:0">
+                <iconify-icon icon="lucide:chevron-down" width="24" class="text-neutral-500"></iconify-icon>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview -->
+    <section id="overview" class="relative py-20 lg:py-28">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-brand-500/5 rounded-full blur-3xl"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="scroll-reveal text-center mb-16">
+                <span class="inline-block text-brand-500 text-xs font-medium tracking-widest uppercase mb-4">نظرة عامة</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-white tracking-tight mb-4">تعرف على الفخامة</h2>
+                <p class="text-neutral-400 text-base max-w-2xl mx-auto">من أجود المطاعم اليمنية في جدة، نقدم أشهى الأطباق اليمنية الأصيلة بأعلى معايير الجودة والنظافة</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <div class="scroll-reveal service-card bg-white/[0.02] border border-white/10 rounded-2xl p-6">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center mb-4">
+                        <iconify-icon icon="lucide:map-pin" width="22" class="text-brand-500"></iconify-icon>
+                    </div>
+                    <h3 class="text-base font-semibold text-white mb-2">العنوان</h3>
+                    <p class="text-sm text-neutral-400 leading-relaxed font-naskh">3755 شارع عبدالله بن ورقاء بن جنادة، 7594، جدة 23252</p>
+                </div>
+                <div class="scroll-reveal service-card bg-white/[0.02] border border-white/10 rounded-2xl p-6">
+                    <div class="w-12 h-12 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
+                        <iconify-icon icon="lucide:clock" width="22" class="text-green-500"></iconify-icon>
+                    </div>
+                    <h3 class="text-base font-semibold text-white mb-2">ساعات العمل</h3>
+                    <div class="flex items-center gap-2 mb-2">
+                        <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                        <span class="text-sm text-green-400 font-medium">مفتوح الآن</span>
+                    </div>
+                    <p class="text-sm text-neutral-400">يغلق عند الساعة ٢:٣٠ ص</p>
+                </div>
+                <div class="scroll-reveal service-card bg-white/[0.02] border border-white/10 rounded-2xl p-6">
+                    <div class="w-12 h-12 rounded-xl bg-purple-500/10 flex items-center justify-center mb-4">
+                        <iconify-icon icon="lucide:phone" width="22" class="text-purple-400"></iconify-icon>
+                    </div>
+                    <h3 class="text-base font-semibold text-white mb-2">رقم الهاتف</h3>
+                    <a href="tel:0504426633" class="text-lg font-bold text-brand-400 hover:text-brand-300 transition-colors font-naskh" dir="ltr">050 442 6633</a>
+                </div>
+                <div class="scroll-reveal service-card bg-white/[0.02] border border-white/10 rounded-2xl p-6">
+                    <div class="w-12 h-12 rounded-xl bg-rose-500/10 flex items-center justify-center mb-4">
+                        <iconify-icon icon="lucide:store" width="22" class="text-rose-400"></iconify-icon>
+                    </div>
+                    <h3 class="text-base font-semibold text-white mb-2">مكان قريب</h3>
+                    <p class="text-sm text-neutral-400 font-naskh">مؤسسة القيصر للمعسلات</p>
+                    <p class="text-xs text-neutral-500 mt-1">3.6 ⭐ · مفتوح على مدار الساعة</p>
+                </div>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="scroll-reveal mb-6">
+                <div class="bg-white/[0.02] border border-white/10 rounded-2xl overflow-hidden">
+                    <div class="p-4 flex items-center gap-2 border-b border-white/5">
+                        <iconify-icon icon="lucide:map" width="18" class="text-brand-500"></iconify-icon>
+                        <h3 class="text-sm font-semibold text-white">الموقع على الخريطة</h3>
+                    </div>
+                    <div class="aspect-[16/9] md:aspect-[21/9]">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6241.005566215428!2d39.29322460972334!3d21.54982245300825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c3d3c7be32c859%3A0x8a2ee372252507b9!2z2YXYt9i52YUg2KfZhNmB2K7Yp9mF2Ycg2KfZhNmK2YXZhtmK2Yc!5e0!3m2!1sar!2ssa!4v1784202405090!5m2!1sar!2ssa" width="100%" height="100%" style="border:0; filter: invert(90%) hue-rotate(180deg) brightness(0.95) contrast(0.9);" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                    <div class="p-4">
+                        <a href="https://maps.app.goo.gl/sPuNfshzCaiykdv87" target="_blank" class="inline-flex items-center gap-2 text-sm text-brand-400 hover:text-brand-300 transition-colors">
+                            <iconify-icon icon="lucide:external-link" width="14"></iconify-icon>
+                            فتح في خرائط جوجل
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-reveal grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="flex items-center gap-3 bg-white/[0.02] border border-white/10 rounded-xl p-4">
+                    <iconify-icon icon="lucide:armchair" width="20" class="text-brand-400"></iconify-icon>
+                    <span class="text-sm text-neutral-300">الجلوس داخل المكان</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white/[0.02] border border-white/10 rounded-xl p-4">
+                    <iconify-icon icon="lucide:truck" width="20" class="text-brand-400"></iconify-icon>
+                    <span class="text-sm text-neutral-300">خدمة التوصيل</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Congestion -->
+    <section class="py-16 border-t border-b border-white/5">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="scroll-reveal">
+                <div class="flex items-center gap-3 mb-6">
+                    <iconify-icon icon="lucide:users" width="20" class="text-brand-500"></iconify-icon>
+                    <h3 class="text-lg font-semibold text-white">أوقات الزحمة</h3>
+                    <span class="text-xs text-brand-400 bg-brand-500/10 px-2.5 py-1 rounded-full" id="todayLabel">اليوم</span>
+                </div>
+                <div class="flex gap-2 mb-6 overflow-x-auto pb-2" id="dayTabs" style="scrollbar-width: none; -ms-overflow-style: none;">
+                    <button class="day-tab shrink-0 px-4 py-2 rounded-xl border border-white/10 text-xs font-medium text-neutral-400" data-day="0" onclick="selectDay(0)">الأحد</button>
+                    <button class="day-tab shrink-0 px-4 py-2 rounded-xl border border-white/10 text-xs font-medium text-neutral-400" data-day="1" onclick="selectDay(1)">الاثنين</button>
+                    <button class="day-tab shrink-0 px-4 py-2 rounded-xl border border-white/10 text-xs font-medium text-neutral-400" data-day="2" onclick="selectDay(2)">الثلاثاء</button>
+                    <button class="day-tab shrink-0 px-4 py-2 rounded-xl border border-white/10 text-xs font-medium text-neutral-400" data-day="3" onclick="selectDay(3)">الأربعاء</button>
+                    <button class="day-tab shrink-0 px-4 py-2 rounded-xl border border-white/10 text-xs font-medium text-neutral-400" data-day="4" onclick="selectDay(4)">الخميس</button>
+                    <button class="day-tab shrink-0 px-4 py-2 rounded-xl border border-white/10 text-xs font-medium text-neutral-400" data-day="5" onclick="selectDay(5)">الجمعة</button>
+                    <button class="day-tab shrink-0 px-4 py-2 rounded-xl border border-white/10 text-xs font-medium text-neutral-400" data-day="6" onclick="selectDay(6)">السبت</button>
+                </div>
+                <div class="space-y-3" id="congestionBars"></div>
+                <div class="flex items-center gap-4 mt-5 text-[11px] text-neutral-500">
+                    <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-green-500/50"></span> هادئ</div>
+                    <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-yellow-500/50"></span> متوسط</div>
+                    <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-brand-500/60"></span> مزدحم</div>
+                    <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-red-500/60"></span> مزدحم جداً</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 lg:py-28 relative">
+        <div class="absolute top-1/2 right-0 w-[500px] h-[500px] bg-brand-500/3 rounded-full blur-3xl -translate-y-1/2"></div>
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="scroll-reveal text-center mb-12">
+                <span class="inline-block text-brand-500 text-xs font-medium tracking-widest uppercase mb-4">قائمة الطعام</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-white tracking-tight mb-4">اطّلع على القائمة</h2>
+                <p class="text-neutral-400 text-base max-w-xl mx-auto">تشكيلة متنوعة من أطباق المطبخ اليمني الأصيل المحضّرة بأجود المكونات</p>
+            </div>
+
+            <!-- Menu Image -->
+            <div class="scroll-reveal menu-img-container cursor-zoom-in" onclick="openZoom()" title="اضغط لتكبير الصورة">
+                <img src="https://z-cdn-media.chatglm.cn/files/07f24ac0-b9e6-4606-8626-e451139e90f2.png?auth_key=1884203004-864ac24b95de4015b0400f736e0de3b7-0-5deeeb981aca3e7cea2fac5eaaff13b4" alt="قائمة الطعام - مطعم الفخامة اليمنية" id="menuImage">
+            </div>
+
+            <!-- Zoom hint -->
+            <div class="scroll-reveal flex items-center justify-center gap-2 mt-4 text-xs text-neutral-600">
+                <iconify-icon icon="lucide:zoom-in" width="14"></iconify-icon>
+                <span>اضغط على الصورة لتكبيرها</span>
+            </div>
+
+            <div class="scroll-reveal flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
+                <a href="tel:0504426633" class="flex items-center gap-2 text-sm text-brand-400 hover:text-brand-300 transition-colors">
+                    <iconify-icon icon="lucide:phone" width="16"></iconify-icon>
+                    اتصل للاستفسار عن الأسعار
+                </a>
+                <span class="hidden sm:block text-neutral-600">|</span>
+                <a href="https://wa.me/966504426633" target="_blank" class="flex items-center gap-2 text-sm text-green-400 hover:text-green-300 transition-colors">
+                    <iconify-icon icon="logos:whatsapp-icon" width="16"></iconify-icon>
+                    استفسر عبر واتساب
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rating Summary -->
+    <section class="py-16 border-t border-b border-white/5">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="scroll-reveal grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-right">
+                    <div class="text-7xl font-black text-white mb-2">4.6</div>
+                    <div class="flex items-center justify-center md:justify-start gap-1 mb-3">
+                        <iconify-icon icon="lucide:star" width="22" class="text-brand-400"></iconify-icon>
+                        <iconify-icon icon="lucide:star" width="22" class="text-brand-400"></iconify-icon>
+                        <iconify-icon icon="lucide:star" width="22" class="text-brand-400"></iconify-icon>
+                        <iconify-icon icon="lucide:star" width="22" class="text-brand-400"></iconify-icon>
+                        <iconify-icon icon="lucide:star-half" width="22" class="text-brand-400"></iconify-icon>
+                    </div>
+                    <p class="text-neutral-400 text-sm">عدد التعليقات: ١٬٣٩٣</p>
+                </div>
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3"><span class="text-sm text-neutral-400 w-8">5</span><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><div class="flex-1 h-3 bg-white/5 rounded-full overflow-hidden"><div class="rating-bar h-full bg-brand-500 rounded-full" data-width="65"></div></div><span class="text-xs text-neutral-500 w-10 text-left">65%</span></div>
+                    <div class="flex items-center gap-3"><span class="text-sm text-neutral-400 w-8">4</span><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><div class="flex-1 h-3 bg-white/5 rounded-full overflow-hidden"><div class="rating-bar h-full bg-brand-500/80 rounded-full" data-width="20"></div></div><span class="text-xs text-neutral-500 w-10 text-left">20%</span></div>
+                    <div class="flex items-center gap-3"><span class="text-sm text-neutral-400 w-8">3</span><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><div class="flex-1 h-3 bg-white/5 rounded-full overflow-hidden"><div class="rating-bar h-full bg-brand-500/60 rounded-full" data-width="8"></div></div><span class="text-xs text-neutral-500 w-10 text-left">8%</span></div>
+                    <div class="flex items-center gap-3"><span class="text-sm text-neutral-400 w-8">2</span><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><div class="flex-1 h-3 bg-white/5 rounded-full overflow-hidden"><div class="rating-bar h-full bg-brand-500/40 rounded-full" data-width="4"></div></div><span class="text-xs text-neutral-500 w-10 text-left">4%</span></div>
+                    <div class="flex items-center gap-3"><span class="text-sm text-neutral-400 w-8">1</span><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><div class="flex-1 h-3 bg-white/5 rounded-full overflow-hidden"><div class="rating-bar h-full bg-brand-500/30 rounded-full" data-width="3"></div></div><span class="text-xs text-neutral-500 w-10 text-left">3%</span></div>
+                </div>
+            </div>
+            <div class="scroll-reveal mt-12">
+                <h4 class="text-sm font-semibold text-neutral-300 mb-4">الكلمات الأكثر ذكراً في المراجعات</h4>
+                <div class="flex flex-wrap gap-2">
+                    <span class="tag-pill px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-neutral-300 cursor-default">المندي <span class="text-neutral-500 text-xs">30</span></span>
+                    <span class="tag-pill px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-neutral-300 cursor-default">اسم على مسمى <span class="text-neutral-500 text-xs">27</span></span>
+                    <span class="tag-pill px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-neutral-300 cursor-default">معلم <span class="text-neutral-500 text-xs">22</span></span>
+                    <span class="tag-pill px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-neutral-300 cursor-default">فحسة <span class="text-neutral-500 text-xs">18</span></span>
+                    <span class="tag-pill px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-neutral-300 cursor-default">سلتة <span class="text-neutral-500 text-xs">14</span></span>
+                    <span class="tag-pill px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-neutral-300 cursor-default">مرق <span class="text-neutral-500 text-xs">14</span></span>
+                    <span class="tag-pill px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-neutral-300 cursor-default">دجاج شواية <span class="text-neutral-500 text-xs">8</span></span>
+                    <span class="tag-pill px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-neutral-300 cursor-default">العريكة <span class="text-neutral-500 text-xs">8</span></span>
+                    <span class="tag-pill px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-neutral-300 cursor-default">مطبخ يمني <span class="text-neutral-500 text-xs">6</span></span>
+                    <span class="tag-pill px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-neutral-300 cursor-default">زربيان <span class="text-neutral-500 text-xs">5</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="py-20 lg:py-28 relative">
+        <div class="absolute bottom-0 left-0 w-[600px] h-[400px] bg-brand-500/3 rounded-full blur-3xl"></div>
+        <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="scroll-reveal text-center mb-16">
+                <span class="inline-block text-brand-500 text-xs font-medium tracking-widest uppercase mb-4">آراء الزوار</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-white tracking-tight mb-4">ماذا يقولون عنا</h2>
+                <p class="text-neutral-400 text-base">تعليقات حقيقية من عملائنا الكرام</p>
+            </div>
+            <div class="space-y-6">
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white font-bold text-sm">أع</div><div><h4 class="text-sm font-semibold text-white">احمد عجلان</h4><p class="text-xs text-neutral-500">مرشد محلي · 44 مراجعة · 40 صورة</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-4">اتردد كثير هذا المطعم لأني نقلت الحي من سنة وللأمانة من أفضل المطاعم بجدة لتقديم الشواية والمظبي والأرز البشاور كذلك طاقم موظفين على مستوى عالي من المهنية والرقي.</p>
+                    <p class="text-xs text-neutral-600 mb-3">قبل 4 أشهر</p>
+                    <div class="owner-reply rounded-xl p-4 mr-4"><p class="text-xs text-brand-400 font-medium mb-1">رد من المالك · قبل أسبوعين</p><p class="text-sm text-neutral-400 font-naskh">يسعدنا رضاك، وشهادتك محل تقدير كبير لنا. شكراً لثقتك، ونتطلع لخدمتك دائماً بأفضل مستوى. ❤️</p></div>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center text-white font-bold text-sm">عـ</div><div><h4 class="text-sm font-semibold text-white">عـمر الذيباني</h4><p class="text-xs text-neutral-500">مرشد محلي · 12 مراجعة · 12 صورة</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">بالنسبه للأكل يستاهل فوق 5 نجوم والأجواء كذلك أما بالنسبه للخدمه ماتستاهل حتى نجمه واحده</p>
+                    <p class="text-xs text-neutral-600">قبل شهرين</p>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-green-500 to-green-700 flex items-center justify-center text-white font-bold text-sm">رب</div><div><h4 class="text-sm font-semibold text-white">ربيع مطيع محمد عبده مطيع</h4><p class="text-xs text-neutral-500">مرشد محلي · 16 مراجعة · 18 صورة</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">أسلام وعليكم مطعم الفخامه من أجود المطاعم الي شفتها أشكر الطاقم الموجود في المكان وشكرا جزيلا لي مشرف الصاله فاروق بحسن تعامل وذوق رائع ونظافة عاليه</p>
+                    <p class="text-xs text-neutral-600 mb-3">قبل شهرين</p>
+                    <div class="owner-reply rounded-xl p-4 mr-4"><p class="text-xs text-brand-400 font-medium mb-1">رد من المالك · قبل أسبوعين</p><p class="text-sm text-neutral-400 font-naskh">يسعدنا رضاك، وشهادتك محل تقدير كبير لنا. شكراً لثقتك، ونتطلع لخدمتك دائماً بأفضل مستوى. ❤️</p></div>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-purple-500 to-purple-700 flex items-center justify-center text-white font-bold text-sm">سا</div><div><h4 class="text-sm font-semibold text-white">Saeed Ahmed</h4><p class="text-xs text-neutral-500">مراجعتان</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">مطعم الفخامة اليمني من أفضل المطاعم التي تستحق الزيارة. يتميز بالنظافة العالية والتنظيم، مما يعطي انطباعًا مريحًا منذ الدخول. الطعام لذيذ جدًا ومذاقه أصيل، واضح فيه الاهتمام بالجودة والنكهة.</p>
+                    <p class="text-xs text-neutral-600">قبل 6 أشهر</p>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-rose-500 to-rose-700 flex items-center justify-center text-white font-bold text-sm">أح</div><div><h4 class="text-sm font-semibold text-white">Ahmed Alqorbi</h4><p class="text-xs text-neutral-500">مرشد محلي · 9 مراجعات · 5 صور</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">أشكركن على حسن الاستقبال الشكر للأخ مرشد وجميع الموظفين بيض الله وجهكم والأكل ماشاء الله ممتاز</p>
+                    <p class="text-xs text-neutral-600 mb-3">قبل 3 أشهر</p>
+                    <div class="owner-reply rounded-xl p-4 mr-4"><p class="text-xs text-brand-400 font-medium mb-1">رد من المالك · قبل أسبوعين</p><p class="text-sm text-neutral-400 font-naskh">ممتنون لتقييمك وكلماتك الطيبة. وجودكم ودعمكم هو أكبر دافع لنا للاستمرار وتقديم أفضل خدمة. 🌹</p></div>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-teal-500 to-teal-700 flex items-center justify-center text-white font-bold text-sm">عا</div><div><h4 class="text-sm font-semibold text-white">عايش حياتي</h4><p class="text-xs text-neutral-500">مرشد محلي · 8 مراجعات · 3 صور</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">من أجمل المطاعم اليمنيّة التي زرتها، اسم على مسمى "الفخامة" تجتمع في المكان، النظافة، والأكل اليمني الأصيل على أصوله. كل الشكر لجميع طاقم العمل على حسن الاستقبال والخدمة السريعة، وأخص بالشكر المباشر المتميز (مرشد) على أخلاقه العالية، بشاشته، واهتمامه بالتفاصيل. تجربة تتكرر بالتأكيد!</p>
+                    <p class="text-xs text-neutral-600 mb-3">قبل شهر</p>
+                    <div class="owner-reply rounded-xl p-4 mr-4"><p class="text-xs text-brand-400 font-medium mb-1">رد من المالك · قبل أسبوعين</p><p class="text-sm text-neutral-400 font-naskh">يسعدنا رضاك، وشهادتك محل تقدير كبير لنا. شكراً لثقتك، ونتطلع لخدمتك دائماً بأفضل مستوى. ❤️</p></div>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center text-white font-bold text-sm">أم</div><div><h4 class="text-sm font-semibold text-white">امل صلاح</h4><p class="text-xs text-neutral-500">مرشد محلي · 19 مراجعة · 35 صورة</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">ماشاءالله من الذ المطاعم اليمنيه الي ذقتها كانّه طبخ بيت مرتب كل شي غير الكرم والضيافة الي عندهم الموظف فاروق اخلاق بتعامل وخدوم الله يسعده</p>
+                    <p class="text-xs text-neutral-600 mb-3">قبل سنة</p>
+                    <div class="owner-reply rounded-xl p-4 mr-4"><p class="text-xs text-brand-400 font-medium mb-1">رد من المالك · قبل أسبوعين</p><p class="text-sm text-neutral-400 font-naskh">يسعدنا رضاك، وشهادتك محل تقدير كبير لنا. شكراً لثقتك، ونتطلع لخدمتك دائماً بأفضل مستوى. ❤️</p></div>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-cyan-500 to-cyan-700 flex items-center justify-center text-white font-bold text-sm">من</div><div><h4 class="text-sm font-semibold text-white">muneer alshumyri</h4><p class="text-xs text-neutral-500">مراجعتان · 3 صور</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">فعلاً اسم على مسمى حرفياً.. طلبت لحم مندي .. اللحم كميه طيبه و يذوب والمرق قصه ثانيه عالم اخر من الطعم اللذيذ</p>
+                    <p class="text-xs text-neutral-600 mb-3">قبل 9 أشهر</p>
+                    <div class="owner-reply rounded-xl p-4 mr-4"><p class="text-xs text-brand-400 font-medium mb-1">رد من المالك · قبل أسبوعين</p><p class="text-sm text-neutral-400 font-naskh">ممتنون لتقييمك وكلماتك الطيبة. وجودكم ودعمكم هو أكبر دافع لنا للاستمرار وتقديم أفضل خدمة. 🌹</p></div>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-indigo-500 to-indigo-700 flex items-center justify-center text-white font-bold text-sm">دل</div><div><h4 class="text-sm font-semibold text-white">دليل جدة</h4><p class="text-xs text-neutral-500">مرشد محلي · 163 مراجعة · 1,320 صورة</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">مطعم لا يعلى عليه من نظافة من جودة من جلسات من خدمة ماشاءالله عليهم غير الأطباق الي يقدموها سواء من سمك او لحم او دجاج والجميل عندهم تنوع مهول في الأطباق غير كذا العريكه الجنوبية ممتازه جدا عجبتني على قول اخواننا المصريين( تستاهل بؤك) ولا توقعت تكون بهذا الطعم اللذيذ 😋 نوع الاغنام حرّي.</p>
+                    <p class="text-xs text-neutral-600 mb-3">قبل سنة</p>
+                    <div class="owner-reply rounded-xl p-4 mr-4"><p class="text-xs text-brand-400 font-medium mb-1">رد من المالك · قبل سنة</p><p class="text-sm text-neutral-400 font-naskh">يا سلام على هذا الإطراء الجميل! يسعدنا جدًا أنك استمتعت بالتجربة وأعجبتك أطباقنا، وخاصة العريكة الجنوبية. نحرص دائمًا على تقديم الأفضل من حيث الجودة والخدمة، وسعداء برأيك الرائع. ننتظرك في زيارات قادمة لتجربة المزيد من الأطباق اللذيذة! شكراً لك.</p></div>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center text-white font-bold text-sm">مر</div><div><h4 class="text-sm font-semibold text-white">مرشد جدة</h4><p class="text-xs text-neutral-500">مرشد محلي · 297 مراجعة · 2,440 صورة</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">المطعم قمة في النظافة خدمة راقية من الموظفين الاكل لذيذ جدا المندي لحم حري هوا و الحنيذ عشرة من عشرة صراحة جربت جميع الاصناف يستحق الزيارة</p>
+                    <p class="text-xs text-neutral-600 mb-3">قبل سنة</p>
+                    <div class="owner-reply rounded-xl p-4 mr-4"><p class="text-xs text-brand-400 font-medium mb-1">رد من المالك · قبل سنة</p><p class="text-sm text-neutral-400 font-naskh">شكرًا جزيلاً على رأيك الرائع! يسعدنا أنك استمتعت بتجربتك في المطعم، ونسعد دائمًا بخدمتكم وتقديم أفضل الأطباق لكم. نتمنى زيارتك لنا مرة أخرى قريبًا!</p></div>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-lime-600 to-lime-800 flex items-center justify-center text-white font-bold text-sm">عر</div><div><h4 class="text-sm font-semibold text-white">aamer sereya10</h4><p class="text-xs text-neutral-500">8 مراجعات · 4 صور</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">انصح بتجربة المطعم والله العظيم تجربة ممتازة من كل شيء حتي الاصطف معاملة ممتازة والمرق بتاعهم والشواية خرافيين</p>
+                    <p class="text-xs text-neutral-600 mb-3">قبل 7 أشهر</p>
+                    <div class="owner-reply rounded-xl p-4 mr-4"><p class="text-xs text-brand-400 font-medium mb-1">رد من المالك · قبل أسبوعين</p><p class="text-sm text-neutral-400 font-naskh">يسعدنا رضاك، وشهادتك محل تقدير كبير لنا. شكراً لثقتك، ونتطلع لخدمتك دائماً بأفضل مستوى. ❤️</p></div>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-pink-500 to-pink-700 flex items-center justify-center text-white font-bold text-sm">مش</div><div><h4 class="text-sm font-semibold text-white">محمد عبد العزيز الشني</h4><p class="text-xs text-neutral-500">3 مراجعات · 7 صور</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">اروع مطعم في التيسير انصحكم فيه كل صنف الذ من الثاني تستاهلون عشر نجمات وفي مقدم الطلبات الموظف رضا خلوق وبشوش مايقصر بشي</p>
+                    <p class="text-xs text-neutral-600 mb-3">قبل 7 أشهر</p>
+                    <div class="owner-reply rounded-xl p-4 mr-4"><p class="text-xs text-brand-400 font-medium mb-1">رد من المالك · قبل 6 أشهر</p><p class="text-sm text-neutral-400 font-naskh">تشرفنا كثيرًا بكلامك الجميل 🌟 سعداء إن جميع الأصناف نالت إعجابك، وهذا وسام نعتز فيه وتستاهلون كل التقدير. ونشكر لك ذكر الموظف رضا، كلامك عنه محل فخر لنا وبنوصل له إشادتك بكل سرور. نفرح بخدمتك دائمًا ونسعد بزيارتك في أي وقت.</p></div>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-sky-500 to-sky-700 flex items-center justify-center text-white font-bold text-sm">سل</div><div><h4 class="text-sm font-semibold text-white">SALMAN Al Mutairi</h4><p class="text-xs text-neutral-500">5 مراجعات</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">الأكل لذيذ جداً من تجربة اكثر من مره واخص بالشكر الأخ فاروق على تعاملة الراقي الف الف الف شكر</p>
+                    <p class="text-xs text-neutral-600 mb-3">قبل 4 أشهر</p>
+                    <div class="owner-reply rounded-xl p-4 mr-4"><p class="text-xs text-brand-400 font-medium mb-1">رد من المالك · قبل أسبوعين</p><p class="text-sm text-neutral-400 font-naskh">يسعدنا رضاك، وشهادتك محل تقدير كبير لنا. شكراً لثقتك، ونتطلع لخدمتك دائماً بأفضل مستوى. ❤️</p></div>
+                </div>
+                <div class="scroll-reveal review-card bg-white/[0.02] border border-white/10 rounded-2xl p-6 lg:p-8">
+                    <div class="flex items-start justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-violet-500 to-violet-700 flex items-center justify-center text-white font-bold text-sm">زي</div><div><h4 class="text-sm font-semibold text-white">Zean Ouidn</h4><p class="text-xs text-neutral-500">مراجعة واحدة</p></div></div><div class="flex gap-0.5"><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon><iconify-icon icon="lucide:star" width="14" class="text-brand-400"></iconify-icon></div></div>
+                    <p class="text-sm text-neutral-300 leading-relaxed font-naskh mb-3">ما شاء الله تبارك الرحمن مطعمي المفضل صراحه أكلهم لذيذ جدا وتعاملهم ممتاز ربنا يبارك لهم</p>
+                    <p class="text-xs text-neutral-600">قبل شهرين</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-20 lg:py-28 border-t border-white/5">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="scroll-reveal text-center mb-16">
+                <span class="inline-block text-brand-500 text-xs font-medium tracking-widest uppercase mb-4">الخدمات والمرافق</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-white tracking-tight mb-4">كل ما تحتاجه</h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="scroll-reveal md:col-span-2 lg:col-span-3">
+                    <h3 class="text-sm font-semibold text-brand-400 mb-4 flex items-center gap-2"><iconify-icon icon="lucide:accessibility" width="18"></iconify-icon>إمكانية الوصول</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                        <div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">أماكن جلوس للكراسي المتحركة</span></div>
+                        <div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">دورة مياه متاحة</span></div>
+                        <div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">مدخل مناسب</span></div>
+                        <div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">موقف سيارات مناسب</span></div>
+                    </div>
+                </div>
+                <div class="scroll-reveal"><h3 class="text-sm font-semibold text-brand-400 mb-4 flex items-center gap-2"><iconify-icon icon="lucide:concierge-bell" width="18"></iconify-icon>خيارات الخدمة</h3><div class="space-y-2"><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">خدمة التوصيل</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">طعام سفري</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">الجلوس داخل المكان</span></div></div></div>
+                <div class="scroll-reveal"><h3 class="text-sm font-semibold text-brand-400 mb-4 flex items-center gap-2"><iconify-icon icon="lucide:award" width="18"></iconify-icon>يشتهر بـ</h3><div class="space-y-2"><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">الغداء</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">العشاء</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">العشاء الفردي</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">مأكولات في ساعات متأخرة</span></div></div></div>
+                <div class="scroll-reveal"><h3 class="text-sm font-semibold text-brand-400 mb-4 flex items-center gap-2"><iconify-icon icon="lucide:utensils" width="18"></iconify-icon>الخدمات المقدّمة</h3><div class="space-y-2"><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">خيارات نباتية</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">غرفة طعام خاصة</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">قهوة</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">خدمات التزويد بالطعام</span></div></div></div>
+                <div class="scroll-reveal"><h3 class="text-sm font-semibold text-brand-400 mb-4 flex items-center gap-2"><iconify-icon icon="lucide:palette" width="18"></iconify-icon>الأجواء</h3><div class="space-y-2"><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">خفيفة</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">عالي المستوى</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">عصري</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">مريح</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">هادئ</span></div></div></div>
+                <div class="scroll-reveal"><h3 class="text-sm font-semibold text-brand-400 mb-4 flex items-center gap-2"><iconify-icon icon="lucide:calendar" width="18"></iconify-icon>التخطيط</h3><div class="space-y-2"><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">يقبل الحجوزات</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">حجوزات الغداء مُوصى بها</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">حجوزات العشاء مُوصى بها</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">يلزم الانتظار عادةً</span></div></div></div>
+                <div class="scroll-reveal"><h3 class="text-sm font-semibold text-brand-400 mb-4 flex items-center gap-2"><iconify-icon icon="lucide:baby" width="18"></iconify-icon>أطفال</h3><div class="space-y-2"><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">مناسب للأطفال</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">الكراسي العالية</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">قائمة الأطفال</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">طاولات تغيير الحفاضات</span></div></div></div>
+                <div class="scroll-reveal"><h3 class="text-sm font-semibold text-brand-400 mb-4 flex items-center gap-2"><iconify-icon icon="lucide:credit-card" width="18"></iconify-icon>طرق الدفع</h3><div class="space-y-2"><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">بطاقات ائتمان</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">بطاقات سحب آلي</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">الدفع عبر NFC</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">الشيكات</span></div></div></div>
+                <div class="scroll-reveal"><h3 class="text-sm font-semibold text-brand-400 mb-4 flex items-center gap-2"><iconify-icon icon="lucide:car" width="18"></iconify-icon>موقف سيارات</h3><div class="space-y-2"><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">موقف مجاني</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">مواقف كثيرة</span></div><div class="feature-grid-item flex items-center gap-2 p-3 rounded-xl"><iconify-icon icon="lucide:check-circle" width="16" class="text-green-500 shrink-0"></iconify-icon><span class="text-xs text-neutral-300">موقف مجاني في الشارع</span></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="py-20 lg:py-28 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-600/10 via-transparent to-transparent"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-brand-500/5 rounded-full blur-3xl"></div>
+        <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="scroll-reveal">
+                <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center mx-auto mb-8 animate-float"><iconify-icon icon="noto:pot-of-food" width="40"></iconify-icon></div>
+                <h2 class="text-3xl md:text-5xl font-bold text-white tracking-tight mb-4">تواصل معنا</h2>
+                <p class="text-neutral-400 text-base max-w-xl mx-auto mb-10">نحن سعداء بخدمتك! تواصل معنا مباشرة عبر الهاتف أو واتساب للاستفسار أو الحجز</p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+                    <a href="tel:0504426633" class="contact-btn w-full sm:w-auto flex items-center justify-center gap-3 bg-brand-600 hover:bg-brand-700 text-white font-semibold text-lg px-10 py-5 rounded-2xl transition-colors pulse-glow"><iconify-icon icon="lucide:phone" width="24"></iconify-icon> اتصل: 050 442 6633</a>
+                    <a href="https://wa.me/966504426633" target="_blank" class="contact-btn w-full sm:w-auto flex items-center justify-center gap-3 bg-green-600 hover:bg-green-700 text-white font-semibold text-lg px-10 py-5 rounded-2xl transition-colors"><iconify-icon icon="logos:whatsapp-icon" width="26"></iconify-icon> واتساب</a>
+                </div>
+                <a href="https://maps.app.goo.gl/sPuNfshzCaiykdv87" target="_blank" class="inline-flex items-center gap-2 text-sm text-neutral-400 hover:text-brand-400 transition-colors"><iconify-icon icon="lucide:map-pin" width="16"></iconify-icon><span class="font-naskh">3755 شارع عبدالله بن ورقاء بن جنادة، جدة 23252</span><iconify-icon icon="lucide:external-link" width="14"></iconify-icon></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/5 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center"><iconify-icon icon="noto:pot-of-food" width="22"></iconify-icon></div><div><h3 class="text-sm font-bold text-white">مطعم الفخامة اليمنية</h3><p class="text-xs text-neutral-500">جدة، المملكة العربية السعودية</p></div></div>
+                <div class="flex items-center gap-6">
+                    <a href="tel:0504426633" class="text-neutral-500 hover:text-brand-400 transition-colors"><iconify-icon icon="lucide:phone" width="20"></iconify-icon></a>
+                    <a href="https://wa.me/966504426633" target="_blank" class="text-neutral-500 hover:text-green-400 transition-colors"><iconify-icon icon="logos:whatsapp-icon" width="20"></iconify-icon></a>
+                    <a href="https://maps.app.goo.gl/sPuNfshzCaiykdv87" target="_blank" class="text-neutral-500 hover:text-blue-400 transition-colors"><iconify-icon icon="lucide:map" width="20"></iconify-icon></a>
+                </div>
+                <p class="text-xs text-neutral-600">© 2025 مطعم الفخامة اليمنية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="fixed bottom-6 left-6 right-6 sm:left-auto sm:right-6 sm:w-auto z-40 flex sm:flex-col gap-3">
+        <a href="tel:0504426633" class="flex-1 sm:flex-none w-14 h-14 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white flex items-center justify-center shadow-lg shadow-brand-600/30 transition-all hover:scale-105"><iconify-icon icon="lucide:phone" width="22"></iconify-icon></a>
+        <a href="https://wa.me/966504426633" target="_blank" class="flex-1 sm:flex-none w-14 h-14 rounded-2xl bg-green-600 hover:bg-green-700 text-white flex items-center justify-center shadow-lg shadow-green-600/30 transition-all hover:scale-105"><iconify-icon icon="logos:whatsapp-icon" width="24"></iconify-icon></a>
+    </div>
+
+    <script>
+        function toggleMobileMenu() { const m=document.getElementById('mobileMenu'),i=document.getElementById('menuIcon'); m.classList.toggle('hidden'); i.setAttribute('icon',m.classList.contains('hidden')?'lucide:menu':'lucide:x'); }
+        function closeMobileMenu() { document.getElementById('mobileMenu').classList.add('hidden'); document.getElementById('menuIcon').setAttribute('icon','lucide:menu'); }
+
+        // Menu Zoom
+        function openZoom() { document.getElementById('menuZoom').classList.add('active'); document.body.style.overflow='hidden'; }
+        function closeZoom() { document.getElementById('menuZoom').classList.remove('active'); document.body.style.overflow=''; }
+        document.addEventListener('keydown', e => { if(e.key==='Escape') closeZoom(); });
+
+        // Congestion
+        const timeSlots = ['٦ص', '٩ص', '١٢م', '٣م', '٦م', '٩م', '١٢ص'];
+        const congestionData = {
+            0: [10,20,45,60,50,35,15],
+            1: [8,15,40,55,45,30,12],
+            2: [12,18,50,65,55,40,18],
+            3: [15,25,55,70,65,50,25],
+            4: [15,25,55,80,95,100,45],
+            5: [10,20,70,85,90,75,40],
+            6: [12,20,50,65,60,45,20],
+        };
+        const dayNames = ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+
+        function getBarColor(l) { if(l<=25) return 'bg-green-500/50'; if(l<=50) return 'bg-yellow-500/50'; if(l<=75) return 'bg-brand-500/60'; return 'bg-red-500/60'; }
+
+        function renderCongestion(di) {
+            const c=document.getElementById('congestionBars'), d=congestionData[di];
+            c.innerHTML='';
+            timeSlots.forEach((t,i) => {
+                const lv=d[i], r=document.createElement('div');
+                r.className='flex items-center gap-4';
+                r.innerHTML=`<span class="text-xs text-neutral-500 w-10 text-center">${t}</span><div class="congestion-bar flex-1"><div class="congestion-fill ${getBarColor(lv)}" style="width:0%"></div></div>`;
+                c.appendChild(r);
+                requestAnimationFrame(()=>{ setTimeout(()=>{ r.querySelector('.congestion-fill').style.width=lv+'%'; }, 50+i*80); });
+            });
+        }
+
+        function selectDay(di) {
+            document.querySelectorAll('.day-tab').forEach(t=>t.classList.remove('active'));
+            document.querySelector(`.day-tab[data-day="${di}"]`).classList.add('active');
+            document.getElementById('todayLabel').textContent=dayNames[di];
+            renderCongestion(di);
+        }
+
+        // Scroll reveal
+        const obs=new IntersectionObserver(e=>{ e.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('revealed'); en.target.querySelectorAll('.rating-bar').forEach(b=>{ const w=b.getAttribute('data-width'); if(w) setTimeout(()=>b.style.width=w+'%',200); }); } }); },{threshold:0.1,rootMargin:'0px 0px -50px 0px'});
+        document.querySelectorAll('.scroll-reveal').forEach(el=>obs.observe(el));
+        document.querySelectorAll('.rating-bar').forEach(b=>b.style.width='0%');
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(a=>{ a.addEventListener('click',function(e){ e.preventDefault(); const t=document.querySelector(this.getAttribute('href')); if(t) t.scrollIntoView({behavior:'smooth',block:'start'}); }); });
+
+        // Nav scroll
+        const nav=document.querySelector('nav');
+        window.addEventListener('scroll',()=>{ nav.style.backgroundColor=window.scrollY>100?'rgba(5,5,5,0.95)':'rgba(5,5,5,0.8)'; });
+
+        // Init
+        selectDay(new Date().getDay());
+    </script>
+</body>
+</html>
