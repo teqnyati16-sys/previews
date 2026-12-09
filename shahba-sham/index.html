@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شهباء الشام | الشاورما الشامية الأصيلة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'arabic': ['Tajawal', 'sans-serif'],
+                        'display': ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { font-family: 'Tajawal', sans-serif; }
+        html { scroll-behavior: smooth; }
+        .nav-scrolled { background: rgba(28, 25, 23, 0.95) !important; backdrop-filter: blur(12px); box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.3); }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes pulse-glow { 0%, 100% { box-shadow: 0 0 8px rgba(245, 158, 11, 0.4); } 50% { box-shadow: 0 0 20px rgba(245, 158, 11, 0.8); } }
+        @keyframes shimmer { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+        @keyframes scale-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+        .animate-fade-up { animation: fadeInUp 0.8s ease-out forwards; }
+        .animate-delay-100 { animation-delay: 0.1s; }
+        .animate-delay-200 { animation-delay: 0.2s; }
+        .animate-delay-300 { animation-delay: 0.3s; }
+        .animate-delay-400 { animation-delay: 0.4s; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .menu-row { transition: all 0.2s ease; }
+        .menu-row:hover { background: rgba(217, 119, 6, 0.06); }
+        .tab-btn.active { background: #92400e; color: white; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); }
+        .whatsapp-float { animation: pulse-glow 2s infinite; }
+        .hero-gradient { background: linear-gradient(to left, rgba(28,25,23,0.82), rgba(28,25,23,0.55), rgba(120,53,15,0.35)); }
+        .shimmer-text { background: linear-gradient(90deg, #f59e0b 0%, #fbbf24 25%, #f59e0b 50%, #d97706 75%, #f59e0b 100%); background-size: 200% auto; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; animation: shimmer 3s linear infinite; }
+        .prost-card { animation: float 4s ease-in-out infinite; }
+        .prost-img-wrap { animation: scale-pulse 3s ease-in-out infinite; }
+        .star-filled { color: #F59E0B; }
+        .star-empty { color: #78716C; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #1C1917; }
+        ::-webkit-scrollbar-thumb { background: #78716C; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #A8A29E; }
+        .menu-section { display: none; }
+        .menu-section.active { display: block; }
+        .allergen-icon { width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 14px; flex-shrink: 0; }
+        .calorie-badge { font-size: 11px; color: #78716C; white-space: nowrap; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 overflow-x-hidden">
+<div style="background:#000;color:#fff;text-align:center;font:13px/1.6 Tahoma,sans-serif;padding:7px 12px;position:relative;z-index:100">معاينة موقع من مازن – <bdi dir="ltr">0508701801</bdi> · مو الموقع الرسمي</div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/966583875958" target="_blank" class="whatsapp-float fixed bottom-6 left-6 z-50 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg transition-colors duration-150">
+        <span class="iconify w-7 h-7" data-icon="mdi:whatsapp"></span>
+    </a>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-[34px] left-0 right-0 z-40 transition-all duration-300" style="background: transparent;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 lg:h-20">
+                <a href="#hero" class="flex items-center gap-3">
+                    <img src="https://z-cdn-media.chatglm.cn/files/8a0ac435-acdc-48bb-906c-bdc5c7c583d6.jpeg?auth_key=1884314959-c4e7b85d3d1340768ed927d84254755c-0-4940aa23d1d4ca92083b21fad940a55a" alt="شهباء الشام" class="h-10 lg:h-12 w-auto rounded-lg object-contain">
+                </a>
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="#hero" class="text-stone-100 hover:text-amber-400 transition-colors text-sm font-medium">الرئيسية</a>
+                    <a href="#menu" class="text-stone-100 hover:text-amber-400 transition-colors text-sm font-medium">القائمة</a>
+                    <a href="#reviews" class="text-stone-100 hover:text-amber-400 transition-colors text-sm font-medium">المراجعات</a>
+                    <a href="#location" class="text-stone-100 hover:text-amber-400 transition-colors text-sm font-medium">موقعنا</a>
+                    <a href="tel:0583875958" class="bg-amber-700 hover:bg-amber-600 text-white px-5 py-2.5 rounded-full text-sm font-medium transition-all shadow-lg hover:shadow-xl flex items-center gap-2">
+                        <span class="iconify w-4 h-4" data-icon="lucide:phone"></span>اتصل الآن
+                    </a>
+                </div>
+                <button id="mobileMenuBtn" class="lg:hidden text-stone-100 p-2" onclick="toggleMobileMenu()">
+                    <span class="iconify w-6 h-6" data-icon="lucide:menu" id="menuIcon"></span>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden lg:hidden bg-stone-900/98 backdrop-blur-md border-t border-stone-700/50">
+            <div class="px-4 py-4 space-y-2">
+                <a href="#hero" onclick="closeMobileMenu()" class="block text-stone-100 hover:text-amber-400 py-3 px-4 rounded-lg hover:bg-stone-800 transition-all text-sm">الرئيسية</a>
+                <a href="#menu" onclick="closeMobileMenu()" class="block text-stone-100 hover:text-amber-400 py-3 px-4 rounded-lg hover:bg-stone-800 transition-all text-sm">القائمة</a>
+                <a href="#reviews" onclick="closeMobileMenu()" class="block text-stone-100 hover:text-amber-400 py-3 px-4 rounded-lg hover:bg-stone-800 transition-all text-sm">المراجعات</a>
+                <a href="#location" onclick="closeMobileMenu()" class="block text-stone-100 hover:text-amber-400 py-3 px-4 rounded-lg hover:bg-stone-800 transition-all text-sm">موقعنا</a>
+                <a href="tel:0583875958" class="block bg-amber-700 hover:bg-amber-600 text-white py-3 px-4 rounded-lg text-center text-sm font-medium transition-all mt-2">اتصل الآن: 058 387 5958</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <img src="https://z-cdn-media.chatglm.cn/files/0d751d3b-faf1-442b-b72a-b4e9446cacaf.jpg?auth_key=1884315882-7fa00eb566644857b43551c10d9aa6dd-0-7b526b75729384ad4e117bee1270cce5" alt="شهباء الشام" class="absolute inset-0 w-full h-full object-cover">
+        <div class="hero-gradient absolute inset-0"></div>
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <div class="animate-fade-up mb-8">
+                <img src="https://z-cdn-media.chatglm.cn/files/8a0ac435-acdc-48bb-906c-bdc5c7c583d6.jpeg?auth_key=1884314959-c4e7b85d3d1340768ed927d84254755c-0-4940aa23d1d4ca92083b21fad940a55a" alt="شعار شهباء الشام" class="h-28 sm:h-36 lg:h-44 w-auto mx-auto rounded-2xl shadow-2xl bg-white/95 p-3 object-contain">
+            </div>
+            <h1 class="animate-fade-up animate-delay-100 text-4xl sm:text-5xl lg:text-7xl font-bold text-white mb-4 tracking-tight" style="opacity:0;">شهباء الشام</h1>
+            <p class="animate-fade-up animate-delay-200 text-lg sm:text-xl lg:text-2xl text-amber-300 font-light mb-3" style="opacity:0;">الشاورما الشامية الأصيلة</p>
+            <p class="animate-fade-up animate-delay-200 text-stone-300 text-base sm:text-lg mb-8 max-w-2xl mx-auto" style="opacity:0;">نقدم لكم ألذ شاورما لحم ودجاج بوصفة شامية أصيلة مع بروستد دجاج مقرمش</p>
+            <div class="animate-fade-up animate-delay-300 flex items-center justify-center gap-2 mb-10" style="opacity:0;">
+                <div class="flex items-center gap-1">
+                    <span class="iconify w-5 h-5 star-filled" data-icon="lucide:star"></span>
+                    <span class="iconify w-5 h-5 star-filled" data-icon="lucide:star"></span>
+                    <span class="iconify w-5 h-5 star-filled" data-icon="lucide:star"></span>
+                    <span class="iconify w-5 h-5 star-filled" data-icon="lucide:star"></span>
+                    <span class="iconify w-5 h-5 star-empty" data-icon="lucide:star"></span>
+                </div>
+                <span class="text-white font-bold text-lg">4.3</span>
+                <span class="text-stone-400 text-sm">(26 مراجعة)</span>
+            </div>
+            <div class="animate-fade-up animate-delay-400 flex flex-col sm:flex-row items-center justify-center gap-4" style="opacity:0;">
+                <a href="#menu" class="bg-amber-700 hover:bg-amber-600 text-white px-8 py-3.5 rounded-full font-medium transition-all shadow-lg hover:shadow-xl flex items-center gap-2 text-base">
+                    <span class="iconify w-5 h-5" data-icon="lucide:utensils-crossed"></span>تصفح القائمة
+                </a>
+                <a href="tel:0583875958" class="border border-stone-400 hover:border-amber-500 text-stone-100 hover:text-amber-400 px-8 py-3.5 rounded-full font-medium transition-all flex items-center gap-2 text-base">
+                    <span class="iconify w-5 h-5" data-icon="lucide:phone"></span>اطلب الآن
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce"><span class="iconify w-6 h-6 text-stone-400" data-icon="lucide:chevron-down"></span></div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="bg-stone-900 border-y border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="reveal"><div class="text-2xl sm:text-3xl font-bold text-amber-500 mb-1">4.3</div><div class="text-stone-400 text-sm">تقييم الزبائن</div></div>
+                <div class="reveal"><div class="text-2xl sm:text-3xl font-bold text-amber-500 mb-1">+26</div><div class="text-stone-400 text-sm">مراجعة إيجابية</div></div>
+                <div class="reveal"><div class="flex items-center justify-center gap-2"><span class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></span><span class="text-2xl sm:text-3xl font-bold text-green-500">مفتوح</span></div><div class="text-stone-400 text-sm">حتى الساعة ٢ صباحاً</div></div>
+                <div class="reveal"><div class="text-2xl sm:text-3xl font-bold text-amber-500 mb-1">🚗</div><div class="text-stone-400 text-sm">توصيل مجاني فوق ٥٠ ر.س</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div class="reveal">
+                    <div class="inline-flex items-center gap-2 bg-amber-50 text-amber-800 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                        <span class="iconify w-4 h-4" data-icon="lucide:info"></span>من نحن
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-stone-900 mb-6 leading-tight">الشاورما الشامية <span class="text-amber-700">الأصيلة</span></h2>
+                    <p class="text-stone-600 text-lg leading-relaxed mb-6">في شهباء الشام، نقدم لكم تجربة طعام شامية أصيلة بأيدي أمهر الطهاة. نحرص على اختيار أجود أنواع اللحوم والدجاج الطازج يومياً، ونستخدم بهارات وتوابل شامية تقليدية تمنح طعمنا مذاقاً فريداً لا يُنسى.</p>
+                    <p class="text-stone-600 text-lg leading-relaxed mb-8">من شاورما اللحم والدجاج الشهية إلى البروستد المقرمش — كل شيء محضّر بحب ونظافة عالية.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center gap-2 text-stone-700"><span class="iconify w-5 h-5 text-amber-600" data-icon="lucide:leaf"></span><span class="text-sm">مواد طازجة يومياً</span></div>
+                        <div class="flex items-center gap-2 text-stone-700"><span class="iconify w-5 h-5 text-amber-600" data-icon="lucide:shield-check"></span><span class="text-sm">نظافة ومعايير عالية</span></div>
+                        <div class="flex items-center gap-2 text-stone-700"><span class="iconify w-5 h-5 text-amber-600" data-icon="lucide:heart"></span><span class="text-sm">وصفات شامية أصلية</span></div>
+                    </div>
+                </div>
+                <div class="reveal relative">
+                    <img src="https://z-cdn-media.chatglm.cn/files/0d751d3b-faf1-442b-b72a-b4e9446cacaf.jpg?auth_key=1884315882-7fa00eb566644857b43551c10d9aa6dd-0-7b526b75729384ad4e117bee1270cce5" alt="شاورما شهباء الشام" class="rounded-2xl shadow-xl w-full h-80 lg:h-[420px] object-cover">
+                    <div class="absolute -bottom-4 -right-4 bg-amber-700 text-white px-6 py-4 rounded-xl shadow-lg"><div class="text-2xl font-bold">+٢٦</div><div class="text-amber-200 text-sm">مراجعة إيجابية</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ★★★★★ PROST BANNER ★★★★★ -->
+    <section class="relative overflow-hidden bg-gradient-to-bl from-amber-900 via-amber-800 to-stone-900">
+        <div class="absolute top-0 left-0 w-72 h-72 bg-amber-500/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-orange-500/10 rounded-full blur-3xl translate-x-1/3 translate-y-1/3"></div>
+        <div class="absolute top-1/2 left-1/4 w-2 h-2 bg-amber-400 rounded-full opacity-40 animate-pulse"></div>
+        <div class="absolute top-1/3 right-1/3 w-3 h-3 bg-amber-300 rounded-full opacity-30 animate-pulse" style="animation-delay:1s;"></div>
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+            <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+                <div class="reveal text-center lg:text-right order-2 lg:order-1">
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm text-amber-300 px-4 py-2 rounded-full text-sm font-medium mb-6 border border-amber-500/20">
+                        <span class="iconify w-4 h-4" data-icon="lucide:flame"></span>نجم القائمة
+                    </div>
+                    <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white mb-3 leading-tight">بروست <span class="shimmer-text">مقرمش</span></h2>
+                    <p class="text-amber-200/70 text-lg mb-8 max-w-md mx-auto lg:mx-0 lg:mr-0">دجاج مقرمش بالبقسماط الذهبي، مقلي للكمال ومقرمش لحد الأخير — جربته ولا تندم!</p>
+                    <div class="flex items-center justify-center lg:justify-start gap-4 mb-8">
+                        <div class="text-center">
+                            <div class="text-amber-400/60 text-sm font-medium mb-1">السعر</div>
+                            <div class="flex items-baseline gap-1">
+                                <span class="text-5xl sm:text-6xl font-extrabold text-white">١٦</span>
+                                <span class="text-2xl font-bold text-amber-300">ر.س</span>
+                            </div>
+                        </div>
+                        <div class="w-px h-16 bg-amber-500/20"></div>
+                        <div class="flex items-center gap-2"><span class="iconify w-5 h-5 text-amber-400" data-icon="lucide:star"></span><span class="text-amber-300 font-medium">الأكثر طلباً</span></div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
+                        <a href="https://wa.me/966583875958?text=%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%B1%D9%88%D8%B3%D8%AA%20%D9%85%D9%82%D8%B1%D9%85%D8%B4" target="_blank" class="bg-white hover:bg-amber-50 text-amber-900 px-8 py-4 rounded-full font-bold transition-all shadow-lg hover:shadow-xl flex items-center gap-3 text-base w-full sm:w-auto justify-center">
+                            <span class="iconify w-5 h-5" data-icon="mdi:whatsapp"></span>اطلب الآن
+                        </a>
+                        <a href="tel:0583875958" class="border-2 border-amber-400/40 hover:border-amber-400 text-amber-200 hover:text-white px-8 py-4 rounded-full font-bold transition-all flex items-center gap-3 text-base w-full sm:w-auto justify-center">
+                            <span class="iconify w-5 h-5" data-icon="lucide:phone"></span>اتصل
+                        </a>
+                    </div>
+                </div>
+                <div class="reveal order-1 lg:order-2 flex justify-center">
+                    <div class="prost-card relative">
+                        <div class="absolute inset-0 bg-amber-400/20 rounded-3xl blur-2xl scale-95"></div>
+                        <div class="prost-img-wrap relative rounded-3xl overflow-hidden shadow-2xl border-2 border-amber-400/30">
+                            <img src="https://z-cdn-media.chatglm.cn/files/422d91fa-a296-455a-9ffd-a650a6a80a84.png?auth_key=1884322819-1fad72dd4ccc49bc8cc9fa3534fc1411-0-cee14b63da9431548f380521cccb047c" alt="بروست مقرمش - شهباء الشام" class="w-full max-w-sm lg:max-w-md h-auto object-contain">
+                        </div>
+                        <div class="absolute -bottom-4 -right-2 lg:-left-4 bg-red-600 text-white px-5 py-3 rounded-2xl shadow-xl rotate-3 hover:rotate-0 transition-transform">
+                            <div class="text-3xl font-extrabold">١٦</div>
+                            <div class="text-red-200 text-xs font-medium -mt-1">ريال سعودي</div>
+                        </div>
+                        <div class="absolute -top-3 -left-3 lg:-right-3 bg-white text-amber-700 px-4 py-2 rounded-xl shadow-lg -rotate-6 hover:rotate-0 transition-transform">
+                            <div class="flex items-center gap-1"><span class="iconify w-4 h-4" data-icon="lucide:star"></span><span class="text-sm font-bold">مميز</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-l from-transparent via-amber-400 to-transparent"></div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 lg:py-24 bg-stone-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 reveal">
+                <div class="inline-flex items-center gap-2 bg-amber-50 text-amber-800 px-4 py-2 rounded-full text-sm font-medium mb-4">
+                    <span class="iconify w-4 h-4" data-icon="lucide:utensils-crossed"></span>قائمة الطلبات
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-stone-900 mb-4">أطباقنا الشهية</h2>
+                <p class="text-stone-500 text-lg max-w-2xl mx-auto">اكتشف تشكيلتنا المتنوعة من الأطباق الشامية الأصيلة</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10 reveal">
+                <button class="tab-btn active px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-stone-200 text-stone-700 hover:bg-stone-300" onclick="switchTab('shawarma-chicken', this)"><span class="flex items-center gap-2"><span class="iconify w-4 h-4" data-icon="lucide:drumstick"></span>شاورما دجاج</span></button>
+                <button class="tab-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-stone-200 text-stone-700 hover:bg-stone-300" onclick="switchTab('shawarma-meat', this)"><span class="flex items-center gap-2"><span class="iconify w-4 h-4" data-icon="lucide:flame"></span>شاورما لحم</span></button>
+                <button class="tab-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-stone-200 text-stone-700 hover:bg-stone-300" onclick="switchTab('emperor', this)"><span class="flex items-center gap-2"><span class="iconify w-4 h-4" data-icon="lucide:crown"></span>الإمبراطور</span></button>
+                <button class="tab-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-stone-200 text-stone-700 hover:bg-stone-300" onclick="switchTab('sides', this)"><span class="flex items-center gap-2"><span class="iconify w-4 h-4" data-icon="lucide:plus-circle"></span>إضافات</span></button>
+                <button class="tab-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-stone-200 text-stone-700 hover:bg-stone-300" onclick="switchTab('drinks', this)"><span class="flex items-center gap-2"><span class="iconify w-4 h-4" data-icon="lucide:cup-soda"></span>مشروبات</span></button>
+            </div>
+
+            <!-- شاورما دجاج -->
+            <div id="tab-shawarma-chicken" class="menu-section active reveal">
+                <div class="bg-white rounded-2xl shadow-sm border border-stone-100 overflow-hidden">
+                    <div class="bg-amber-700 px-6 py-4 flex items-center gap-3"><span class="iconify w-5 h-5 text-amber-200" data-icon="lucide:drumstick"></span><h3 class="text-white font-bold text-lg">شاورما دجاج</h3></div>
+                    <div class="divide-y divide-stone-100">
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">شامي</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٣٢٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٦ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">عادي</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٣٥٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٦ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">صاروخ</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٥٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٨ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">عربي عادي</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٧٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">١١ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">عربي دبل</span></div><div class="flex items-center gap-4"><span class="calorie-badge">١٠٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">١٨ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">عربي تربل</span></div><div class="flex items-center gap-4"><span class="calorie-badge">١٤٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٢٥ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">برجر</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٤٥٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٧ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">وجبة برجر</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٩٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">١٣ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">وجبة برجر دبل</span></div><div class="flex items-center gap-4"><span class="calorie-badge">١٣٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٢٠ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-red-400 flex-shrink-0"></span><span class="text-stone-800 font-bold flex items-center gap-2">صحن فرط <span class="text-xs bg-red-100 text-red-700 px-2 py-0.5 rounded-full font-normal">الأكثر طلباً</span></span></div><div class="flex items-center gap-4"><span class="calorie-badge">١٥٠٠ سعرة</span><span class="bg-amber-700 text-white px-3 py-1 rounded-full text-sm font-bold">٣٥ ر.س</span></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- شاورما لحم -->
+            <div id="tab-shawarma-meat" class="menu-section reveal">
+                <div class="bg-white rounded-2xl shadow-sm border border-stone-100 overflow-hidden">
+                    <div class="bg-amber-700 px-6 py-4 flex items-center gap-3"><span class="iconify w-5 h-5 text-amber-200" data-icon="lucide:flame"></span><h3 class="text-white font-bold text-lg">شاورما لحم</h3></div>
+                    <div class="divide-y divide-stone-100">
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">شامي</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٣٥٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٧ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">عادي</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٤٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٧ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">صاروخ</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٥٥٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٩ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">عربي عادي</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٨٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">١٢ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">عربي دبل</span></div><div class="flex items-center gap-4"><span class="calorie-badge">١١٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٢٠ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">عربي تربل</span></div><div class="flex items-center gap-4"><span class="calorie-badge">١٦٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٢٧ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">برجر</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٥٥٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٨ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">وجبة برجر</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٩٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">١٤ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">وجبة برجر دبل</span></div><div class="flex items-center gap-4"><span class="calorie-badge">١٣٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٢١ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-red-400 flex-shrink-0"></span><span class="text-stone-800 font-bold flex items-center gap-2">صحن فرط <span class="text-xs bg-red-100 text-red-700 px-2 py-0.5 rounded-full font-normal">الأكثر طلباً</span></span></div><div class="flex items-center gap-4"><span class="calorie-badge">١٨٠٠ سعرة</span><span class="bg-amber-700 text-white px-3 py-1 rounded-full text-sm font-bold">٤٠ ر.س</span></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الإمبراطور -->
+            <div id="tab-emperor" class="menu-section reveal">
+                <div class="bg-white rounded-2xl shadow-sm border border-stone-100 overflow-hidden">
+                    <div class="bg-gradient-to-l from-amber-700 to-amber-600 px-6 py-4 flex items-center gap-3"><span class="iconify w-5 h-5 text-amber-200" data-icon="lucide:crown"></span><h3 class="text-white font-bold text-lg">الإمبراطور (لحم ودجاج)</h3></div>
+                    <div class="divide-y divide-stone-100">
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">عربي عادي</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٧٥٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">١٣ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">عربي دبل</span></div><div class="flex items-center gap-4"><span class="calorie-badge">١١٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٢١ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></span><span class="text-stone-800 font-medium">عربي تربل</span></div><div class="flex items-center gap-4"><span class="calorie-badge">١٥٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٢٦ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">برجر</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٥٥٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٨ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">وجبة برجر</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٩٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">١٤ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">وجبة برجر دبل</span></div><div class="flex items-center gap-4"><span class="calorie-badge">١٣٠٠ سعرة</span><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-bold">٢١ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-red-400 flex-shrink-0"></span><span class="text-stone-800 font-bold flex items-center gap-2">صحن فرط <span class="text-xs bg-red-100 text-red-700 px-2 py-0.5 rounded-full font-normal">الأكثر طلباً</span></span></div><div class="flex items-center gap-4"><span class="calorie-badge">١٨٠٠ سعرة</span><span class="bg-amber-700 text-white px-3 py-1 rounded-full text-sm font-bold">٤٠ ر.س</span></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- إضافات -->
+            <div id="tab-sides" class="menu-section reveal">
+                <div class="bg-white rounded-2xl shadow-sm border border-stone-100 overflow-hidden">
+                    <div class="bg-stone-700 px-6 py-4 flex items-center gap-3"><span class="iconify w-5 h-5 text-stone-300" data-icon="lucide:plus-circle"></span><h3 class="text-white font-bold text-lg">طلبات جانبية</h3></div>
+                    <div class="divide-y divide-stone-100">
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">إضافة جبنة شيدر</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٦٠ سعرة</span><span class="bg-stone-100 text-stone-700 px-3 py-1 rounded-full text-sm font-bold">١ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">إضافة جبنة مازوريلا</span></div><div class="flex items-center gap-4"><span class="calorie-badge">—</span><span class="bg-stone-100 text-stone-700 px-3 py-1 rounded-full text-sm font-bold">١ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">بطاطس مقلي (صغير)</span></div><div class="flex items-center gap-4"><span class="calorie-badge">—</span><span class="bg-stone-100 text-stone-700 px-3 py-1 rounded-full text-sm font-bold">٦ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-stone-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">بطاطس مقلي (كبير)</span></div><div class="flex items-center gap-4"><span class="calorie-badge">—</span><span class="bg-stone-100 text-stone-700 px-3 py-1 rounded-full text-sm font-bold">١٠ ر.س</span></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- مشروبات -->
+            <div id="tab-drinks" class="menu-section reveal">
+                <div class="bg-white rounded-2xl shadow-sm border border-stone-100 overflow-hidden">
+                    <div class="bg-stone-700 px-6 py-4 flex items-center gap-3"><span class="iconify w-5 h-5 text-stone-300" data-icon="lucide:cup-soda"></span><h3 class="text-white font-bold text-lg">مشروبات</h3></div>
+                    <div class="divide-y divide-stone-100">
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-orange-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">عصائر طازجة</span></div><div class="flex items-center gap-4"><span class="calorie-badge">٨٠ سعرة</span><span class="bg-stone-100 text-stone-700 px-3 py-1 rounded-full text-sm font-bold">٥ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-blue-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">مشروبات غازية (كينزا)</span></div><div class="flex items-center gap-4"><span class="calorie-badge">١٤٠ سعرة</span><span class="bg-stone-100 text-stone-700 px-3 py-1 rounded-full text-sm font-bold">٢ ر.س</span></div></div>
+                        <div class="menu-row flex items-center justify-between px-6 py-4"><div class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-cyan-400 flex-shrink-0"></span><span class="text-stone-800 font-medium">ماء</span></div><div class="flex items-center gap-4"><span class="calorie-badge">—</span><span class="bg-stone-100 text-stone-700 px-3 py-1 rounded-full text-sm font-bold">١ ر.س</span></div></div>
+                    </div>
+                </div>
+                <div class="mt-6 bg-green-50 border border-green-200 rounded-2xl p-5 flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0"><span class="iconify w-6 h-6 text-green-600" data-icon="lucide:truck"></span></div>
+                    <div><p class="text-green-900 font-bold text-sm">توصيل مجاني</p><p class="text-green-700 text-sm">يوجد خدمة توصيل مجاني لطلبات ٥٠ ريال فما فوق</p></div>
+                    <a href="tel:0583875958" class="mr-auto bg-green-600 hover:bg-green-500 text-white px-4 py-2 rounded-full text-sm font-medium transition-colors flex-shrink-0">اطلب الآن</a>
+                </div>
+            </div>
+
+            <!-- Full Menu Image -->
+            <div class="mt-16 reveal">
+                <div class="text-center mb-8"><h3 class="text-2xl font-bold text-stone-900 mb-2">صورة القائمة الأصلية</h3><p class="text-stone-500">اضغط على الصورة لتكبيرها</p></div>
+                <div class="max-w-3xl mx-auto cursor-pointer group" onclick="openMenuModal()">
+                    <img src="https://z-cdn-media.chatglm.cn/files/8866157c-4d74-49d8-b482-de80e5056aa6.jpeg?auth_key=1884314959-a4c0abad333346f3a7d9e23d059bc1bc-0-67b3f0b028eb1b17c72e7dcdeae308d8" alt="القائمة الكاملة - شهباء الشام" class="w-full rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow duration-300 border border-stone-200">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Modal -->
+    <div id="menuModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-sm p-4" onclick="closeMenuModal(event)">
+        <button onclick="closeMenuModal(event, true)" class="absolute top-4 left-4 text-white/80 hover:text-white transition-colors z-10"><span class="iconify w-8 h-8" data-icon="lucide:x"></span></button>
+        <img id="menuModalImg" src="" alt="القائمة الكاملة" class="max-w-full max-h-[90vh] rounded-xl shadow-2xl object-contain">
+    </div>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-16 lg:py-24 bg-stone-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 reveal">
+                <div class="inline-flex items-center gap-2 bg-amber-900/30 text-amber-400 px-4 py-2 rounded-full text-sm font-medium mb-4"><span class="iconify w-4 h-4" data-icon="lucide:message-circle"></span>آراء زبائننا</div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">ماذا يقول زبائننا</h2>
+                <div class="flex items-center justify-center gap-3 mb-2"><div class="flex items-center gap-0.5"><span class="iconify w-6 h-6 star-filled" data-icon="lucide:star"></span><span class="iconify w-6 h-6 star-filled" data-icon="lucide:star"></span><span class="iconify w-6 h-6 star-filled" data-icon="lucide:star"></span><span class="iconify w-6 h-6 star-filled" data-icon="lucide:star"></span><span class="iconify w-6 h-6 star-empty" data-icon="lucide:star"></span></div><span class="text-2xl font-bold text-white">4.3</span><span class="text-stone-400">من ٢٦ مراجعة</span></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="review-card bg-stone-800/50 backdrop-blur rounded-2xl p-6 border border-stone-700/50 reveal"><div class="flex items-center gap-0.5 mb-4"><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span></div><p class="text-stone-300 text-sm leading-relaxed mb-4">"ماشاء الله تبارك الله شغلهم نضيف وتعامل الموظفين رايق بصرحة الشورما خيال مررة لذيذة اما البروست ياخذ العالم اخر بتوفيق الله يرزقهم"</p><div class="flex items-center gap-3 pt-4 border-t border-stone-700/50"><div class="w-10 h-10 rounded-full bg-amber-700 flex items-center justify-center text-white font-bold text-sm">ف</div><div><div class="text-white font-medium text-sm">فنون المملكه</div><div class="text-stone-500 text-xs">مراجعة واحدة</div></div></div></div>
+                <div class="review-card bg-stone-800/50 backdrop-blur rounded-2xl p-6 border border-stone-700/50 reveal"><div class="flex items-center gap-0.5 mb-4"><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span></div><p class="text-stone-300 text-sm leading-relaxed mb-4">"طعم ونظافة ومعاملة راقية بصراحة أطعم وألذ شاورما والبروستد ما عليه كلام طعم خيال الخيال اتمنى يحافظوا على هذا التميز."</p><div class="flex items-center gap-3 pt-4 border-t border-stone-700/50"><div class="w-10 h-10 rounded-full bg-amber-600 flex items-center justify-center text-white font-bold text-sm">ز</div><div><div class="text-white font-medium text-sm">zain alattas</div><div class="text-stone-500 text-xs">مرشد محلي · ٢٩ مراجعة</div></div></div></div>
+                <div class="review-card bg-stone-800/50 backdrop-blur rounded-2xl p-6 border border-stone-700/50 reveal"><div class="flex items-center gap-0.5 mb-4"><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span></div><p class="text-stone-300 text-sm leading-relaxed mb-4">"الصراحه افضل محل شورما في التيسير والسندوتشات مليانه ماشاء الله ماقد شفت محل كذا 👏🏽"</p><div class="flex items-center gap-3 pt-4 border-t border-stone-700/50"><div class="w-10 h-10 rounded-full bg-amber-800 flex items-center justify-center text-white font-bold text-sm">ع</div><div><div class="text-white font-medium text-sm">عبدالله البيشي</div><div class="text-stone-500 text-xs">٨ مراجعات</div></div></div></div>
+                <div class="review-card bg-stone-800/50 backdrop-blur rounded-2xl p-6 border border-stone-700/50 reveal"><div class="flex items-center gap-0.5 mb-4"><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span></div><p class="text-stone-300 text-sm leading-relaxed mb-4">"ماشاءالله بصراحة أفضل شاورما في التيسير وعندهم البروست جدٱ لذيذ وتعاملهم لطيف"</p><div class="flex items-center gap-3 pt-4 border-t border-stone-700/50"><div class="w-10 h-10 rounded-full bg-amber-700 flex items-center justify-center text-white font-bold text-sm">ف</div><div><div class="text-white font-medium text-sm">فهد الزهراني</div><div class="text-stone-500 text-xs">مراجعتان</div></div></div></div>
+                <div class="review-card bg-stone-800/50 backdrop-blur rounded-2xl p-6 border border-stone-700/50 reveal"><div class="flex items-center gap-0.5 mb-4"><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span></div><p class="text-stone-300 text-sm leading-relaxed mb-4">"افضل مطعم و يستاهل اني أجيه مره و مرتين و عشره المعلم ابو احمد يضبطكم ❤️"</p><div class="flex items-center gap-3 pt-4 border-t border-stone-700/50"><div class="w-10 h-10 rounded-full bg-amber-600 flex items-center justify-center text-white font-bold text-sm">م</div><div><div class="text-white font-medium text-sm">Mohammed dossari</div><div class="text-stone-500 text-xs">٣ مراجعات</div></div></div></div>
+                <div class="review-card bg-stone-800/50 backdrop-blur rounded-2xl p-6 border border-stone-700/50 reveal"><div class="flex items-center gap-0.5 mb-4"><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span></div><p class="text-stone-300 text-sm leading-relaxed mb-4">"مطعم مرتب ونضيف ماشاء الله و حقهم الشاورما مرة حلوة وتعامل الموضفين جداً جميل"</p><div class="flex items-center gap-3 pt-4 border-t border-stone-700/50"><div class="w-10 h-10 rounded-full bg-amber-800 flex items-center justify-center text-white font-bold text-sm">ع</div><div><div class="text-white font-medium text-sm">عبد الرحمن باحفيظ</div><div class="text-stone-500 text-xs">مراجعتان</div></div></div></div>
+                <div class="review-card bg-stone-800/50 backdrop-blur rounded-2xl p-6 border border-stone-700/50 reveal"><div class="flex items-center gap-0.5 mb-4"><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span></div><p class="text-stone-300 text-sm leading-relaxed mb-4">"الكل طعم و نفسيه الي يشتغلو زي العسل انا زبون عندهم من يوم ما فتحو الى الحين"</p><div class="flex items-center gap-3 pt-4 border-t border-stone-700/50"><div class="w-10 h-10 rounded-full bg-amber-700 flex items-center justify-center text-white font-bold text-sm">ا</div><div><div class="text-white font-medium text-sm">احمد عبدالله</div><div class="text-stone-500 text-xs">مرشد محلي · ٦ مراجعات</div></div></div></div>
+                <div class="review-card bg-stone-800/50 backdrop-blur rounded-2xl p-6 border border-stone-700/50 reveal"><div class="flex items-center gap-0.5 mb-4"><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span></div><p class="text-stone-300 text-sm leading-relaxed mb-4">"اشكر الموظفين على شغلهم والشاورما جداا لذيذه الحم والدجاج كله"</p><div class="flex items-center gap-3 pt-4 border-t border-stone-700/50"><div class="w-10 h-10 rounded-full bg-amber-600 flex items-center justify-center text-white font-bold text-sm">ع</div><div><div class="text-white font-medium text-sm">abas ahmad</div><div class="text-stone-500 text-xs">٥ مراجعات</div></div></div></div>
+                <div class="review-card bg-stone-800/50 backdrop-blur rounded-2xl p-6 border border-stone-700/50 reveal"><div class="flex items-center gap-0.5 mb-4"><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span><span class="iconify w-4 h-4 star-filled" data-icon="lucide:star"></span></div><p class="text-stone-300 text-sm leading-relaxed mb-4">"The shawarma chef is very polite and the staff are amazing. The taste is incredible, may God bless them."</p><div class="flex items-center gap-3 pt-4 border-t border-stone-700/50"><div class="w-10 h-10 rounded-full bg-amber-800 flex items-center justify-center text-white font-bold text-sm">J</div><div><div class="text-white font-medium text-sm">Joni Tarafdar</div><div class="text-stone-500 text-xs">مراجعة واحدة · صورتان</div></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="location" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 reveal">
+                <div class="inline-flex items-center gap-2 bg-amber-50 text-amber-800 px-4 py-2 rounded-full text-sm font-medium mb-4"><span class="iconify w-4 h-4" data-icon="lucide:map-pin"></span>موقعنا وتواصل معنا</div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-stone-900 mb-4">زورونا في مطعمنا</h2>
+                <p class="text-stone-500 text-lg">ننتظر قدومكم لنتذوّق معاً ألذ الأطباق الشامية</p>
+            </div>
+            <div class="grid lg:grid-cols-5 gap-8 lg:gap-12">
+                <div class="lg:col-span-2 space-y-6 reveal">
+                    <div class="bg-stone-50 rounded-2xl p-6 border border-stone-100"><div class="flex items-start gap-4"><div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center flex-shrink-0"><span class="iconify w-6 h-6 text-amber-700" data-icon="lucide:map-pin"></span></div><div><h4 class="font-bold text-stone-900 mb-1">العنوان</h4><p class="text-stone-600 text-sm leading-relaxed">مريخ، حي مخطط التيسير، جدة</p><a href="https://maps.app.goo.gl/Dv2xNaUB3ELWzKTR9" target="_blank" class="inline-flex items-center gap-1 text-amber-700 hover:text-amber-600 text-sm font-medium mt-2 transition-colors">فتح في خرائط جوجل<span class="iconify w-4 h-4" data-icon="lucide:external-link"></span></a></div></div></div>
+                    <div class="bg-stone-50 rounded-2xl p-6 border border-stone-100"><div class="flex items-start gap-4"><div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center flex-shrink-0"><span class="iconify w-6 h-6 text-amber-700" data-icon="lucide:phone"></span></div><div><h4 class="font-bold text-stone-900 mb-1">اتصل بنا</h4><a href="tel:0583875958" class="text-stone-600 hover:text-amber-700 text-lg font-bold transition-colors" dir="ltr">058 387 5958</a></div></div></div>
+                    <div class="bg-green-50 rounded-2xl p-6 border border-green-100"><div class="flex items-start gap-4"><div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center flex-shrink-0"><span class="iconify w-6 h-6 text-green-600" data-icon="mdi:whatsapp"></span></div><div><h4 class="font-bold text-stone-900 mb-1">واتساب</h4><a href="https://wa.me/966583875958" target="_blank" class="text-green-700 hover:text-green-600 text-sm font-medium transition-colors">اطلب عبر واتساب</a></div></div></div>
+                    <div class="bg-stone-50 rounded-2xl p-6 border border-stone-100"><div class="flex items-start gap-4"><div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center flex-shrink-0"><span class="iconify w-6 h-6 text-amber-700" data-icon="lucide:clock"></span></div><div><h4 class="font-bold text-stone-900 mb-1">ساعات العمل</h4><div class="flex items-center gap-2 mb-1"><span class="w-2.5 h-2.5 bg-green-500 rounded-full animate-pulse"></span><span class="text-green-700 text-sm font-medium">مفتوح الآن</span></div><p class="text-stone-600 text-sm">يغلق عند الساعة ٢:٠٠ صباحاً</p></div></div></div>
+                </div>
+                <div class="lg:col-span-3 reveal">
+                    <div class="rounded-2xl overflow-hidden shadow-lg border border-stone-200 h-full min-h-[400px]">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d475342.37039450847!2d40.166338884936806!3d21.444479973574023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c3d300628cec03%3A0x4c83cc2d0ba29529!2z2LTYp9mI2LHZhdinINi02YfYqNin2KEg2KfZhNi02KfZhQ!5e0!3m2!1sar!2ssa!4v1784314765174!5m2!1sar!2ssa" width="100%" height="100%" style="border:0; min-height:400px;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Allergen Warning -->
+    <section class="py-12 bg-amber-50 border-y border-amber-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal">
+                <div class="flex items-center gap-3 mb-6"><div class="w-10 h-10 rounded-full bg-amber-200 flex items-center justify-center flex-shrink-0"><span class="iconify w-5 h-5 text-amber-800" data-icon="lucide:alert-triangle"></span></div><h3 class="text-xl font-bold text-amber-900">تنبيه مسببات الحساسية</h3></div>
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-amber-200 shadow-sm">
+                    <p class="text-amber-900 text-sm leading-relaxed mb-6">عزيزي الزبون، لحمايتك وصحتك، يرجى الانتباه إلى أن بعض منتجاتنا قد تحتوي على المواد التالية أو قد تكون مُعالَجة في بيئة تحتوي عليها:</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">🐟</span><div><span class="text-sm text-amber-900 font-medium block">الأسماك ومنتجاتها</span><span class="text-xs text-amber-700/70">مثل لحوم الأسماك وزيت السمك</span></div></div>
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">🥚</span><div><span class="text-sm text-amber-900 font-medium block">البيض ومنتجاته</span><span class="text-xs text-amber-700/70">مثل المايونيز</span></div></div>
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">🟡</span><div><span class="text-sm text-amber-900 font-medium block">الخردل ومنتجاته</span><span class="text-xs text-amber-700/70">مثل بذور الخردل، زيت الخردل، صلصة الخردل</span></div></div>
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">🥜</span><div><span class="text-sm text-amber-900 font-medium block">الفول السوداني ومنتجاته</span><span class="text-xs text-amber-700/70">مثل زبدة الفول السوداني</span></div></div>
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">⚪</span><div><span class="text-sm text-amber-900 font-medium block">بذور السمسم ومنتجاتها</span><span class="text-xs text-amber-700/70">مثل زيت السمسم</span></div></div>
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">🌰</span><div><span class="text-sm text-amber-900 font-medium block">المكسرات ومنتجاتها</span><span class="text-xs text-amber-700/70">مثل الكاجو والفستق وغيرها</span></div></div>
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">🦪</span><div><span class="text-sm text-amber-900 font-medium block">الرخويات ومنتجاتها</span><span class="text-xs text-amber-700/70">مثل المحار البحري، بلح البحر، والإسكالوب</span></div></div>
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">🥛</span><div><span class="text-sm text-amber-900 font-medium block">الحليب ومنتجاته</span><span class="text-xs text-amber-700/70">التي تحتوي على اللاكتوز مثل الحليب والحليب المجفف</span></div></div>
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">🫘</span><div><span class="text-sm text-amber-900 font-medium block">لوبين (الترمس) ومنتجاته</span><span class="text-xs text-amber-700/70">مثل زيت الترمس</span></div></div>
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">⚗️</span><div><span class="text-sm text-amber-900 font-medium block">الكبريتيت</span><span class="text-xs text-amber-700/70">بتركيز 10 جزء في المليون أو أكثر</span></div></div>
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">🥬</span><div><span class="text-sm text-amber-900 font-medium block">الكرفس ومنتجاته</span><span class="text-xs text-amber-700/70">مثل بذور الكرفس وملح الكرفس</span></div></div>
+                        <div class="flex items-center gap-3 bg-amber-50 rounded-xl px-4 py-3 border border-amber-100"><span class="allergen-icon bg-amber-200 text-amber-800">🫘</span><div><span class="text-sm text-amber-900 font-medium block">فول الصويا ومنتجاته</span><span class="text-xs text-amber-700/70">مثل حليب الصويا</span></div></div>
+                    </div>
+                    <div class="bg-amber-100/50 rounded-xl p-4 border border-amber-200"><p class="text-amber-800 text-sm leading-relaxed flex items-start gap-2"><span class="iconify w-5 h-5 text-amber-700 flex-shrink-0 mt-0.5" data-icon="lucide:info"></span><span>يرجى إبلاغ موظفينا بأي حساسية غذائية تعاني منها قبل تقديم الطلب. نحن نسعد بتقديم المعلومات التفصيلية عن مكونات أي طبق لضمان سلامتك.</span></p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 lg:py-24 bg-stone-900 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10"><div class="absolute top-10 right-10 w-64 h-64 bg-amber-500 rounded-full blur-3xl"></div><div class="absolute bottom-10 left-10 w-96 h-96 bg-amber-700 rounded-full blur-3xl"></div></div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">جاهز تطلب؟</h2>
+            <p class="text-stone-400 text-lg mb-10 max-w-2xl mx-auto">اطلب الآن واستمتع بألذ شاورما شامية أصلية توصلك طازجة وساخنة</p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="tel:0583875958" class="bg-amber-700 hover:bg-amber-600 text-white px-8 py-4 rounded-full font-bold transition-all shadow-lg hover:shadow-xl flex items-center gap-3 text-lg w-full sm:w-auto justify-center"><span class="iconify w-5 h-5" data-icon="lucide:phone"></span>اتصل الآن</a>
+                <a href="https://wa.me/966583875958" target="_blank" class="bg-green-600 hover:bg-green-500 text-white px-8 py-4 rounded-full font-bold transition-all shadow-lg hover:shadow-xl flex items-center gap-3 text-lg w-full sm:w-auto justify-center"><span class="iconify w-5 h-5" data-icon="mdi:whatsapp"></span>اطلب عبر واتساب</a>
+            </div>
+            <p class="text-stone-500 text-sm mt-6">🚗 توصيل مجاني للطلبات ٥٠ ريال فما فوق</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-950 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div><img src="https://z-cdn-media.chatglm.cn/files/8a0ac435-acdc-48bb-906c-bdc5c7c583d6.jpeg?auth_key=1884314959-c4e7b85d3d1340768ed927d84254755c-0-4940aa23d1d4ca92083b21fad940a55a" alt="شهباء الشام" class="h-16 w-auto rounded-lg mb-4 bg-white/10 p-1.5"><p class="text-stone-400 text-sm leading-relaxed">الشاورما الشامية الأصيلة في قلب حي التيسير بجدة. نقدم ألذ الأطباق الشامية بأجود المكونات وأفضل الأسعار.</p></div>
+                <div><h4 class="text-white font-bold mb-4">روابط سريعة</h4><div class="space-y-3"><a href="#hero" class="block text-stone-400 hover:text-amber-400 text-sm transition-colors">الرئيسية</a><a href="#menu" class="block text-stone-400 hover:text-amber-400 text-sm transition-colors">القائمة</a><a href="#reviews" class="block text-stone-400 hover:text-amber-400 text-sm transition-colors">المراجعات</a><a href="#location" class="block text-stone-400 hover:text-amber-400 text-sm transition-colors">موقعنا</a></div></div>
+                <div><h4 class="text-white font-bold mb-4">تواصل معنا</h4><div class="space-y-3"><a href="tel:0583875958" class="flex items-center gap-2 text-stone-400 hover:text-amber-400 text-sm transition-colors" dir="ltr"><span class="iconify w-4 h-4" data-icon="lucide:phone"></span>058 387 5958</a><p class="flex items-start gap-2 text-stone-400 text-sm"><span class="iconify w-4 h-4 mt-0.5 flex-shrink-0" data-icon="lucide:map-pin"></span>مريخ، حي مخطط التيسير، جدة</p><div class="flex items-center gap-2 text-stone-400 text-sm"><span class="iconify w-4 h-4" data-icon="lucide:clock"></span>مفتوح حتى ٢:٠٠ صباحاً</div></div></div>
+            </div>
+            <div class="mt-10 pt-8 border-t border-stone-800 flex flex-col sm:flex-row items-center justify-between gap-4"><p class="text-stone-500 text-sm">© ٢٠٢٥ شهباء الشام. جميع الحقوق محفوظة.</p><div class="flex items-center gap-1 text-stone-500 text-sm"><span>صُمّم بـ</span><span class="iconify w-4 h-4 text-red-500" data-icon="lucide:heart"></span><span>في جدة</span></div></div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="fixed bottom-6 right-6 z-40 bg-stone-800 hover:bg-stone-700 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition-all duration-300 opacity-0 translate-y-4 pointer-events-none"><span class="iconify w-5 h-5" data-icon="lucide:chevron-up"></span></button>
+
+    <script>
+        function toggleMobileMenu(){const m=document.getElementById('mobileMenu'),i=document.getElementById('menuIcon');m.classList.toggle('hidden');i.setAttribute('data-icon',m.classList.contains('hidden')?'lucide:menu':'lucide:x');}
+        function closeMobileMenu(){document.getElementById('mobileMenu').classList.add('hidden');document.getElementById('menuIcon').setAttribute('data-icon','lucide:menu');}
+        function switchTab(t,b){document.querySelectorAll('.menu-section').forEach(s=>s.classList.remove('active'));document.querySelectorAll('.tab-btn').forEach(x=>x.classList.remove('active'));document.getElementById('tab-'+t).classList.add('active');b.classList.add('active');}
+        function openMenuModal(){const m=document.getElementById('menuModal');document.getElementById('menuModalImg').src='https://z-cdn-media.chatglm.cn/files/8866157c-4d74-49d8-b482-de80e5056aa6.jpeg?auth_key=1884314959-a4c0abad333346f3a7d9e23d059bc1bc-0-67b3f0b028eb1b17c72e7dcdeae308d8';m.classList.remove('hidden');m.classList.add('flex');document.body.style.overflow='hidden';}
+        function closeMenuModal(e,f){if(f||e.target===document.getElementById('menuModal')){const m=document.getElementById('menuModal');m.classList.add('hidden');m.classList.remove('flex');document.body.style.overflow='';}}
+        const nb=document.getElementById('navbar'),bt=document.getElementById('backToTop');
+        window.addEventListener('scroll',()=>{nb.classList.toggle('nav-scrolled',window.scrollY>80);if(window.scrollY>600){bt.classList.remove('opacity-0','translate-y-4','pointer-events-none');bt.classList.add('opacity-100','translate-y-0');}else{bt.classList.add('opacity-0','translate-y-4','pointer-events-none');bt.classList.remove('opacity-100','translate-y-0');}});
+        const ro=new IntersectionObserver((e)=>{e.forEach((en,i)=>{if(en.isIntersecting){setTimeout(()=>en.target.classList.add('active'),i*80);ro.unobserve(en.target);}});},{threshold:0.1,rootMargin:'0px 0px -50px 0px'});
+        document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+        document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenuModal(null,true);});
+    </script>
+</body>
+</html>
