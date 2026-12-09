@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>مطبعة بصمة إبداع – الشرفية، جدة</title>
+<meta name="description" content="ستيكرات وأختام وأكياس وأكواب وعلب مطبوعة بشعارك. مطبعة بصمة إبداع على طريق المدينة، الشرفية، جدة.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=IBM+Plex+Sans+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FBFAF6;--ink:#141414;--mag:#D4116E;--mute:#6B6B6B;--line:#E2DFD6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans Arabic',sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.85}
+h1,h2,h3{font-family:'Rakkas',serif;font-weight:400;line-height:1.15}
+a{color:inherit}img{display:block;max-width:100%}
+.preview{background:#000;color:#fff;text-align:center;font-size:13px;padding:7px 12px;position:sticky;top:0;z-index:60}
+.wrap{width:min(1180px,90vw);margin-inline:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:2px solid var(--ink)}
+.logo{font-family:'Rakkas';font-size:30px}.logo span{color:var(--mag)}
+nav a{text-decoration:none;font-weight:600}
+
+.hero{padding:56px 0 90px}
+.hero .g{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(56px,8vw,120px)}
+.hero h1 em{font-style:normal;color:var(--mag)}
+.hero p{color:var(--mute);max-width:40ch;margin:16px 0 28px;font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 28px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.k{background:var(--ink);color:#fff}.btn.m{background:var(--mag);border-color:var(--mag);color:#fff}
+.btn:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
+.sheet{position:relative;height:540px}
+.sheet figure{position:absolute;background:#fff;padding:10px 10px 34px;box-shadow:0 1px 0 var(--line),0 18px 40px rgba(0,0,0,.12)}
+.sheet img{width:100%;height:100%;object-fit:cover}
+.sheet figcaption{position:absolute;bottom:8px;right:12px;font-size:13px;color:var(--mute)}
+.s1{width:62%;height:68%;top:0;left:0;transform:rotate(-3deg)}
+.s2{width:46%;height:50%;bottom:0;right:4%;transform:rotate(4deg)}
+.s3{width:34%;height:36%;top:6%;right:0;transform:rotate(2deg)}
+.stars{margin-top:26px;font-size:15px;color:var(--mute)}.stars b{font-family:'Rakkas';font-size:28px;color:var(--ink)}
+
+.cat{padding:100px 0;border-top:2px solid var(--ink)}
+.cat h2,.order h2,.shop h2,.said h2{font-size:clamp(40px,5.4vw,72px)}
+.cat .lead{color:var(--mute);margin:6px 0 40px}
+.items{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 22px}
+.item img{aspect-ratio:1/1;width:100%;object-fit:cover;border:1px solid var(--line);transition:transform .4s}
+.item:hover img{transform:rotate(-1.5deg)}
+.item h3{font-size:26px;margin-top:12px}
+.item p{color:var(--mute);font-size:15px}
+
+.machines{background:var(--ink);color:#fff;padding:100px 0}
+.machines .g{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.machines img{width:100%;height:380px;object-fit:cover}
+.machines h2{font-size:clamp(38px,5vw,64px);margin-bottom:12px}
+.machines p{color:#BDBDBD;max-width:46ch}
+.machines .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.machines .pair img{height:300px}
+
+.order{padding:100px 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border-top:2px solid var(--ink)}
+.steps div{padding:28px 0 0 28px}
+.steps i{font-style:normal;font-family:'Rakkas';font-size:56px;color:var(--mag);line-height:1}
+.steps h3{font-size:30px;margin:8px 0}
+.steps p{color:var(--mute)}
+
+.shop{padding:0 0 100px}
+.shop .g{display:grid;grid-template-columns:1.3fr 1fr;gap:12px}
+.shop img{width:100%;height:440px;object-fit:cover}
+.shop h2{margin-bottom:24px}
+
+.said{padding:90px 0;background:#F1EFE8}
+.said .qs{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:30px}
+.said h3{font-size:28px;color:var(--mag)}
+.said p{color:var(--mute)}
+
+.visit{padding:100px 0}
+.visit .g{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:center}
+.visit h2{font-size:clamp(40px,5vw,64px)}
+.addr{color:var(--mute);margin:8px 0 18px}
+.pill{display:inline-flex;gap:10px;align-items:center;padding:6px 14px;border:2px solid var(--ink);font-size:15px}
+.pill i{width:9px;height:9px;border-radius:50%;background:#aaa}.pill.on i{background:#1FB35A}
+table{margin:18px 0 26px;border-collapse:collapse;font-size:15px}
+td{padding:4px 0 4px 26px}
+.map{height:400px;border:2px solid var(--ink)}
+.map iframe{border:0;width:100%;height:100%}
+footer{text-align:center;padding:22px;font-size:13px;color:var(--mute);border-top:2px solid var(--ink)}
+.fab{position:fixed;bottom:22px;left:22px;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:50}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media (max-width:900px){.hero .g,.machines .g,.shop .g,.visit .g{grid-template-columns:1fr}.sheet{height:400px}.items{grid-template-columns:1fr 1fr}.steps,.said .qs{grid-template-columns:1fr}.steps div{padding:24px 0 0}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.item img{transition:none}}
+</style>
+</head>
+<body>
+<div class="preview">معاينة موقع من مازن – <bdi dir="ltr">0508701801</bdi> · مو الموقع الرسمي</div>
+<div class="wrap"><nav><div class="logo">بصمة <span>إبداع</span></div><a href="tel:0544019225"><bdi dir="ltr">054 401 9225</bdi></a></nav></div>
+
+<header class="hero">
+ <div class="wrap g">
+  <div>
+   <h1 class="rv">شعارك<br>على <em>كل شي</em></h1>
+   <p class="rv">ستيكرات، أختام، أكياس، أكواب وعلب مطبوعة باسم محلك أو مناسبتك. ارسل التصميم بالواتس ونطبعه لك.</p>
+   <div class="btns rv"><a class="btn m" href="https://wa.me/966544019225?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9">اطلب بالواتس</a><a class="btn" href="#cat">وش نطبع</a></div>
+   <p class="stars rv"><b>4.9</b> من 138 تقييم على خرائط جوجل</p>
+  </div>
+  <div class="sheet rv">
+   <figure class="s1"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T0Fzp-pXKU4_De7k3jXCf8kNbdkg1UfsLxGHHThYXr7HB6dAiQB1Esc0yreN377Pm_Jld81KI_ITZ3m9nHd04d0-7wwHMqhqovbbw5WjLEA_rWF8cT3MDWD6ELcFmG6rFT7KQc5FLptiY=w900-h700-k-no" alt="ورق ستيكرات مطبوع"><figcaption>ستيكرات</figcaption></figure>
+   <figure class="s3"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RH1BSNH8QLMYfu1oQt3uiJuLX9_qSigvfEvf_piz2hGmBmQFi_dhDq9vyWXrzcuqLBqpwO8GhMbNrP9xQBnCm_JSqvdFVEvhsFo1zAQYzZzYgAR03YXCFIDLLnFOH3pq28-w=w500-h500-k-no" alt="أختام ملونة"><figcaption>أختام</figcaption></figure>
+   <figure class="s2"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R511WlyAjmsje-3yv6nsR1vEl1uE2GAWzdk9ThJwZSynEDrScMsQEHkSQoMx52tJXNZp9eFQ8xwPDtQleZN4j8dcl2UKdjT5qsrVmYsKnril1H66JYricniPjcnPjB2x2jhQCwDw=w700-h600-k-no" alt="كيس مطبوع بشعار ذهبي"><figcaption>أكياس</figcaption></figure>
+  </div>
+ </div>
+</header>
+
+<section class="cat" id="cat">
+ <div class="wrap">
+  <h2 class="rv">وش نطبع</h2>
+  <p class="lead rv">كل الصور هنا من شغلنا.</p>
+  <div class="items">
+   <div class="item rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SxlrEn-t_L0e_SW2f7obW6YpQ9uho3s-3iNh6c6_7d7ZVC9FuiHoH9vrZmYxdc3lGo-tg_DrZRM7YqmAPN5UDru_pfPtTnTQ5B431jW7MZ7dsuL-tlnpVqttJdjj6AujCn-Po=w600-h600-k-no" alt="ستيكرات دائرية" loading="lazy"><h3>ستيكرات</h3><p>دائرية ومربعة وحسب الشكل، للعلب والمنتجات.</p></div>
+   <div class="item rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SJJn9fyAnbbQYCatisz3-Jd50GkbCkVGhdg0f5F8R4P1IaS_VvXecdNSNruRopH3hVceLNn2hNc_YVR5HRfQHmjzZF46Rgp_aJI2Rg0WFilnxDqQ4xxpTf9KOoPjmaRwAF5ga2xWwKIUQ=w600-h600-k-no" alt="ختم" loading="lazy"><h3>أختام</h3><p>أختام للمحلات والشركات بأحجام وألوان مختلفة.</p></div>
+   <div class="item rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QeDXcCSoerbT7LHN0-YCgWo6AVhsFGm9DlG2B9zStxtIIBI12oRRp24FOw0w0WMJSrpIW1QRZcbzcgoQUat4QEZeOkUo0aoJrtesD6gyRQV7LTbaTFJlCTcSQ0_K5YP1Sp_V6pZZTkhjIp=w600-h600-k-no" alt="أكياس مطبوعة" loading="lazy"><h3>أكياس</h3><p>أكياس ورق وقماش بشعار المحل.</p></div>
+   <div class="item rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2znTI2xJmBz83l3G0KPizU5A-QboYswHpy6CzebbqH8xg47FvUXDChTz2dQ9uJiM2bAvjw45a-MTyOsYCuyJEUs6ihLJO4loealVS8r65c7xTgY00AqEG-R0s3kTegGSA9ohaCg=w600-h600-k-no" alt="كوب ورق مطبوع" loading="lazy"><h3>أكواب</h3><p>أكواب قهوة ورق بشعارك للكافيهات.</p></div>
+   <div class="item rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qu2dCEYpIxrQorr_SE5CJ9nyOIujgm6S5RcsLbu6IPtSU__rL8o3NRKPPG-dwDYad9qKcnnoY1OWNpoLKwQ7rRAoFXXvu5GYihx5BgLFOmj4sLR9bRs-JoKaj9NoKw3x-2vqdJ=w600-h600-k-no" alt="علب عليها ملصقات" loading="lazy"><h3>علب وملصقات منتجات</h3><p>تغليف وملصقات للمنتجات اللي تبيعها.</p></div>
+   <div class="item rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RQjb1B6zIjuj44H6mBVTsr08JcVZ1JmbUFcsAqkJVmaaGZJiG8H50uZYcU0lJtJXHSZz_rsTSJmBLyy2wlCNFQJFsIAxCCmnPIK0_Et1C8g2oYKMEYtWE4BxoA2AdYBmYizB-ULSVZzI5a=w600-h600-k-no" alt="علب هدايا مطبوعة" loading="lazy"><h3>علب هدايا</h3><p>توزيعات ومناسبات بعلب مطبوعة.</p></div>
+   <div class="item rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RiFmUqXKDTKn4t7SLotwXf_YBl-b9flewB9fNgEAoPOJ7qHrou6u2trEO-LaDMiyExxoq2n4_u2V2B37nxN-5sipXgxnrkXLkxzWHLhncCOyKZMd2z1J1CLjbWFCrJK1Ua6qhujw=w600-h600-k-no" alt="طباعة خط عربي على قماش" loading="lazy"><h3>طباعة على القماش</h3><p>خط عربي وتصاميم على القماش.</p></div>
+   <div class="item rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QOvRLr2rMWhbvMkVJgSle5D4AOB_VY97KJjcUFeltjwawmk6zicENuBlsv3QPN4PBLcatuAc5aR5vNfPAfjeeosRy8-ybOx_ngW-e5Z66-gife91WoG9cOEp0nc8d6vx1b1xOFbw=w600-h600-k-no" alt="رف منتجات مطبوعة" loading="lazy"><h3>والمزيد</h3><p>إذا عندك فكرة ثانية اسألنا عنها.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="machines">
+ <div class="wrap g">
+  <div>
+   <h2 class="rv">المكائن عندنا</h2>
+   <p class="rv">ماكينة طباعة أوفست للكميات الكبيرة، وماكينة طباعة وقص للستيكرات. عشان كذا الطلب يطلع بسرعة.</p>
+  </div>
+  <div class="pair rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TSlKU1aIZJQjJes8VQLO9288DLwq_EqLJGL60nzOLmTBxMMAY8Dw6-BHdGuX29NeUlo3aCxkxMGjS_w6Dvx_m3GWdJTNPypt9Qmd4bzbSYo7mTyLkDVRxypqF5ZDLA1np0cgd3bjQujmyZ=w700-h700-k-no" alt="ماكينة طباعة أوفست" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QmQlY2gLtpyuhgq1_Wlagu2uH17wyRXK_B6TJCF2j2sC6-flnz6fcxj03XSfXxhiFygOZKtD3Rf2Ed-21Q3nSSIjAEq4OoKIgYUY3Zv8xr6WSMIXu0hmVDUX92g00GesaB19o=w700-h700-k-no" alt="ماكينة قص وطباعة" loading="lazy"></div>
+ </div>
+</section>
+
+<section class="order">
+ <div class="wrap">
+  <h2 class="rv">كيف تطلب</h2>
+  <div class="steps">
+   <div class="rv"><i>١</i><h3>ارسل التصميم</h3><p>بالواتس: الشعار أو الملف، والكمية، والمقاس.</p></div>
+   <div class="rv"><i>٢</i><h3>نرسل لك السعر</h3><p>نرد عليك بالسعر وموعد التسليم، وتوافق.</p></div>
+   <div class="rv"><i>٣</i><h3>تستلم</h3><p>تمر علينا في الشرفية وتاخذ طلبك.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="shop">
+ <div class="wrap">
+  <h2 class="rv">المطبعة</h2>
+  <div class="g rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RvGHhxHogvud-Uj03xrrTqghOPqi2N9UJDtuuy431yi0W_bbOfOdY7hxmFON8vS0rIYmqZSBUvc0AzqUCKcQxYmn9tLEid2RM_ByGeFp4i81FSDE5BlnW-BVhSpW5gxlKlZOlng0ZfRBuf=w1000-h800-k-no" alt="واجهة مطبعة بصمة إبداع" loading="lazy"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TjZhg_FmB5qIDldG9HaBbOVDUlMJcsicfm1omZAaohNlyZwkoehxwIh8HfjUkZhFd-V10JTO-fBRB2XpD-8ogWO44ltrxml3IlCj_uam9WEX9bpO6WI19yT9lZXdGlw54HbIsBoA=w800-h800-k-no" alt="لوحة المطبعة بالليل" loading="lazy"></div>
+ </div>
+</section>
+
+<section class="said">
+ <div class="wrap">
+  <h2 class="rv">وش يقولون</h2>
+  <div class="qs">
+   <div class="rv"><h3>سريعين</h3><p>أكثر كلمة تتكرر في التقييمات: الطلب يطلع بسرعة.</p></div>
+   <div class="rv"><h3>سعر حلو</h3><p>العملاء ذكروا إن الأسعار مناسبة مقارنة بالجودة.</p></div>
+   <div class="rv"><h3>سهل بالواتس</h3><p>التواصل والرد بالواتس سريع والطلب واضح.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="visit">
+ <div class="wrap g">
+  <div>
+   <h2 class="rv">تعال المطبعة</h2>
+   <p class="addr rv">طريق المدينة المنورة، حي الشرفية، جدة</p>
+   <span class="pill rv" id="openPill"><i></i><span>—</span></span>
+   <table class="rv"><tr><td>السبت – الخميس</td><td>10 الصبح – 2:30 الظهر</td></tr><tr><td></td><td>4:30 العصر – 9:30 بالليل</td></tr><tr><td>الجمعة</td><td>مسكّر</td></tr></table>
+   <div class="btns rv"><a class="btn m" href="https://wa.me/966544019225">واتساب</a><a class="btn" href="tel:0544019225">اتصال</a></div>
+  </div>
+  <div class="map rv"><iframe title="موقع مطبعة بصمة إبداع" loading="lazy" src="https://maps.google.com/maps?q=21.5079818,39.1828606&z=16&output=embed"></iframe></div>
+ </div>
+</section>
+<footer>مطبعة بصمة إبداع · الشرفية، جدة · الصور من صفحة المطبعة على خرائط جوجل</footer>
+<a class="fab" href="https://wa.me/966544019225" aria-label="راسلنا واتساب"><svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<script>
+const W=[[600,870],[990,1290]],S=[W,W,W,W,W,[],W];
+function isOpen(){const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Riyadh'}));const m=n.getHours()*60+n.getMinutes();return S[n.getDay()].some(([a,b])=>m>=a&&m<b)}
+const p=document.getElementById('openPill'),o=isOpen();p.classList.toggle('on',o);p.querySelector('span').textContent=o?'مفتوحين الحين':'مسكّرين الحين';
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
