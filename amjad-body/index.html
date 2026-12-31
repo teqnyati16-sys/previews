@@ -142,7 +142,7 @@ footer{color:var(--mute);padding:26px 0;text-align:center;font-size:13px;border-
 <nav id="nav"><div class="wrap"><b>مركز <i>امجد</i></b><a class="ph" href="tel:0560578976">056 057 8976</a></div></nav>
 
 <header class="hero" id="hero">
- <div class="bg" style="background-image:url('https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7ySjYGRW_Ks1k1huIEIqOy9CQW5HzguX9I39JuhIP2S5qalPZlNKAFgDwDHYffyHGFpbQ0DwHoCP5v07Z9GZHpygLeZGm8n7iNI2xnCnMNEG5M9vzaFO87Hw2RmshEhGzNbcs6I2jzGc4=w1800-h1100-k-no')"></div>
+ <div class="bg" style="background-image:url('https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7rw3k-xElmfISuPvlCa5Wp_sjEO5T4bRKFVxrJTOnPsmdvEllVpfAdVIv1X3kvy990WZfsxH-E1uPGnzZWwPC16jOfJ-FTgKt9oZa6efjayvuCfp1U4JLjtUrZTRX7LQ4HYgAWDDV8Jnat=w1800-h1100-k-no')"></div>
  <canvas id="primer" aria-hidden="true"></canvas>
  <div class="shade"></div>
  <div class="in">
@@ -188,7 +188,7 @@ footer{color:var(--mute);padding:26px 0;text-align:center;font-size:13px;border-
    </div></div>
    <div class="col done"><h3 class="reveal-up">وطلعت <span>كذا</span></h3><div class="grid">
     <div class="clipreveal" data-d=".15"><img data-parallax="8" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7ySjYGRW_Ks1k1huIEIqOy9CQW5HzguX9I39JuhIP2S5qalPZlNKAFgDwDHYffyHGFpbQ0DwHoCP5v07Z9GZHpygLeZGm8n7iNI2xnCnMNEG5M9vzaFO87Hw2RmshEhGzNbcs6I2jzGc4=w900-h600-k-no" alt="سيارة بعد الإصلاح والرش" loading="lazy"></div>
-    <div class="clipreveal" data-d=".25"><img data-parallax="8" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7rw3k-xElmfISuPvlCa5Wp_sjEO5T4bRKFVxrJTOnPsmdvEllVpfAdVIv1X3kvy990WZfsxH-E1uPGnzZWwPC16jOfJ-FTgKt9oZa6efjayvuCfp1U4JLjtUrZTRX7LQ4HYgAWDDV8Jnat=w500-h450-k-no" alt="سيارة حمراء بعد الرش" loading="lazy"></div>
+    <div class="clipreveal" data-d=".25"><img data-parallax="8" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5_mwJTGPF_Gf-4nCGEmfyRXC4UbyntuA9yRJRM3qcAMgH6aJa1-H69bq64xs2z5IQL3BYBvHTjI-OMHOEKDHoLRNKG4zMtYXhkE7HJIxO5Tev7jrIp_7IM30b7R0-P2z1cAFAlIfOvcyfd=w500-h450-k-no" alt="سيارة بيضاء بعد الرش" loading="lazy"></div>
     <div class="clipreveal" data-d=".35"><img data-parallax="8" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4eLvGTkFSDXUvjMwSeJa6rI-ecJ-yWr018M4bG_VTA9_UUVTxrzusOESKxyMZPnz5tAzYDNcj6KTJnTV4Dc6nSO1ekPDlN6NpWNgvBzlrY1pvI1EMbfkxShJc84hI7dmDA8cCMBhU5YSJE=w500-h450-k-no" alt="سيارة زرقاء بعد الرش" loading="lazy"></div>
    </div></div>
   </div>
@@ -239,7 +239,7 @@ document.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>{document.qu
 (function(){const c=document.getElementById('primer'),h=document.getElementById('hero'),x=c.getContext('2d');let W,H;
 function fill(){W=c.width=h.offsetWidth;H=c.height=h.offsetHeight;x.globalCompositeOperation='source-over';const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#5A5D63');g.addColorStop(1,'#3B3E44');x.fillStyle=g;x.fillRect(0,0,W,H);for(let i=0;i<2500;i++){x.fillStyle='rgba(255,255,255,'+(Math.random()*.05)+')';x.fillRect(Math.random()*W,Math.random()*H,2,2)}}
 fill();addEventListener('resize',()=>{if(Math.abs(h.offsetWidth-W)>60)fill()});
-function spray(px,py,r){x.globalCompositeOperation='destination-out';for(let i=0;i<34;i++){const a=Math.random()*6.283,d=Math.random()*r;x.globalAlpha=Math.random()*.5+.2;x.beginPath();x.arc(px+Math.cos(a)*d,py+Math.sin(a)*d,Math.random()*3+1,0,6.283);x.fill()}x.globalAlpha=.14;x.beginPath();x.arc(px,py,r*.7,0,6.283);x.fill();x.globalAlpha=1}
+function spray(px,py,r){x.globalCompositeOperation='destination-out';x.fillStyle='#000';for(let i=0;i<34;i++){const a=Math.random()*6.283,d=Math.random()*r;x.globalAlpha=Math.random()*.5+.2;x.beginPath();x.arc(px+Math.cos(a)*d,py+Math.sin(a)*d,Math.random()*3+1,0,6.283);x.fill()}x.globalAlpha=.14;x.beginPath();x.arc(px,py,r*.7,0,6.283);x.fill();x.globalAlpha=1}
 window.__spray=spray;
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;if(RM){c.style.display='none';return}
 h.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();spray(e.clientX-r.left,e.clientY-r.top,innerWidth<700?40:60)});
